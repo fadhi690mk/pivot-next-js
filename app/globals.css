@@ -1,0 +1,586 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+
+  --color-gold: hsl(var(--gold));
+  --color-gold-light: hsl(var(--gold-light));
+  --color-gold-dark: hsl(var(--gold-dark));
+
+  --color-dark-blue: hsl(var(--dark-blue));
+  --color-dark-blue-light: hsl(var(--dark-blue-light));
+  --color-dark-blue-dark: hsl(var(--dark-blue-dark));
+
+  --color-section-dark: hsl(var(--section-dark));
+  --color-section-dark-foreground: hsl(var(--section-dark-foreground));
+  --color-section-light: hsl(var(--section-light));
+  --color-section-light-foreground: hsl(var(--section-light-foreground));
+
+  --color-sidebar-background: hsl(var(--sidebar-background));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+
+  --radius-lg: var(--radius);
+  --radius-md: var(--radius-md);
+  --radius-sm: var(--radius-sm);
+
+  --font-sans: var(--font-sans);
+  --font-display: var(--font-display);
+
+  --animate-shimmer: shimmer 3s infinite;
+  --animate-gradient: gradient 8s ease infinite;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 2s ease-in-out infinite;
+
+  @keyframes shimmer {
+    0% {
+      transform: translateX(-100%);
+    }
+
+    100% {
+      transform: translateX(100%);
+    }
+  }
+
+  @keyframes gradient {
+
+    0%,
+    100% {
+      background-position: 0% 50%;
+    }
+
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-20px);
+    }
+  }
+
+  @keyframes pulse-glow {
+
+    0%,
+    100% {
+      box-shadow: 0 0 20px hsl(43 80% 55% / 0.3);
+    }
+
+    50% {
+      box-shadow: 0 0 40px hsl(43 80% 55% / 0.5);
+    }
+  }
+}
+
+/* 
+   AL AWAMER DESIGN SYSTEM - Ported from index.css 
+*/
+
+@layer base {
+  :root {
+    /* ---- Spacing Scale ---- */
+    --spacing-xs: 0.25rem;
+    --spacing-sm: 0.5rem;
+    --spacing-md: 1rem;
+    --spacing-lg: 1.5rem;
+    --spacing-xl: 2rem;
+    --spacing-2xl: 3rem;
+    --spacing-3xl: 4rem;
+
+    /* ---- Core Brand Colors (HSL values only) ---- */
+    --background: 215 60% 12%;
+    --foreground: 0 0% 98%;
+
+    /* ---- Surface Colors ---- */
+    --card: 215 55% 15%;
+    --card-foreground: 0 0% 98%;
+    --popover: 215 60% 10%;
+    --popover-foreground: 0 0% 98%;
+
+    /* ---- Primary (Gold) ---- */
+    --primary: 43 80% 55%;
+    --primary-foreground: 215 60% 10%;
+
+    /* ---- Secondary (Light Blue) ---- */
+    --secondary: 215 45% 22%;
+    --secondary-foreground: 0 0% 98%;
+
+    /* ---- Muted ---- */
+    --muted: 215 35% 20%;
+    --muted-foreground: 215 15% 65%;
+
+    /* ---- Accent (Bright Gold) ---- */
+    --accent: 43 90% 60%;
+    --accent-foreground: 215 60% 10%;
+
+    /* ---- Semantic Colors ---- */
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 0%;
+
+    /* ---- UI Colors ---- */
+    --border: 215 30% 25%;
+    --input: 215 30% 25%;
+    --ring: 43 80% 55%;
+
+    /* ---- Border Radius ---- */
+    --radius: 0.75rem;
+    --radius-sm: 0.5rem;
+    --radius-lg: 1rem;
+    --radius-xl: 1.5rem;
+    --radius-full: 9999px;
+
+    /* ---- Custom Brand Tokens ---- */
+    --gold: 43 80% 55%;
+    --gold-light: 43 70% 70%;
+    --gold-dark: 43 85% 40%;
+    --dark-blue: 215 60% 12%;
+    --dark-blue-light: 215 50% 20%;
+    --dark-blue-dark: 215 65% 8%;
+
+    /* ---- Two-Tone Section Backgrounds ---- */
+    --section-dark: 215 60% 12%;
+    --section-dark-foreground: 0 0% 98%;
+    --section-light: 0 0% 100%;
+    --section-light-foreground: 215 60% 12%;
+
+    /* ---- Gradients ---- */
+    --gradient-gold: linear-gradient(135deg, hsl(43 80% 55%) 0%, hsl(35 90% 50%) 100%);
+    --gradient-dark-blue: linear-gradient(180deg, hsl(215 60% 14%) 0%, hsl(215 65% 8%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(215 60% 12%) 0%, hsl(215 65% 6%) 50%, hsl(215 60% 10%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(215 50% 18%) 0%, hsl(215 55% 12%) 100%);
+
+    /* ---- Shadows ---- */
+    --shadow-sm: 0 1px 2px 0 hsl(0 0% 0% / 0.05);
+    --shadow-md: 0 4px 6px -1px hsl(0 0% 0% / 0.1);
+    --shadow-lg: 0 25px 50px -12px hsl(0 0% 0% / 0.5);
+    --shadow-gold: 0 4px 30px -5px hsl(43 80% 55% / 0.3);
+    --shadow-glow: 0 0 40px hsl(43 80% 55% / 0.15);
+
+    /* ---- Transitions ---- */
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-slow: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+    /* ---- Sidebar (for consistency) ---- */
+    --sidebar-background: 215 60% 10%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 43 80% 55%;
+    --sidebar-primary-foreground: 215 60% 10%;
+    --sidebar-accent: 215 45% 20%;
+    --sidebar-accent-foreground: 0 0% 98%;
+    --sidebar-border: 215 30% 22%;
+    --sidebar-ring: 43 80% 55%;
+  }
+
+  /* Dark mode (same as default for this brand) */
+  .dark {
+    --background: 215 60% 12%;
+    --foreground: 0 0% 98%;
+    --card: 215 55% 15%;
+    --card-foreground: 0 0% 98%;
+    --popover: 215 60% 10%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 43 80% 55%;
+    --primary-foreground: 215 60% 10%;
+    --secondary: 215 45% 22%;
+    --secondary-foreground: 0 0% 98%;
+    --muted: 215 35% 20%;
+    --muted-foreground: 215 15% 65%;
+    --accent: 43 90% 60%;
+    --accent-foreground: 215 60% 10%;
+    --destructive: 0 62% 30%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 215 30% 25%;
+    --input: 215 30% 25%;
+    --ring: 43 80% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  *:focus-visible {
+    @apply outline-none ring-2 ring-ring ring-offset-2 ring-offset-background;
+  }
+
+  html {
+    scroll-behavior: auto;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: var(--font-sans);
+    line-height: 1.6;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+    @apply font-bold tracking-tight;
+  }
+
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: var(--font-sans);
+    @apply font-bold tracking-tight;
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:bg-primary focus:text-primary-foreground focus:rounded-md;
+  }
+}
+
+/* Copy component classes */
+@layer components {
+
+  /* Gold Gradient Text */
+  .text-gradient-gold {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-gold);
+  }
+
+  /* Premium Card */
+  .card-premium {
+    @apply relative overflow-hidden rounded-xl border border-border/50 transition-shadow;
+    background: var(--gradient-card);
+    box-shadow: var(--shadow-glow);
+  }
+
+  .card-premium::before {
+    content: '';
+    @apply absolute inset-0 opacity-0 pointer-events-none;
+    background: linear-gradient(135deg, hsl(43 80% 55% / 0.1) 0%, transparent 50%);
+    transition: opacity var(--transition-slow);
+  }
+
+  .card-premium:hover::before,
+  .card-premium:focus-within::before {
+    @apply opacity-100;
+  }
+
+  /* CTA Button - Gold */
+  .btn-gold {
+    @apply relative overflow-hidden px-8 py-4 font-semibold text-primary-foreground rounded-xl;
+    background: var(--gradient-gold);
+    box-shadow: var(--shadow-gold);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+  }
+
+  .btn-gold:hover,
+  .btn-gold:focus-visible {
+    @apply scale-105;
+    box-shadow: 0 8px 40px -5px hsl(43 80% 55% / 0.5);
+  }
+
+  .btn-gold:active {
+    @apply scale-100;
+  }
+
+  .btn-gold::after {
+    content: '';
+    @apply absolute inset-0 opacity-0 pointer-events-none;
+    background: linear-gradient(135deg, hsl(0 0% 100% / 0.2) 0%, transparent 50%);
+    transition: opacity var(--transition-base);
+  }
+
+  .btn-gold:hover::after {
+    @apply opacity-100;
+  }
+
+  /* Glass Effect - White Header */
+  .glass {
+    @apply backdrop-blur-xl border-b border-border/20;
+    background: hsl(0 0% 100% / 0.98);
+  }
+
+  /* Animated Underline Link */
+  .link-underline {
+    @apply relative inline-block;
+  }
+
+  .link-underline::after {
+    content: '';
+    @apply absolute bottom-0 left-0 w-0 h-0.5;
+    background: var(--gradient-gold);
+    transition: width var(--transition-base);
+  }
+
+  .link-underline:hover::after,
+  .link-underline:focus::after {
+    @apply w-full;
+  }
+
+  /* Floating Action Buttons */
+  .fab {
+    position: fixed;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-base);
+  }
+
+  .fab:hover,
+  .fab:focus-visible {
+    transform: scale(1.1);
+  }
+
+  .fab-whatsapp {
+    position: fixed;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-base);
+    color: white;
+    background-color: #25D366;
+    bottom: 1.5rem;
+    right: 1.5rem;
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+
+  .fab-whatsapp:hover,
+  .fab-whatsapp:focus-visible {
+    transform: scale(1.1);
+  }
+
+  .fab-call {
+    position: fixed;
+    z-index: 50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    box-shadow: var(--shadow-lg);
+    transition: transform var(--transition-base);
+    background: var(--gradient-gold);
+    bottom: 6rem;
+    right: 1.5rem;
+    width: 3.5rem;
+    height: 3.5rem;
+  }
+
+  .fab-call:hover,
+  .fab-call:focus-visible {
+    transform: scale(1.1);
+  }
+
+  /* Section Padding */
+  .section-padding {
+    @apply py-16 sm:py-20 md:py-24 lg:py-32;
+  }
+
+  /* Two-Tone Section Backgrounds */
+  .section-dark {
+    background-color: hsl(var(--section-dark));
+    color: hsl(var(--section-dark-foreground));
+  }
+
+  .section-light {
+    background-color: hsl(var(--section-light));
+    color: hsl(var(--section-light-foreground));
+  }
+
+  .section-dark .accent-color {
+    color: hsl(var(--gold));
+  }
+
+  .section-dark .accent-bg {
+    background-color: hsl(var(--gold));
+    color: hsl(var(--dark-blue));
+  }
+
+  .section-light .accent-color {
+    color: hsl(var(--dark-blue));
+  }
+
+  .section-light .accent-bg {
+    background-color: hsl(var(--dark-blue));
+    color: white;
+  }
+
+  .section-light .card-premium {
+    background: linear-gradient(145deg, hsl(215 50% 18%) 0%, hsl(215 55% 12%) 100%);
+    color: white;
+  }
+
+  .section-light .card-light {
+    background: white;
+    border: 1px solid hsl(215 20% 90%);
+    box-shadow: 0 4px 20px hsl(215 60% 12% / 0.08);
+  }
+
+  .hero-pattern {
+    background-image:
+      radial-gradient(circle at 20% 50%, hsl(43 80% 55% / 0.08) 0%, transparent 50%),
+      radial-gradient(circle at 80% 20%, hsl(43 80% 55% / 0.05) 0%, transparent 40%),
+      radial-gradient(circle at 40% 80%, hsl(215 60% 30% / 0.1) 0%, transparent 40%);
+  }
+
+  .shimmer {
+    @apply relative overflow-hidden;
+  }
+
+  .shimmer::before {
+    content: '';
+    @apply absolute inset-0 pointer-events-none;
+    background: linear-gradient(90deg,
+        transparent 0%,
+        hsl(43 80% 55% / 0.1) 50%,
+        transparent 100%);
+    animation: shimmer 3s infinite;
+  }
+
+  .trust-badge {
+    @apply inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium border;
+    background: hsl(43 80% 55% / 0.1);
+    border-color: hsl(43 80% 55% / 0.3);
+    color: hsl(43 80% 65%);
+  }
+
+  .section-light .trust-badge {
+    background: hsl(215 60% 12% / 0.1);
+    border-color: hsl(215 60% 12% / 0.3);
+    color: hsl(215 60% 20%);
+  }
+
+  .section-light .btn-gold {
+    background: var(--gradient-gold);
+    color: hsl(var(--dark-blue));
+  }
+
+  .btn-dark-blue {
+    @apply relative overflow-hidden px-8 py-4 font-semibold text-white rounded-xl;
+    background: linear-gradient(135deg, hsl(215 60% 15%) 0%, hsl(215 65% 10%) 100%);
+    box-shadow: 0 4px 20px hsl(215 60% 12% / 0.3);
+    transition: transform var(--transition-base), box-shadow var(--transition-base);
+  }
+
+  .btn-dark-blue:hover,
+  .btn-dark-blue:focus-visible {
+    @apply scale-105;
+    box-shadow: 0 8px 30px hsl(215 60% 12% / 0.4);
+  }
+}
+
+/* Copy utilities */
+@layer utilities {
+  .border-glow-gold {
+    box-shadow: 0 0 20px hsl(43 80% 55% / 0.2), inset 0 0 20px hsl(43 80% 55% / 0.05);
+  }
+
+  .animate-gradient {
+    background-size: 200% 200%;
+    animation: gradient 8s ease infinite;
+  }
+
+  .pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 focus-visible:ring-offset-background;
+  }
+
+  .sr-only-focusable:not(:focus):not(:focus-within) {
+    @apply sr-only;
+  }
+}
+
+/* Hub theme */
+.hub-theme {
+  --background: 0 0% 98%;
+  --foreground: 215 25% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 25% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 25% 15%;
+  --primary: 215 60% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 215 15% 95%;
+  --secondary-foreground: 215 25% 15%;
+  --muted: 215 15% 95%;
+  --muted-foreground: 215 10% 45%;
+  --accent: 215 60% 45%;
+  --accent-foreground: 0 0% 100%;
+  --border: 215 15% 90%;
+  --input: 215 15% 90%;
+  --ring: 215 60% 45%;
+}
+
+.hub-theme * {
+  font-family: var(--font-sans);
+}
+
+.hub-theme h1,
+.hub-theme h2,
+.hub-theme h3,
+.hub-theme h4,
+.hub-theme h5,
+.hub-theme h6 {
+  font-family: var(--font-sans);
+}
+
+/* Hub forms: ensure input/textarea/select always have visible text (light bg + dark text) */
+.hub-form-area input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+.hub-form-area textarea,
+.hub-form-area select {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+.hub-form-area input::placeholder,
+.hub-form-area textarea::placeholder {
+  color: #94a3b8;
+}

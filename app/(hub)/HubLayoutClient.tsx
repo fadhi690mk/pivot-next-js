@@ -83,7 +83,9 @@ function HubShell({ children }: { children: React.ReactNode }) {
           <span>New version available.</span>
           <button
             type="button"
-            onClick={() => window.location.reload()}
+            onClick={() => {
+              window.location.href = window.location.pathname + window.location.search + window.location.hash;
+            }}
             className="px-3 py-1 rounded bg-white text-slate-900 font-medium hover:bg-slate-100"
           >
             Reload

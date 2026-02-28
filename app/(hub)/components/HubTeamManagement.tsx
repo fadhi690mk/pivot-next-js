@@ -210,7 +210,7 @@ export default function HubTeamManagement() {
     setMembers((prev) => prev.map((m) => m.id === id ? { ...m, isActive: !m.isActive } : m));
   };
 
-  const handleSetPassword = () => {
+  const handleSetPassword = async () => {
     if (!editModal) return;
     if (tempPassword.length < 8) {
       setPasswordActionMessage("Password must be at least 8 characters.");
@@ -222,31 +222,60 @@ export default function HubTeamManagement() {
       setPasswordMessageType("error");
       return;
     }
-    setEditModal({ ...editModal, hasHubAccess: true, inviteSentAt: undefined });
-    setShowSetPassword(false);
-    setTempPassword("");
-    setTempPasswordConfirm("");
-    setPasswordActionMessage("Password set successfully. Team member can log in with email and this password.");
-    setPasswordMessageType("success");
+    try {
+      await hubFetch(`/api/hub/cms/team/${editModal.id}/`, {
+        method: "PATCH",
+        body: JSON.stringify({ password: tempPassword }),
+      });
+      setEditModal({ ...editModal, hasHubAccess: true, inviteSentAt: undefined });
+      setShowSetPassword(false);
+      setTempPassword("");
+      setTempPasswordConfirm("");
+      setPasswordActionMessage("Password set successfully. Team member can log in with email and this password.");
+      setPasswordMessageType("success");
+    } catch (e) {
+      setPasswordActionMessage(e instanceof Error ? e.message : "Failed to set password.");
+      setPasswordMessageType("error");
+    }
   };
 
-  const handleResetPassword = () => {
-    if (!editModal) return;
-    setEditModal({ ...editModal, inviteSentAt: new Date().toISOString() });
-    setPasswordActionMessage(`Reset link sent to ${editModal.email}. They can set a new password from the link.`);
-    setPasswordMessageType("success");
+  const handleResetPassword = async () => {
+    if (!editModal?.email?.trim()) return;
+    setPasswordActionMessage(null);
+    try {
+      await hubFetch("/api/auth/send-reset-link/", {
+        method: "POST",
+        body: JSON.stringify({ email: editModal.email.trim() }),
+      });
+      setEditModal((prev) => prev ? { ...prev, inviteSentAt: new Date().toISOString() } : null);
+      setPasswordActionMessage(`Reset link sent to ${editModal.email}. They can set a new password from the link.`);
+      setPasswordMessageType("success");
+    } catch (e) {
+      setPasswordActionMessage(e instanceof Error ? e.message : "Failed to send reset link.");
+      setPasswordMessageType("error");
+    }
   };
 
-  const handleSendInvite = () => {
+  const handleSendInvite = async () => {
     if (!editModal) return;
     if (!editModal.email?.trim()) {
       setPasswordActionMessage("Add an email address first.");
       setPasswordMessageType("error");
       return;
     }
-    setEditModal({ ...editModal, inviteSentAt: new Date().toISOString() });
-    setPasswordActionMessage(`Invite sent to ${editModal.email}. They can set their username and password from the link.`);
-    setPasswordMessageType("success");
+    setPasswordActionMessage(null);
+    try {
+      await hubFetch("/api/auth/send-invite/", {
+        method: "POST",
+        body: JSON.stringify({ user_id: editModal.id }),
+      });
+      setEditModal((prev) => prev ? { ...prev, inviteSentAt: new Date().toISOString() } : null);
+      setPasswordActionMessage(`Invite sent to ${editModal.email}. They can set their password from the link.`);
+      setPasswordMessageType("success");
+    } catch (e) {
+      setPasswordActionMessage(e instanceof Error ? e.message : "Failed to send invite.");
+      setPasswordMessageType("error");
+    }
   };
 
   return (

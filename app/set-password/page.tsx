@@ -1,12 +1,12 @@
 "use client";
 
-import { useState } from "react";
+import { useState, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
 import { getApiUrl } from "@/lib/api";
 import { Loader2, Lock, CheckCircle } from "lucide-react";
 
-export default function SetPasswordPage() {
+function SetPasswordForm() {
   const searchParams = useSearchParams();
   const uid = searchParams.get("uid") ?? "";
   const token = searchParams.get("token") ?? "";
@@ -130,5 +130,20 @@ export default function SetPasswordPage() {
         </p>
       </div>
     </div>
+  );
+}
+
+export default function SetPasswordPage() {
+  return (
+    <Suspense fallback={
+      <div className="min-h-screen flex items-center justify-center bg-slate-50 p-4">
+        <div className="bg-white rounded-xl border border-slate-200 shadow-sm p-6 max-w-sm w-full text-center">
+          <Loader2 className="h-6 w-6 animate-spin text-slate-400 mx-auto mb-3" />
+          <p className="text-sm text-slate-500">Loading...</p>
+        </div>
+      </div>
+    }>
+      <SetPasswordForm />
+    </Suspense>
   );
 }

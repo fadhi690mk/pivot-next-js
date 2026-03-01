@@ -111,6 +111,10 @@
 
 @layer base {
   :root {
+    /* Fonts: system stack so build does not require Google Fonts fetch. Optional: load Inter/Playfair via <link> in layout for same look. */
+    --font-sans: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --font-display: ui-serif, Georgia, "Cambria", "Times New Roman", Times, serif;
+
     /* ---- Spacing Scale ---- */
     --spacing-xs: 0.25rem;
     --spacing-sm: 0.5rem;

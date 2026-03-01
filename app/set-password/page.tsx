@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { useSearchParams } from "next/navigation";
 import Link from "next/link";
-import { getApiUrl } from "@/app/lib/api";
+import { getApiUrl } from "@/lib/api";
 import { Loader2, Lock, CheckCircle } from "lucide-react";
 
 export default function SetPasswordPage() {

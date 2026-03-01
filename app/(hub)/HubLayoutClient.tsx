@@ -14,6 +14,22 @@ function usePwaVersionCheck() {
   const [updateAvailable, setUpdateAvailable] = useState(false);
   const knownVersion = useRef<string | null>(null);
 
+  const dismissAndReload = async () => {
+    try {
+      const res = await fetch("/api/hub/version", { cache: "no-store" });
+      const data = (await res.json()) as { version?: string };
+      const v = data.version ?? "";
+      if (typeof window !== "undefined" && v) {
+        try {
+          localStorage.setItem(HUB_VERSION_KEY, v);
+        } catch {}
+      }
+    } catch {
+      // ignore
+    }
+    window.location.href = window.location.pathname + window.location.search + window.location.hash;
+  };
+
   useEffect(() => {
     if (typeof window !== "undefined") {
       try {
@@ -56,12 +72,12 @@ function usePwaVersionCheck() {
     };
   }, []);
 
-  return updateAvailable;
+  return [updateAvailable, dismissAndReload] as const;
 }
 
 function HubShell({ children }: { children: React.ReactNode }) {
   const { isAuthenticated, refreshMe } = useHubAuth();
-  const updateAvailable = usePwaVersionCheck();
+  const [updateAvailable, dismissAndReload] = usePwaVersionCheck();
 
   useEffect(() => {
     if (isAuthenticated) refreshMe();
@@ -83,9 +99,7 @@ function HubShell({ children }: { children: React.ReactNode }) {
           <span>New version available.</span>
           <button
             type="button"
-            onClick={() => {
-              window.location.href = window.location.pathname + window.location.search + window.location.hash;
-            }}
+            onClick={() => void dismissAndReload()}
             className="px-3 py-1 rounded bg-white text-slate-900 font-medium hover:bg-slate-100"
           >
             Reload

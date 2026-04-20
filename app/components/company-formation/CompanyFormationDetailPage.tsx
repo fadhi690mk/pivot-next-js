@@ -9,13 +9,18 @@ import { AIChatBox } from "@/components/chat/AIChatBox";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { Check, ArrowRight, MessageCircle, Phone } from "lucide-react";
 import type { FormationDetail } from "@/data/companyFormationData";
+import * as Icons from "lucide-react";
 
 interface Props {
   formation: FormationDetail;
 }
 
 export function CompanyFormationDetailPage({ formation }: Props) {
-  const Icon = formation.icon;
+
+  const Icon = Icons[formation.icon as keyof typeof Icons] as React.ElementType;
+  if (!Icon) {
+    return null;
+  }
 
   return (
     <div className="min-h-screen">
@@ -39,7 +44,7 @@ export function CompanyFormationDetailPage({ formation }: Props) {
               className="text-center max-w-3xl mx-auto mb-16"
             >
               <div className="w-16 h-16 rounded-2xl bg-gold/20 flex items-center justify-center mx-auto mb-6">
-                <Icon className="h-8 w-8 text-gold" />
+                {Icon && <Icon className="h-8 w-8 text-gold" />}
               </div>
               <span className="inline-block px-4 py-2 rounded-full bg-gold/10 text-gold text-sm font-medium mb-4">
                 {formation.tagline}

@@ -4,19 +4,23 @@ import { CompanyFormationDetailPage } from '@/components/company-formation/Compa
 import { formationDetails } from '@/data/companyFormationData';
 
 interface PageProps {
-    params: { type: string };
+    params: Promise<{ type: string }>;
 }
 
-// Generate static params for all formation types
+// Generate static params
 export function generateStaticParams() {
     return Object.keys(formationDetails).map((type) => ({
         type,
     }));
 }
 
-// SEO Metadata
-export function generateMetadata({ params }: PageProps): Metadata {
-    const formation = formationDetails[params.type];
+// Metadata
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+    const { type } = await params;
+
+    console.log('generateMetadata params:', type);
+
+    const formation = formationDetails[type as keyof typeof formationDetails];
 
     if (!formation) {
         return {
@@ -32,17 +36,30 @@ export function generateMetadata({ params }: PageProps): Metadata {
             description: formation.description,
         },
         alternates: {
-            canonical: `https://alawamer.com/company-formation/${params.type}`,
+            canonical: `https://alawamer.com/company-formation/${type}`,
         },
     };
 }
 
-export default function FormationTypePage({ params }: PageProps) {
-    const formation = formationDetails[params.type];
+// Page
+export default async function FormationTypePage({ params }: PageProps) {
+    const { type } = await params;
 
-    if (!formation) {
+    console.log('Page params:', type);
+
+    if (!type) {
+        console.log('❌ Missing type param');
         notFound();
     }
+
+    const formation = formationDetails[type as keyof typeof formationDetails];
+
+    if (!formation) {
+        console.log(`❌ Invalid formation type: ${type}`);
+        notFound();
+    }
+
+    console.log(`✅ Rendering formation type: ${type}`);
 
     return <CompanyFormationDetailPage formation={formation} />;
 }

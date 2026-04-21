@@ -169,7 +169,7 @@ export default async function Page({
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
-      <ServiceDetailPage service={serviceForClient} relatedServices={relatedServices} />
+      <ServiceDetailPage service_type="service" service={serviceForClient} relatedServices={relatedServices} />
     </>
   );
 }

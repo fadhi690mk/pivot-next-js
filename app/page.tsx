@@ -7,9 +7,10 @@ import type { Metadata } from "next";
 import { getApiUrl, getMediaUrl } from "@/lib/api";
 import { HomeClient } from "@/components/home/HomeClient";
 import type { HeroSlideData } from "@/components/home/HeroSection";
-import { fetchServicesList, mapServiceListItem } from "@/lib/servicesApi";
+import { fetchServicesList,fetchFormationsList, mapServiceListItem, mapFormationListItem,mapApiFormationToFormationDetail, fetchServiceBySlug} from "@/lib/servicesApi";
 import { fetchBlogList } from "@/lib/blogApi";
 import { fetchNewsList } from "@/lib/newsApi";
+import { formationDetails } from "@/data/companyFormationData";
 
 const SITE_NAME = "Al Awamer Al Sareeah";
 const DEFAULT_DESCRIPTION =
@@ -145,9 +146,16 @@ export const metadata: Metadata = {
 };
 
 export default async function Home() {
-  const [heroSlides, apiServicesList, apiClients, apiAgencies, apiTestimonials, apiFaqs, blogList, newsList] = await Promise.all([
+
+  const [heroSlides, apiServicesList, apiFormationsList, apiClients, apiAgencies, apiTestimonials, apiFaqs, blogList, newsList] = await Promise.all([
     fetchHeroSlides(),
     fetchServicesList().then((list) => (list ? list.map(mapServiceListItem).slice(0, 6) : null)),
+    fetchFormationsList().then(async (list) => {
+      if (!list) return null;
+      const top3 = list.slice(0, 3);
+      const details = await Promise.all(top3.map(item => fetchServiceBySlug(item.slug)));
+      return details.filter((d): d is NonNullable<typeof d> => d !== null).map(mapFormationListItem);
+    }),
     fetchClients(),
     fetchAgencies(),
     fetchTestimonials(),
@@ -159,6 +167,7 @@ export default async function Home() {
     <HomeClient
       heroSlides={heroSlides}
       apiServices={apiServicesList}
+      apiFormations={apiFormationsList}
       apiClients={apiClients}
       apiAgencies={apiAgencies}
       apiTestimonials={apiTestimonials}

@@ -20,7 +20,7 @@ import { AIChatBox } from "@/components/chat/AIChatBox";
 import { LeadCapturePopup } from "@/components/popup/LeadCapturePopup";
 
 export type ApiServiceCard = { slug: string; title: string; description: string; href: string; subServices?: string[] };
-
+export type ApiFormationCard = { slug: string; title: string; description: string; benefits?: string[]; href: string; highlight: string, icon?: string };
 export type ApiClientItem = { id: string; title: string; image?: string };
 export type ApiAgencyItem = { id: string; title: string; subtitle?: string; image?: string };
 export type ApiTestimonialItem = { name: string; role: string; company: string; content: string; rating: number; image: string };
@@ -29,6 +29,7 @@ export type ApiFaqItem = { id: string; question: string; answer: string };
 interface HomeClientProps {
   heroSlides: HeroSlideData[] | null;
   apiServices: ApiServiceCard[] | null;
+  apiFormations: ApiFormationCard[] | null;
   apiClients?: ApiClientItem[] | null;
   apiAgencies?: ApiAgencyItem[] | null;
   apiTestimonials?: ApiTestimonialItem[] | null;
@@ -40,6 +41,7 @@ interface HomeClientProps {
 export function HomeClient({
   heroSlides,
   apiServices,
+  apiFormations,
   apiClients = null,
   apiAgencies = null,
   apiTestimonials = null,
@@ -55,7 +57,7 @@ export function HomeClient({
       <main>
         <HeroSection slides={heroSlides} />
         <ServicesSection apiServices={apiServices} />
-        <CompanyFormationSection />
+        <CompanyFormationSection apiFormations={apiFormations} />
         <ClientsMarqueeSection apiClients={apiClients} />
         <AgenciesMarqueeSection apiAgencies={apiAgencies} />
         <TestimonialsSection apiTestimonials={apiTestimonials} />

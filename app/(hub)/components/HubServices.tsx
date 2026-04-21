@@ -285,7 +285,7 @@ function createEmptySubService(parentId: string): HubSubService {
   };
 }
 
-export default function HubServices() {
+export default function HubServices(props: { serviceType: "service" | "company_formation" }) {
   const [services, setServices] = useState<HubCmsService[]>([]);
   const [subServices, setSubServices] = useState<HubSubService[]>([]);
   const [teamMembers, setTeamMembers] = useState<{ id: string; name: string; role: string }[]>([]);
@@ -294,7 +294,7 @@ export default function HubServices() {
     setLoading(true);
     try {
       const [svcRes, teamRes] = await Promise.all([
-        hubFetch<{ results?: Record<string, unknown>[] }>("/api/hub/cms/services/"),
+        hubFetch<{ results?: Record<string, unknown>[] }>(`/api/hub/cms/services/?service_type=${props.serviceType}`),
         hubFetch<Record<string, unknown>[]>("/api/hub/cms/team/"), // backend team list = same staff as /team when API available
       ]);
       setServices((svcRes.results ?? []).map(mapApiService));
@@ -351,6 +351,7 @@ export default function HubServices() {
   const buildServicePayload = (s: HubCmsService) => ({
     title: s.title,
     slug: s.slug,
+    service_type: props.serviceType,
     short_title: s.title,
     category: s.category,
     status: s.status,
@@ -729,11 +730,11 @@ export default function HubServices() {
     <div className="p-6 max-w-6xl mx-auto space-y-4">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-bold text-slate-900">Services</h1>
-          <p className="text-sm text-slate-500">Manage services, sub-services, and all related content sections</p>
+          <h1 className="text-xl font-bold text-slate-900">{props.serviceType === "service" ? "Services" : "Formations"}</h1>
+          <p className="text-sm text-slate-500">{props.serviceType === "service" ? "Manage services, sub-services, and all related content sections" : "Manage formations, sub-formations, and all related content sections"}</p>
         </div>
         <button onClick={openNewService} className="inline-flex items-center gap-1.5 px-3.5 py-2 bg-slate-900 text-white text-sm font-medium rounded-lg hover:bg-slate-800">
-          <Plus className="h-4 w-4" /> Add Service
+          <Plus className="h-4 w-4" /> Add {props.serviceType === "service" ? "Service" : "Formation"}
         </button>
       </div>
 
@@ -812,7 +813,7 @@ export default function HubServices() {
                     <span className={`inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold capitalize ${STATUS_BADGE[service.status]}`}>{service.status}</span>
                   </div>
                   <p className="text-xs text-slate-500">
-                    Starting from {service.startingPrice} • Lead: {lead?.name || "—"} • {service.subServicesCount} sub-services
+                    Starting from {service.startingPrice} • Lead: {lead?.name || "—"} • {service.subServicesCount} {props.serviceType === "service" ? "sub-services" : "sub-formations"}
                     {service.benefits.length > 0 && ` • ${service.benefits.length} benefits`}
                     {service.processSteps.length > 0 && ` • ${service.processSteps.length} steps`}
                     {service.priceTiers.length > 0 && ` • ${service.priceTiers.length} packages`}
@@ -836,10 +837,10 @@ export default function HubServices() {
                 <div className="border-t border-slate-100 px-4 py-3 bg-slate-50/50">
                   <div className="flex items-center justify-between mb-2">
                     <h4 className="text-xs font-semibold text-slate-700 flex items-center gap-1">
-                      <Layers className="h-3.5 w-3.5" /> Sub-Services ({loadingSubs ? "…" : subs.length})
+                      <Layers className="h-3.5 w-3.5" /> {props.serviceType === "service" ? "Sub-Services" : "Sub-Formations"} ({loadingSubs ? "…" : subs.length})
                     </h4>
                     <button onClick={() => openNewSub(service.id)} className="text-[11px] text-blue-600 hover:text-blue-800 font-medium flex items-center gap-0.5">
-                      <Plus className="h-3 w-3" /> Add Sub-Service
+                      <Plus className="h-3 w-3" /> Add {props.serviceType === "service" ? "Sub-Service" : "Sub-Formation"}
                     </button>
                   </div>
                   <div className="space-y-1">
@@ -887,7 +888,7 @@ export default function HubServices() {
                         </div>
                       );
                     })}
-                    {!loadingSubs && subs.length === 0 && <p className="text-xs text-slate-400 py-2">No sub-services yet</p>}
+                    {!loadingSubs && subs.length === 0 && <p className="text-xs text-slate-400 py-2">No {props.serviceType === "service" ? "sub-services" : "sub-formations"} yet</p>}
                     {loadingSubs && subs.length === 0 && (
                       <p className="text-xs text-slate-400 py-2 flex items-center gap-1">
                         <Loader2 className="h-3 w-3 animate-spin" /> Loading…

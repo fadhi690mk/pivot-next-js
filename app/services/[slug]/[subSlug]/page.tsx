@@ -232,6 +232,7 @@ export default async function Page({
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(howToJsonLd) }} />
       <SubServiceDetailPage
+        service_type={"service"}
         subService={subServiceForClient}
         parentShortTitle={parentShortTitle}
         relatedSubServices={relatedSubServices}

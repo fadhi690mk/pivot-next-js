@@ -40,6 +40,7 @@ interface RelatedSubServiceItem {
 }
 
 interface SubServiceDetailPageProps {
+  service_type: "service" | "formation";
   subService: SubServiceData | SubServiceDataFromServer;
   /** When provided (e.g. from API), used for breadcrumb and back link instead of getServiceBySlug */
   parentShortTitle?: string;
@@ -50,6 +51,7 @@ interface SubServiceDetailPageProps {
 }
 
 export function SubServiceDetailPage({
+  service_type,
   subService,
   parentShortTitle,
   relatedSubServices: relatedFromProps,
@@ -80,8 +82,8 @@ export function SubServiceDetailPage({
         <div className="container mx-auto px-4">
           <Breadcrumbs
             items={[
-              { label: "Services", href: "/services" },
-              { label: parentLabel, href: `/services/${subService.parentSlug}` },
+              { label: service_type === "service" ? "Services" : "Company Formation", href: service_type === "service" ? "/services" : "/company-formation" },
+              { label: parentLabel, href: service_type === "service" ? `/services/${subService.parentSlug}` : `/company-formation/${subService.parentSlug}` },
               { label: subService.title }
             ]}
           />
@@ -90,7 +92,7 @@ export function SubServiceDetailPage({
         {/* Back Link */}
         <div className="container mx-auto px-4 mt-4">
           <Link
-            href={`/services/${subService.parentSlug}`}
+            href={service_type === "service" ? `/services/${subService.parentSlug}` : `/company-formation/${subService.parentSlug}`}
             className="inline-flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors focus-ring rounded-lg px-2 py-1 -ml-2"
           >
             <ArrowLeft className="h-4 w-4" />
@@ -493,12 +495,12 @@ export function SubServiceDetailPage({
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.1 }}
-                  className={`relative card-premium p-8 ${tier.popular ? 'border-primary ring-2 ring-primary/20' : ''}`}
+                  className={`card-premium p-8 relative overflow-visible ${tier.popular ? 'border-primary ring-2 ring-primary/20' : ''}`}
                 >
                   {tier.popular && (
-                    <div className="absolute -top-3 left-1/2 -translate-x-1/2 px-4 py-1 bg-primary text-primary-foreground text-sm font-medium rounded-full">
+                    <span className="absolute -top-3 left-1/2 -translate-x-1/2 z-10 px-4 py-1 bg-primary text-primary-foreground text-xs font-semibold rounded-full shadow-lg">
                       Most Popular
-                    </div>
+                    </span>
                   )}
 
                   <h3 className="font-bold text-xl mb-2">{tier.name}</h3>

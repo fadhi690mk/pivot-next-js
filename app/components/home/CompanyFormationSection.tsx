@@ -2,9 +2,31 @@ import { motion } from "framer-motion";
 import Link from "next/link";
 import { Building, Globe2, Anchor, Check, ArrowRight } from "lucide-react";
 
-const formations = [
+interface ApiFormationCard {
+  slug: string;
+  icon: string;
+  title: string;
+  description: string;
+  benefits: string[];
+  href: string;
+  highlight: string;
+}
+const LUCIDE_ICON_MAP: Record<string, React.ComponentType<{ className?: string }>> = {
+  Building,
+  Globe2,
+  Anchor,
+};
+const DEFAULT_ICON = Building;
+const SLUG_ICON_FALLBACK: Record<string, string> = {
+  mainland: "Building",
+  freezone: "Globe2",
+  offshore: "Anchor",
+};
+
+const defaultFormations: ApiFormationCard[] = [
   {
-    icon: Building,
+    slug: "mainland",
+    icon: "Building",
     title: "Mainland",
     description: "Trade freely across UAE with direct government licenses",
     benefits: [
@@ -15,10 +37,10 @@ const formations = [
     ],
     href: "/company-formation/mainland",
     highlight: "Most Popular",
-    color: "primary",
   },
   {
-    icon: Globe2,
+    slug: "freezone",
+    icon: "Globe2",
     title: "Freezone",
     description: "100% ownership with tax benefits and simplified setup",
     benefits: [
@@ -29,10 +51,10 @@ const formations = [
     ],
     href: "/company-formation/freezone",
     highlight: "Best Value",
-    color: "emerald",
   },
   {
-    icon: Anchor,
+    slug: "offshore",
+    icon: "Anchor",
     title: "Offshore",
     description: "International business operations and asset protection",
     benefits: [
@@ -43,11 +65,43 @@ const formations = [
     ],
     href: "/company-formation/offshore",
     highlight: "For Global Trade",
-    color: "blue",
   },
 ];
+function buildCardsFromApi(apiFormations: { slug: string; icon?: string; title: string; description: string; benefits?: string[]; href: string; highlight?: string }[]): ApiFormationCard[] {
+  return apiFormations.map((f) => ({
+    slug: f.slug,
+    icon: (f.icon && f.icon.trim()) ? f.icon.trim() : (SLUG_ICON_FALLBACK[f.slug] ?? "Building"),
+    title: f.title,
+    description: f.description || "Learn more about this formation.",
+    benefits: Array.isArray(f.benefits) && f.benefits.length > 0 ? f.benefits.slice(0, 4) : ["Benefit details coming soon."],
+    href: f.href,
+    highlight: f.highlight ?? "",
+  }));
+}
 
-export function CompanyFormationSection() {
+const containerVariants = {
+  hidden: { opacity: 0 },
+  visible: {
+    opacity: 1,
+    transition: { staggerChildren: 0.1 },
+  },
+};
+
+const itemVariants = {
+  hidden: { opacity: 0, y: 30 },
+  visible: { opacity: 1, y: 0, transition: { duration: 0.5 } },
+};
+
+interface CompanyFormationSectionProps {
+  apiFormations?: { slug: string; icon?: string; title: string; description: string; benefits?: string[]; href: string; highlight?: string }[] | null;
+}
+
+const HOME_FORMATIONS_LIMIT = 3;
+
+export function CompanyFormationSection({ apiFormations }: CompanyFormationSectionProps = {}) {
+
+  const raw = apiFormations && apiFormations.length > 0 ? buildCardsFromApi(apiFormations) : defaultFormations;
+  const formations = raw.slice(0, HOME_FORMATIONS_LIMIT);
   return (
     <section className="section-padding section-dark" aria-labelledby="formation-heading">
       <div className="container mx-auto px-4">
@@ -71,7 +125,9 @@ export function CompanyFormationSection() {
 
         {/* Formation Cards */}
         <div className="grid lg:grid-cols-3 gap-8">
-          {formations.map((formation, index) => (
+          {formations.map((formation, index) => {
+            const IconComponent = LUCIDE_ICON_MAP[formation.icon] ?? DEFAULT_ICON;
+            return (
             <motion.div
               key={formation.title}
               initial={{ opacity: 0, y: 30 }}
@@ -88,14 +144,14 @@ export function CompanyFormationSection() {
                   {/* Highlight Badge */}
                   <div className="absolute -top-3 right-6" style={{ zIndex: 20 }}>
                     <span className="inline-block px-4 py-1.5 bg-primary text-primary-foreground text-xs font-semibold rounded-full shadow-lg">
-                      {formation.highlight}
+                      Best Value
                     </span>
                   </div>
 
                   {/* Icon */}
                   <div className="flex items-center gap-4 mb-6">
                     <div className="w-14 h-14 rounded-xl bg-primary/20 flex items-center justify-center">
-                      <formation.icon className="h-7 w-7 text-primary" />
+                      <IconComponent className="h-7 w-7 text-primary" />
                     </div>
                     <div>
                       <h3 className="text-2xl font-bold">{formation.title}</h3>
@@ -126,7 +182,8 @@ export function CompanyFormationSection() {
                 </motion.div>
               </Link>
             </motion.div>
-          ))}
+            );
+          })}
         </div>
 
         {/* Compare CTA */}

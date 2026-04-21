@@ -1,5 +1,5 @@
 import HubServices from "../../../components/HubServices";
 
 export default function HubCmsServicesPage() {
-  return <HubServices />;
+  return <HubServices serviceType="service" />;
 }

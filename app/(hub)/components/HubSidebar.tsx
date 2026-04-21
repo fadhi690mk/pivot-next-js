@@ -7,7 +7,7 @@ import {
   LayoutDashboard, Users, Kanban, Newspaper, Wrench, Settings, LogOut,
   ChevronLeft, ChevronDown, Image, Star, MessageSquare,
   Calculator, Shield, UserCog, Megaphone, History, FileText, Landmark,
-  Rocket,
+  Rocket, Building2,
 } from "lucide-react";
 import { useState, useMemo, useEffect, useCallback } from "react";
 import { toast } from "@/components/ui/sonner";
@@ -45,6 +45,7 @@ const navSections: NavSection[] = [
     items: [
       { to: "/hub/cms/hero", icon: Image, label: "Hero Slides" },
       { to: "/hub/cms/services", icon: Wrench, label: "Services" },
+      { to: "/hub/cms/formations", icon: Building2, label: "Formation" },
       { to: "/hub/cms/blog", icon: Newspaper, label: "Blog Posts" },
       { to: "/hub/cms/news", icon: Megaphone, label: "News" },
       { to: "/hub/cms/team", icon: UserCog, label: "Team" },
@@ -72,7 +73,7 @@ const navSections: NavSection[] = [
 ];
 
 export function HubSidebar() {
-  const { user, menu, logout } = useHubAuth();
+  const { user, menu, permissions, logout } = useHubAuth();
   const [collapsed, setCollapsed] = useState(false);
   const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({
     "Content Management": true,
@@ -81,7 +82,35 @@ export function HubSidebar() {
   const [deploySecondsLeft, setDeploySecondsLeft] = useState(0);
   const [deploying, setDeploying] = useState(false);
   const pathname = usePathname();
-  const allowedPaths = useMemo(() => new Set(menu.map((m) => m.to)), [menu]);
+  
+  const allowedPaths = useMemo(() => {
+    const paths = new Set(menu.map((m) => m.to));
+    
+    // Map routes to their required permissions
+    const permissionMap: Record<string, string> = {
+      "/hub/cms/hero": "cms.hero.view",
+      "/hub/cms/services": "cms.services.view",
+      "/hub/cms/formations": "cms.formations.view",
+      "/hub/cms/blog": "cms.blog.view",
+      "/hub/cms/news": "cms.news.view",
+      "/hub/cms/team": "cms.team.view",
+      "/hub/cms/clients": "cms.clients.view",
+      "/hub/cms/agencies": "cms.agencies.view",
+      "/hub/cms/testimonials": "cms.testimonials.view",
+      "/hub/cms/faqs": "cms.faqs.view",
+      "/hub/config/calculator": "config.calculator.view",
+      "/hub/config/roles": "config.roles.view",
+    };
+    
+    // Add routes if user has the corresponding permission
+    Object.entries(permissionMap).forEach(([route, perm]) => {
+      if (permissions.includes(perm)) {
+        paths.add(route);
+      }
+    });
+    
+    return paths;
+  }, [menu, permissions]);
 
   const toggleSection = (label: string) => {
     setExpandedSections((prev) => ({ ...prev, [label]: !prev[label] }));

@@ -26,7 +26,6 @@ export default async function ServicesPage() {
     apiList && apiList.length > 0
       ? apiList.map((s) => mapServiceListItem(s))
       : FALLBACK_SERVICES;
-
   return (
     <div className="min-h-screen">
       <Header />

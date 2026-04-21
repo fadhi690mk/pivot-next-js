@@ -47,12 +47,13 @@ interface RelatedServiceItem {
 }
 
 interface ServiceDetailPageProps {
+  service_type: string; // e.g. "formation", "visa", used for analytics or conditional UI if needed
   service: ServiceDataFromServer;
   /** When provided (e.g. from API), used instead of getRelatedServices(service.slug) */
   relatedServices?: RelatedServiceItem[];
 }
 
-export function ServiceDetailPage({ service, relatedServices: relatedFromProps }: ServiceDetailPageProps) {
+export function ServiceDetailPage({service_type, service, relatedServices: relatedFromProps }: ServiceDetailPageProps) {
   const contactPhone = service.teamLead?.phone ?? DEFAULT_PHONE;
   const contactWa = toWhatsAppNumber(service.teamLead?.phone);
 
@@ -77,7 +78,7 @@ export function ServiceDetailPage({ service, relatedServices: relatedFromProps }
         <div className="container mx-auto px-4">
           <Breadcrumbs
             items={[
-              { label: "Services", href: "/services" },
+              { label: service_type === "service" ? "Services" : "Company Formation", href: `/${service_type === "service" ? "services" : "company-formation"}` },
               { label: service.shortTitle }
             ]}
           />
@@ -181,7 +182,7 @@ export function ServiceDetailPage({ service, relatedServices: relatedFromProps }
                         <IconComponent className="h-6 w-6 text-primary" aria-hidden />
                       </div>
                       <div>
-                        <p className="font-semibold">{service.subServices.length}+ Services</p>
+                        <p className="font-semibold">{service.subServices.length}+ {service_type === "service" ? "Services" : "Formation Options"}</p>
                         <p className="text-sm text-muted-foreground">Available in this category</p>
                       </div>
                     </div>
@@ -193,16 +194,18 @@ export function ServiceDetailPage({ service, relatedServices: relatedFromProps }
         </section>
 
         {/* Sub-Services Grid */}
-        <section className="section-padding bg-gradient-to-b from-secondary/20 to-background" aria-labelledby="sub-services-heading">
-          <div className="container mx-auto px-4">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
+        {/* This section can be conditionally rendered only if service.subServices.length > 0, but for better analytics and to encourage exploration, we show it even if empty with a message */}
+        {service.subServices.length > 0 ? (
+          <section className="section-padding bg-gradient-to-b from-secondary/20 to-background" aria-labelledby="sub-services-heading">
+            <div className="container mx-auto px-4">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true }}
               className="text-center mb-12"
             >
               <h2 id="sub-services-heading" className="text-2xl md:text-3xl font-display font-bold mb-4">
-                Our <span className="text-gradient-gold">{service.shortTitle}</span> Services
+                Our <span className="text-gradient-gold">{service.shortTitle}</span> {service_type === "service" ? "Services" : "Formation Options"}
               </h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
                 Comprehensive solutions tailored to your specific needs
@@ -219,7 +222,7 @@ export function ServiceDetailPage({ service, relatedServices: relatedFromProps }
                   transition={{ delay: index * 0.05 }}
                 >
                   <Link
-                    href={`/services/${service.slug}/${subService.id}`}
+                    href={`/${service_type === "service" ? "services" : "company-formation"}/${service.slug}/${subService.id}`}
                     className="block card-premium p-6 h-full group hover:border-primary/50 transition-colors focus-ring"
                   >
                     <h3 className="font-bold text-lg mb-2 group-hover:text-primary transition-colors">
@@ -249,7 +252,7 @@ export function ServiceDetailPage({ service, relatedServices: relatedFromProps }
             </div>
           </div>
         </section>
-
+        ) : (<></>)}
         {/* Benefits & Documents */}
         <section className="section-padding" aria-labelledby="benefits-heading">
           <div className="container mx-auto px-4">
@@ -573,10 +576,12 @@ export function ServiceDetailPage({ service, relatedServices: relatedFromProps }
         </section>
 
         {/* Related Services */}
-        <RelatedServices
-          services={relatedServicesFormatted}
-          currentServiceId={service.id}
-        />
+        {service_type === "service" && (
+          <RelatedServices
+            services={relatedServicesFormatted}
+            currentServiceId={service.id}
+          />
+        )}
       </main>
 
       <Footer />

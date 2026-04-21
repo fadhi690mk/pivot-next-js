@@ -8,6 +8,7 @@ export interface FormationStep {
 
 export interface FormationDetail {
   id: string;
+  slug: string;
   icon: keyof typeof import("lucide-react");
   title: string;
   tagline: string;
@@ -25,6 +26,7 @@ export interface FormationDetail {
 export const formationDetails: Record<string, FormationDetail> = {
   mainland: {
     id: "mainland",
+    slug: "mainland",
     icon: "Building2",
     title: "Mainland Company Formation",
     tagline: "Establish Your Business in the Heart of UAE",
@@ -70,6 +72,7 @@ export const formationDetails: Record<string, FormationDetail> = {
   },
   freezone: {
     id: "freezone",
+    slug: "freezone",
     icon: "Globe2",
     title: "Freezone Company Formation",
     tagline: "100% Foreign Ownership with Tax Benefits",
@@ -115,6 +118,7 @@ export const formationDetails: Record<string, FormationDetail> = {
   },
   offshore: {
     id: "offshore",
+    slug: "offshore",
     icon: "Anchor",
     title: "Offshore Company Formation",
     tagline: "International Operations & Asset Protection",

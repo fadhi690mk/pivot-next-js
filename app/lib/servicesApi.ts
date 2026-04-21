@@ -21,6 +21,7 @@ export interface ApiServiceListItem {
   sub_services?: Array<{ id: string; title: string; slug: string }>;
   /** Lucide icon name for cards (e.g. Building2, Plane). */
   icon?: string;
+  benefits?: { text?: string }[];
 }
 
 export interface ApiServiceDetail extends ApiServiceListItem {
@@ -82,7 +83,6 @@ async function fetchJson<T>(path: string): Promise<T | null> {
   try {
     const url = getApiUrl(path);
     const res = await fetch(url, { next: { revalidate: 60 } });
-    console.log(`Fetched ${url}:`, res);
     if (!res.ok) return null;
     return (await res.json()) as T;
   } catch {
@@ -92,7 +92,7 @@ async function fetchJson<T>(path: string): Promise<T | null> {
 
 /** Public: list of published services. Returns null on error. */
 export async function fetchServicesList(): Promise<ApiServiceListItem[] | null> {
-  const data = await fetchJson<{ results?: ApiServiceListItem[] }>("/api/cms/services/");
+  const data = await fetchJson<{ results?: ApiServiceListItem[] }>("/api/cms/services/?service_type=service");
   if (!data || !Array.isArray(data.results)) return null;
   return data.results;
 }
@@ -100,6 +100,13 @@ export async function fetchServicesList(): Promise<ApiServiceListItem[] | null> 
 /** Public: single service by slug. Returns null if not found. */
 export async function fetchServiceBySlug(slug: string): Promise<ApiServiceDetail | null> {
   return fetchJson<ApiServiceDetail>(`/api/cms/services/${encodeURIComponent(slug)}/`);
+}
+
+/** Public: list of published services. Returns null on error. */
+export async function fetchFormationsList(): Promise<ApiServiceListItem[] | null> {
+  const data = await fetchJson<{ results?: ApiServiceListItem[] }>("/api/cms/services/?service_type=company_formation");
+  if (!data || !Array.isArray(data.results)) return null;
+  return data.results;
 }
 
 /** Public: sub-service by parent slug and sub slug. Returns null if not found. */
@@ -135,6 +142,25 @@ export function mapServiceListItem(s: ApiServiceListItem): {
   };
 }
 
+export function mapFormationListItem(s: ApiServiceDetail): {
+  slug: string;
+  title: string;
+  description: string;
+  href: string;
+  icon: string;
+  benefits: string[];
+  highlight: string;
+} {
+  return {
+    slug: s.slug,
+    title: s.title,
+    description: (s.tagline || s.description || "").trim(),
+    href: `/company-formation/${s.slug}`,
+    icon: (s.icon || "").trim() || "Building",
+    benefits: s.benefits?.map(b => b.text ?? "").filter(Boolean) ?? [],
+    highlight: s.offer_badge || "",
+  };
+}
 /** Slug to icon key for service/sub-service pages (matches lucide icon names). */
 export const SLUG_TO_ICON_KEY: Record<string, string> = {
   "business-setup": "Building2",
@@ -323,5 +349,34 @@ export function mapApiSubServiceToSubServiceDetail(api: ApiSubServiceDetail): Ma
     metaDescription: api.meta_description ?? api.description ?? "",
     keywords: api.meta_keywords ? api.meta_keywords.split(",").map((k) => k.trim()) : [],
     teamLead,
+  };
+}
+
+/** Map API service detail to FormationDetail for company formation pages. */
+export function mapApiFormationToFormationDetail(api: ApiServiceDetail): import("@/data/companyFormationData").FormationDetail {
+  const iconKey = (api.icon ?? "Building2") as any;
+  const whatsappText = `Hello%2C%20I%20would%20like%20to%20know%20more%20about%20${encodeURIComponent(api.title)}%20in%20UAE.`;
+  
+  return {
+    id: api.id,
+    slug: api.slug,
+    icon: iconKey,
+    title: api.title,
+    tagline: api.tagline ?? api.short_title ?? api.title,
+    description: (api.description ?? "").trim(),
+    longDescription: (api.long_description ?? api.description ?? "").trim(),
+    benefits: (api.benefits ?? []).map((b) => b.text ?? "").filter(Boolean),
+    requirements: (api.required_documents ?? []).map((d) => d.text ?? "").filter(Boolean),
+    timeline: api.timeline ?? "Varies",
+    priceFrom: api.starting_price ?? "Contact us",
+    steps: (api.process_steps ?? [])
+      .map((p) => ({
+        step: p.step_number ?? 0,
+        title: p.title ?? "",
+        description: p.description ?? "",
+      }))
+      .filter((s) => s.step > 0),
+    faqs: (api.faqs ?? []).map((f) => ({ question: f.question ?? "", answer: f.answer ?? "" })).filter((f) => f.question),
+    whatsappText,
   };
 }

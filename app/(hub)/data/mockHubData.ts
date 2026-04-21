@@ -27,6 +27,7 @@ export const ALL_PERMISSIONS = [
   "leads.view", "leads.create", "leads.edit", "leads.delete", "leads.assign",
   "cms.blog.view", "cms.blog.create", "cms.blog.edit", "cms.blog.publish", "cms.blog.delete",
   "cms.services.view", "cms.services.edit", "cms.services.publish",
+  "cms.formations.view", "cms.formations.edit", "cms.formations.publish",
   "cms.hero.edit", "cms.team.edit", "cms.clients.edit", "cms.testimonials.edit",
   "cms.news.edit", "cms.faq.edit",
   "config.calculator", "config.search", "config.roles",

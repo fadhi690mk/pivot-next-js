@@ -289,7 +289,7 @@ export function CostCalculator() {
       `• Business Activity: ${activity}\n` +
       `• Jurisdiction: ${jurisdiction}\n` +
       `• Service: ${serviceLine}\n\n` +
-      `Estimated Cost: AED ${calculateTotal().toLocaleString()}\n\n` +
+      `Estimated Cost: SAR ${calculateTotal().toLocaleString()}\n\n` +
       `Contact: ${formData.phone}, ${formData.email}`
     );
   };
@@ -355,7 +355,7 @@ export function CostCalculator() {
                       <div className="text-sm text-muted-foreground">{jur.description}</div>
                     </div>
                     <div className="text-right">
-                      <div className="text-primary font-bold">AED {(jur.basePrice ?? jur.base_price).toLocaleString()}</div>
+                      <div className="text-primary font-bold">SAR {(jur.basePrice ?? jur.base_price).toLocaleString()}</div>
                       <div className="text-xs text-muted-foreground">Starting from</div>
                     </div>
                   </button>
@@ -472,17 +472,17 @@ export function CostCalculator() {
             <div className="p-6 rounded-lg bg-gradient-to-br from-primary/20 to-primary/5 border border-primary/30 mb-6">
               <div className="text-center mb-4">
                 <div className="text-sm text-muted-foreground mb-1">Estimated Total</div>
-                <div className="text-4xl font-display font-bold text-primary">AED {calculateTotal().toLocaleString()}</div>
+                <div className="text-4xl font-display font-bold text-primary">SAR {calculateTotal().toLocaleString()}</div>
                 <div className="text-xs text-muted-foreground mt-1">*Final price may vary</div>
               </div>
               <div className="space-y-2 text-sm border-t border-border/50 pt-4">
                 <div className="flex justify-between">
                   <span>Jurisdiction ({formData.jurisdiction})</span>
-                  <span>AED {jurAmount.toLocaleString()}</span>
+                  <span>SAR {jurAmount.toLocaleString()}</span>
                 </div>
                 <div className="flex justify-between">
                   <span>{formData.subServiceTitle || formData.serviceTitle || "Service"}</span>
-                  <span>AED {serviceAmount.toLocaleString()}</span>
+                  <span>SAR {serviceAmount.toLocaleString()}</span>
                 </div>
               </div>
             </div>

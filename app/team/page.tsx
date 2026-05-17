@@ -1,5 +1,5 @@
 import { fetchTeamList } from "@/lib/teamApi";
-import { teamMembers as staticTeamMembers } from "@/data/teamData";
+import { teamMembers as staticTeamMembers, isLegacyTeamData } from "@/data/teamData";
 import TeamPageClient from "./TeamPageClient";
 
 /**
@@ -9,6 +9,7 @@ import TeamPageClient from "./TeamPageClient";
  */
 export default async function TeamPage() {
   const team = await fetchTeamList();
-  const initialTeam = team.length > 0 ? team : staticTeamMembers;
+  const initialTeam =
+    team.length > 0 && !isLegacyTeamData(team) ? team : staticTeamMembers;
   return <TeamPageClient initialTeam={initialTeam} />;
 }

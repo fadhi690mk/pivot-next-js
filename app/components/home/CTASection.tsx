@@ -1,6 +1,7 @@
 import { motion } from "framer-motion";
 import Link from "next/link";
 import { Calculator, MessageCircle, Phone, ArrowRight, Sparkles } from "lucide-react";
+import { CONTACT, whatsappLink } from "@/lib/siteConfig";
 
 export function CTASection() {
   return (
@@ -30,35 +31,35 @@ export function CTASection() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gold/20 text-gold text-sm font-medium mb-6"
           >
             <Sparkles className="h-4 w-4" />
-            Limited Time Offer: 20% Off All Services
+            Premium Travel Services in Riyadh
           </motion.div>
 
           <h2 id="cta-heading" className="text-4xl md:text-5xl lg:text-6xl font-display font-bold mb-6 text-white">
-            Ready to Start Your
+            Ready to Experience
             <br />
-            <span className="text-gradient-gold">Business Journey?</span>
+            <span className="text-gradient-gold">Premium Travel?</span>
           </h2>
 
           <p className="text-lg md:text-xl text-white/70 mb-10 max-w-2xl mx-auto">
-            Get a free consultation from our experts. Calculate your costs, understand the process, and start your
-            business in UAE with confidence.
+            Contact Pivot Travels today for personalized travel solutions tailored to your needs—from business class
+            flights to VIP transfers and luxury accommodations.
           </p>
 
           {/* CTA Buttons */}
           <div className="flex flex-wrap justify-center gap-4 mb-12">
-            <Link href="/calculator">
+            <Link href="/contact">
               <motion.button
                 className="btn-gold rounded-xl text-lg flex flex-row"
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
               >
                 <Calculator className="h-5 w-5 mr-2" />
-                Calculate Your Cost
+                Get a Free Quote
                 <ArrowRight className="h-5 w-5 ml-2" />
               </motion.button>
             </Link>
 
-            <a href="https://wa.me/971586323869?text=Hello%2C%20I%20am%20ready%20to%20start%20my%20business%20journey.%20Please%20help%20me%20get%20started." target="_blank" rel="noopener noreferrer">
+            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
               <motion.button
                 className="flex items-center gap-2 px-8 py-4 bg-[#25D366] text-white font-semibold rounded-xl text-lg"
                 whileHover={{ scale: 1.05 }}
@@ -69,7 +70,7 @@ export function CTASection() {
               </motion.button>
             </a>
 
-            <a href="tel:+971586323869">
+            <a href={`tel:${CONTACT.phonePrimaryTel}`}>
               <motion.button
                 className="flex items-center gap-2 px-8 py-4 border-2 border-gold text-gold font-semibold rounded-xl text-lg hover:bg-gold/10"
                 whileHover={{ scale: 1.05 }}

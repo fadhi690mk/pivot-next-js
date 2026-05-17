@@ -53,7 +53,7 @@ export const formationDetails: Record<string, FormationDetail> = {
       "Office lease agreement (Ejari)",
     ],
     timeline: "7-14 business days",
-    priceFrom: "AED 15,000",
+    priceFrom: "SAR 15,000",
     steps: [
       { step: 1, title: "Choose Business Activity", description: "Select from 2,000+ available business activities that align with your business goals." },
       { step: 2, title: "Select Trade Name", description: "Reserve a unique trade name that complies with DED naming conventions and guidelines." },
@@ -99,7 +99,7 @@ export const formationDetails: Record<string, FormationDetail> = {
       "No Objection Certificate (if UAE resident)",
     ],
     timeline: "3-7 business days",
-    priceFrom: "AED 12,000",
+    priceFrom: "SAR 12,000",
     steps: [
       { step: 1, title: "Select Freezone", description: "Choose the most suitable freezone based on your business activity, budget, and location preference." },
       { step: 2, title: "Choose License Type", description: "Select between trading, service, or industrial license based on your business operations." },
@@ -145,7 +145,7 @@ export const formationDetails: Record<string, FormationDetail> = {
       "Notarized documents (if applicable)",
     ],
     timeline: "5-10 business days",
-    priceFrom: "AED 8,000",
+    priceFrom: "SAR 8,000",
     steps: [
       { step: 1, title: "Choose Jurisdiction", description: "Select the most suitable offshore jurisdiction (JAFZA Offshore or RAK ICC) based on your business needs." },
       { step: 2, title: "Reserve Company Name", description: "Submit your preferred company name for approval by the offshore registry authority." },

@@ -25,14 +25,14 @@ export async function generateMetadata({
         description: api.meta_description ?? api.description ?? undefined,
         images: api.hero_image ? [getMediaUrl(api.hero_image)] : undefined,
         type: "website",
-        url: `https://alawamer.ae/services/${api.slug}`,
+        url: `https://pivot-travels.com/services/${api.slug}`,
       },
       twitter: {
         card: "summary_large_image",
         title: api.meta_title ?? api.title,
         description: api.meta_description ?? api.description ?? undefined,
       },
-      alternates: { canonical: `https://alawamer.ae/services/${api.slug}` },
+      alternates: { canonical: `https://pivot-travels.com/services/${api.slug}` },
     };
   }
   const service = getServiceBySlug(slug);
@@ -48,7 +48,7 @@ export async function generateMetadata({
       description: service.metaDescription,
       images: [service.heroImage],
       type: "website",
-      url: `https://alawamer.ae/services/${service.slug}`,
+      url: `https://pivot-travels.com/services/${service.slug}`,
     },
     twitter: {
       card: "summary_large_image",
@@ -56,7 +56,7 @@ export async function generateMetadata({
       description: service.metaDescription,
       images: [service.heroImage],
     },
-    alternates: { canonical: `https://alawamer.ae/services/${service.slug}` },
+    alternates: { canonical: `https://pivot-travels.com/services/${service.slug}` },
   };
 }
 
@@ -87,7 +87,7 @@ export default async function Page({
       "@type": "Service",
       name: mapped.title,
       description: mapped.description,
-      provider: { "@type": "Organization", name: "Al Awamer Al Sareeah", url: "https://alawamer.ae" },
+      provider: { "@type": "Organization", name: "Pivot Travels & Tourism", url: "https://pivot-travels.com" },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
       serviceType: mapped.title,
       offers: {
@@ -95,7 +95,7 @@ export default async function Page({
         priceSpecification: {
           "@type": "PriceSpecification",
           price: mapped.startingPrice.replace(/[^0-9]/g, "") || "0",
-          priceCurrency: "AED",
+          priceCurrency: "SAR",
           description: `Starting from ${mapped.startingPrice}`,
         },
       },
@@ -130,7 +130,7 @@ export default async function Page({
       "@type": "Service",
       name: service.title,
       description: service.description,
-      provider: { "@type": "Organization", name: "Al Awamer Al Sareeah", url: "https://alawamer.ae" },
+      provider: { "@type": "Organization", name: "Pivot Travels & Tourism", url: "https://pivot-travels.com" },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
       serviceType: service.title,
       offers: {
@@ -138,7 +138,7 @@ export default async function Page({
         priceSpecification: {
           "@type": "PriceSpecification",
           price: service.startingPrice.replace(/[^0-9]/g, ""),
-          priceCurrency: "AED",
+          priceCurrency: "SAR",
           description: `Starting from ${service.startingPrice}`,
         },
       },

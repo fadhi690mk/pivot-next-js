@@ -63,7 +63,7 @@ function LeadCard({ lead, onDragStart }: { lead: Lead; onDragStart: (e: React.Dr
         {lead.company && <p className="text-[11px] text-slate-500 mb-2">{lead.company}</p>}
         <p className="text-xs text-slate-600 mb-2">{lead.serviceInterest}{lead.subService ? ` → ${lead.subService}` : ""}</p>
         <div className="flex items-center justify-between">
-          <span className="text-xs font-semibold text-slate-900">AED {lead.estimatedValue.toLocaleString()}</span>
+          <span className="text-xs font-semibold text-slate-900">SAR {lead.estimatedValue.toLocaleString()}</span>
           <span className="text-[10px] text-slate-400">{lead.assignedTo.split(" ").slice(0, 2).join(" ")}</span>
         </div>
       </Link>
@@ -179,7 +179,7 @@ export default function HubPipeline() {
                     {stageLeads.length}
                   </span>
                 </div>
-                <p className="text-xs text-slate-500">AED {value.toLocaleString()}</p>
+                <p className="text-xs text-slate-500">SAR {value.toLocaleString()}</p>
               </div>
 
               <div className={`p-2 space-y-2 min-h-[200px] max-h-[calc(100vh-250px)] overflow-y-auto transition-colors ${isDragOver ? "bg-blue-50/50" : ""}`}>

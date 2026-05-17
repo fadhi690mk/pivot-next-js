@@ -90,9 +90,9 @@ Best for international operations and asset protection:
 
 | Setup Type | Starting Cost | Timeline |
 |------------|--------------|----------|
-| Mainland | AED 15,000 | 7-14 days |
-| Free Zone | AED 12,000 | 3-7 days |
-| Offshore | AED 8,000 | 5-10 days |
+| Mainland | SAR 15,000 | 7-14 days |
+| Free Zone | SAR 12,000 | 3-7 days |
+| Offshore | SAR 8,000 | 5-10 days |
 
 ## Conclusion
 
@@ -160,7 +160,7 @@ Free zones are designated economic areas with special regulations and benefits.
 | Govt. Contracts | Eligible | Not eligible |
 | Tax Benefits | Standard | Enhanced |
 | Setup Time | 7-14 days | 3-7 days |
-| Starting Cost | AED 15,000+ | AED 12,000+ |
+| Starting Cost | SAR 15,000+ | SAR 12,000+ |
 
 ## Which Should You Choose?
 
@@ -221,9 +221,9 @@ Introduced in 2019, the Golden Visa grants:
 ## Eligibility Categories
 
 ### Investors
-- Real estate investment of AED 2 million+
-- Company shares or deposits of AED 2 million+
-- Business owners with capital of AED 2 million+
+- Real estate investment of SAR 2 million+
+- Company shares or deposits of SAR 2 million+
+- Business owners with capital of SAR 2 million+
 
 ### Entrepreneurs
 - Owners of successful startups
@@ -284,9 +284,9 @@ Receive Golden Visa stamp upon approval.
 
 | Category | Approximate Cost |
 |----------|-----------------|
-| Investor (10-year) | AED 3,000-5,000 |
-| Specialist (5-year) | AED 2,500-4,000 |
-| Student (5-year) | AED 2,000-3,000 |
+| Investor (10-year) | SAR 3,000-5,000 |
+| Specialist (5-year) | SAR 2,500-4,000 |
+| Student (5-year) | SAR 2,000-3,000 |
 
 *Costs exclude medical, Emirates ID, and attestation fees
 
@@ -328,70 +328,70 @@ Dubai's free zones offer over 2,000 business activities. Here are the top 10 mos
 The most versatile license allowing import/export of multiple product categories.
 
 **Best For:** Entrepreneurs wanting flexibility
-**Cost:** From AED 15,000/year
+**Cost:** From SAR 15,000/year
 
 ## 2. E-commerce
 
 Online retail is booming in the UAE with over 90% internet penetration.
 
 **Best For:** Online retailers, dropshippers
-**Cost:** From AED 12,000/year
+**Cost:** From SAR 12,000/year
 
 ## 3. IT Consultancy
 
 Tech consulting services for businesses implementing digital solutions.
 
 **Best For:** IT professionals, tech consultants
-**Cost:** From AED 15,000/year
+**Cost:** From SAR 15,000/year
 
 ## 4. Management Consultancy
 
 Business advisory services covering strategy, operations, and growth.
 
 **Best For:** Experienced business professionals
-**Cost:** From AED 12,000/year
+**Cost:** From SAR 12,000/year
 
 ## 5. Marketing Services
 
 Digital marketing, advertising, and brand consulting services.
 
 **Best For:** Marketing professionals, agencies
-**Cost:** From AED 12,000/year
+**Cost:** From SAR 12,000/year
 
 ## 6. Media Production
 
 Video production, content creation, and media services.
 
 **Best For:** Content creators, production houses
-**Cost:** From AED 20,000/year (Dubai Media City)
+**Cost:** From SAR 20,000/year (Dubai Media City)
 
 ## 7. Software Development
 
 Creating and selling software solutions and applications.
 
 **Best For:** Developers, tech startups
-**Cost:** From AED 15,000/year
+**Cost:** From SAR 15,000/year
 
 ## 8. Education & Training
 
 Corporate training, tutoring, and educational services.
 
 **Best For:** Educators, trainers, coaches
-**Cost:** From AED 12,000/year
+**Cost:** From SAR 12,000/year
 
 ## 9. Event Management
 
 Planning and executing corporate events, exhibitions, and conferences.
 
 **Best For:** Event planners, organizers
-**Cost:** From AED 15,000/year
+**Cost:** From SAR 15,000/year
 
 ## 10. Health & Wellness
 
 Fitness training, wellness coaching, and health consulting.
 
 **Best For:** Fitness professionals, wellness experts
-**Cost:** From AED 12,000/year
+**Cost:** From SAR 12,000/year
 
 ## Choosing the Right Activity
 
@@ -618,8 +618,8 @@ Bank reviews:
 
 | Bank Type | Min. Balance | Monthly Fee | Setup Time |
 |-----------|-------------|-------------|------------|
-| Local | AED 10,000-25,000 | AED 50-100 | 2-3 weeks |
-| International | AED 50,000-100,000 | AED 100-200 | 3-4 weeks |
+| Local | SAR 10,000-25,000 | SAR 50-100 | 2-3 weeks |
+| International | SAR 50,000-100,000 | SAR 100-200 | 3-4 weeks |
 
 ## Our Assistance
 
@@ -730,7 +730,7 @@ This growth reflects Dubai's continued attractiveness as a business destination 
     content: `The Federal Tax Authority (FTA) has published comprehensive guidelines for the implementation of the UAE's corporate tax regime.
 
 Key points covered:
-- 9% tax rate for profits exceeding AED 375,000
+- 9% tax rate for profits exceeding SAR 375,000
 - Free zone tax incentives and qualifying conditions
 - Transfer pricing rules
 - Tax group provisions

@@ -168,7 +168,7 @@ export function SubServiceDetailPage({
                     Get Free Quote
                   </a>
                   <Link
-                    href={`/calculator?service=${subService.parentSlug}&sub=${subService.slug}`}
+                    href="/contact"
                     className="px-6 py-4 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/10 transition-colors flex items-center gap-2 focus-ring"
                   >
                     Calculate Cost

@@ -10,22 +10,11 @@ import type { HeroSlideData } from "@/components/home/HeroSection";
 import { fetchServicesList,fetchFormationsList, mapServiceListItem, mapFormationListItem,mapApiFormationToFormationDetail, fetchServiceBySlug} from "@/lib/servicesApi";
 import { fetchBlogList } from "@/lib/blogApi";
 import { fetchNewsList } from "@/lib/newsApi";
-import { formationDetails } from "@/data/companyFormationData";
+import { SEO, SITE_NAME_FULL } from "@/lib/siteConfig";
 
-const SITE_NAME = "Al Awamer Al Sareeah";
-const DEFAULT_DESCRIPTION =
-  "UAE business setup, company formation, visa services, PRO and legal support. Mainland, freezone and offshore. Government approved, fast processing.";
-const DEFAULT_KEYWORDS = [
-  "UAE business setup",
-  "company formation UAE",
-  "Dubai freezone",
-  "mainland company",
-  "Golden Visa UAE",
-  "visa services Dubai",
-  "PRO services UAE",
-  "business license UAE",
-  "Al Awamer",
-].join(", ");
+const SITE_NAME = SITE_NAME_FULL;
+const DEFAULT_DESCRIPTION = SEO.defaultDescription;
+const DEFAULT_KEYWORDS = SEO.defaultKeywords;
 
 async function fetchHeroSlides(): Promise<HeroSlideData[] | null> {
   try {
@@ -132,16 +121,22 @@ async function fetchAgencies(): Promise<{ id: string; title: string; subtitle?: 
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: {
-    default: SITE_NAME,
-    template: `%s | ${SITE_NAME}`,
-  },
+  title: SEO.defaultTitle,
   description: DEFAULT_DESCRIPTION,
   keywords: DEFAULT_KEYWORDS,
+  alternates: { canonical: "/" },
   openGraph: {
-    title: SITE_NAME,
+    title: SEO.defaultTitle,
     description: DEFAULT_DESCRIPTION,
     type: "website",
+    url: "/",
+    images: [{ url: SEO.ogImage, alt: SITE_NAME }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SEO.defaultTitle,
+    description: DEFAULT_DESCRIPTION,
+    images: [SEO.ogImage],
   },
 };
 
@@ -167,13 +162,13 @@ export default async function Home() {
     <HomeClient
       heroSlides={heroSlides}
       apiServices={apiServicesList}
-      apiFormations={apiFormationsList}
+      // apiFormations={apiFormationsList}
       apiClients={apiClients}
       apiAgencies={apiAgencies}
       apiTestimonials={apiTestimonials}
       apiFaqs={apiFaqs}
-      apiRecentBlogs={blogList}
-      apiRecentNews={newsList}
+      // apiRecentBlogs={blogList}
+      // apiRecentNews={newsList}
     />
   );
 }

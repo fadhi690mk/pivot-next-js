@@ -1,5 +1,7 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { SEO, SITE_NAME_FULL, SITE_URL } from "@/lib/siteConfig";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { FloatingButtons } from "@/components/layout/FloatingButtons";
@@ -8,16 +10,30 @@ import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { fetchServicesList, mapServiceListItem } from "@/lib/servicesApi";
 import { ServicesPageClient, type ServicesPageItem } from "./ServicesPageClient";
 
+export const metadata: Metadata = {
+  title: "Premium Business Class Travel Services - Pivot Travels Riyadh",
+  description:
+    "Explore Pivot Travels' premium business class travel services in Riyadh. Luxury flights, corporate travel, VIP transfers, hotel bookings, and more.",
+  keywords:
+    "business class travel services Riyadh, luxury travel packages Saudi Arabia, corporate travel management, VIP airport transfers, premium hotel bookings Riyadh",
+  alternates: { canonical: `${SITE_URL}/services` },
+  openGraph: {
+    title: `Premium Travel Services | ${SITE_NAME_FULL}`,
+    description:
+      "Comprehensive business class travel services and standard travel solutions tailored for corporate and leisure travelers in Saudi Arabia.",
+    url: `${SITE_URL}/services`,
+    type: "website",
+    images: [{ url: SEO.ogImage, alt: SITE_NAME_FULL }],
+  },
+};
+
 const FALLBACK_SERVICES: ServicesPageItem[] = [
-  { slug: "business-setup", title: "Business Setup", description: "Complete company formation solutions for mainland, freezone, and offshore businesses in UAE.", href: "/services/business-setup", subServices: ["Trade License", "Commercial License", "Industrial License", "Professional License"] },
-  { slug: "golden-visa", title: "Golden Visa", description: "Long-term UAE residence visa for investors, entrepreneurs, executives, and specialized talents.", href: "/services/golden-visa", subServices: ["Investor Golden Visa", "Entrepreneur Golden Visa", "Executive Golden Visa", "Specialist Golden Visa"] },
-  { slug: "visa", title: "Visa Services", description: "All types of UAE visas including employment, investor, family, and Golden Visa assistance.", href: "/services/visa", subServices: ["Employment Visa", "Investor Visa", "Family Visa", "Visit Visa"] },
-  { slug: "pro", title: "PRO Services", description: "Government liaison, document processing, and administrative support for your business.", href: "/services/pro", subServices: ["Document Clearing", "Government Liaison", "License Renewal", "Trade Mark Registration"] },
-  { slug: "legal", title: "Legal Services", description: "Legal documentation, contracts, agreements, and compliance advisory services.", href: "/services/legal", subServices: ["Contract Drafting", "Legal Consultation", "Dispute Resolution", "Compliance Advisory"] },
-  { slug: "attestation", title: "Attestation", description: "Document attestation from embassies, ministries, and authorized authorities.", href: "/services/attestation", subServices: ["Embassy Attestation", "MOFA Attestation", "Certificate Attestation", "Document Legalization"] },
-  { slug: "translation", title: "Translation", description: "Certified legal translation services in Arabic, English, and other languages.", href: "/services/translation", subServices: ["Legal Translation", "Technical Translation", "Certified Translation", "Document Translation"] },
-  { slug: "digital", title: "Digital Solutions", description: "Website development, mobile apps, business software, and cloud hosting solutions.", href: "/services/digital", subServices: ["Website Development", "Mobile Apps", "E-commerce", "Business Software", "Cloud Hosting"] },
-  { slug: "external-approvals", title: "External Approvals", description: "Government approvals and NOC processing from all Dubai and UAE authorities.", href: "/services/external-approvals", subServices: ["KHDA Approvals", "Municipality Approvals", "RTA NOC", "RERA Registration", "SIRA Certification", "Customs Registration"] },
+  { slug: "business-class", title: "Premium Business Class Flights", description: "Exclusive access to business class seats on major airlines with priority booking, lounge access, and lie-flat comfort.", href: "/services", subServices: ["Priority check-in", "Executive lounges", "Premium dining", "Dedicated cabin crew"] },
+  { slug: "corporate-travel", title: "Corporate Travel Management", description: "Comprehensive travel solutions for businesses including group bookings and executive travel programs.", href: "/services", subServices: ["Account management", "Corporate rates", "Policy compliance", "Emergency support"] },
+  { slug: "vip-transfers", title: "VIP Airport Transfers", description: "Luxury ground transportation with premium vehicles and professional chauffeurs in Riyadh and across Saudi Arabia.", href: "/services", subServices: ["Airport transfers", "Meet and greet", "Flight tracking", "Corporate transport"] },
+  { slug: "hotel-bookings", title: "Luxury Hotel Bookings", description: "Premium accommodations at world-class hotels with exclusive rates, suite upgrades, and concierge services.", href: "/services", subServices: ["5-star partnerships", "Suite upgrades", "Late check-out", "Concierge"] },
+  { slug: "concierge", title: "Personalized Concierge", description: "Dedicated travel consultants for personalized assistance, special requests, and custom itinerary planning.", href: "/services", subServices: ["Event arrangements", "Restaurant reservations", "Entertainment bookings", "Custom itineraries"] },
+  { slug: "holiday-packages", title: "Holiday & Leisure Packages", description: "Carefully crafted vacation packages for families and individuals seeking memorable travel experiences.", href: "/services", subServices: ["All-inclusive packages", "Family destinations", "Adventure tours", "Seasonal deals"] },
 ];
 
 export default async function ServicesPage() {
@@ -41,10 +57,10 @@ export default async function ServicesPage() {
                 Our Services
               </span>
               <h1 className="text-4xl md:text-5xl font-display font-bold mb-6 text-white">
-                Comprehensive <span className="text-gradient-gold">Business Solutions</span>
+                Our Premium <span className="text-gradient-gold">Travel Services</span>
               </h1>
               <p className="text-white/70 text-lg">
-                From company formation to visa processing, we provide end-to-end support for your business journey in the UAE.
+                Comprehensive business class travel services and standard travel solutions tailored for corporate and leisure travelers in Saudi Arabia.
               </p>
             </div>
           </div>
@@ -60,19 +76,19 @@ export default async function ServicesPage() {
           <div className="container mx-auto px-4">
             <div className="card-premium p-12 text-center max-w-3xl mx-auto">
               <h2 className="text-3xl font-display font-bold mb-4 text-white">
-                Need Help Choosing the Right Service?
+                Ready to Experience Premium Travel?
               </h2>
               <p className="text-white/70 mb-8">
-                Our experts are here to guide you through every step of your business journey.
+                Contact our expert travel consultants to discuss your requirements and receive a personalized quote.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
-                <Link href="/calculator">
+                <Link href="/contact">
                   <button className="btn-gold flex items-center">
-                    Calculate Your Cost
+                    Get a Free Quote
                     <ArrowRight className="h-4 w-4 ml-2" />
                   </button>
                 </Link>
-                <a href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20a%20free%20consultation%20about%20your%20business%20services." target="_blank" rel="noopener noreferrer">
+                <a href="https://wa.me/966550518532?text=Hello%2C%20I%20would%20like%20a%20free%20consultation%20about%20premium%20travel%20services." target="_blank" rel="noopener noreferrer">
                   <button className="px-6 py-4 border-2 border-gold text-gold rounded-lg font-semibold hover:bg-gold/10 transition-colors">
                     Get Free Consultation
                   </button>

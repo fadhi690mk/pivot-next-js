@@ -27,14 +27,14 @@ export async function generateMetadata({
         description: api.meta_description ?? api.description ?? undefined,
         images: api.hero_image ? [getMediaUrl(api.hero_image)] : undefined,
         type: "website",
-        url: `https://alawamer.ae/services/${slug}/${subSlug}`,
+        url: `https://pivot-travels.com/services/${slug}/${subSlug}`,
       },
       twitter: {
         card: "summary_large_image",
         title: api.meta_title ?? api.title,
         description: api.meta_description ?? api.description ?? undefined,
       },
-      alternates: { canonical: `https://alawamer.ae/services/${slug}/${subSlug}` },
+      alternates: { canonical: `https://pivot-travels.com/services/${slug}/${subSlug}` },
     };
   }
   const subService = getSubServiceBySlug(slug, subSlug);
@@ -50,7 +50,7 @@ export async function generateMetadata({
       description: subService.metaDescription,
       images: [subService.heroImage],
       type: "website",
-      url: `https://alawamer.ae/services/${slug}/${subSlug}`,
+      url: `https://pivot-travels.com/services/${slug}/${subSlug}`,
     },
     twitter: {
       card: "summary_large_image",
@@ -58,7 +58,7 @@ export async function generateMetadata({
       description: subService.metaDescription,
       images: [subService.heroImage],
     },
-    alternates: { canonical: `https://alawamer.ae/services/${slug}/${subSlug}` },
+    alternates: { canonical: `https://pivot-travels.com/services/${slug}/${subSlug}` },
   };
 }
 
@@ -99,14 +99,14 @@ export default async function Page({
       "@type": "Service",
       name: mapped.title,
       description: mapped.longDescription,
-      provider: { "@type": "Organization", name: "Al Awamer Al Sareeah", url: "https://alawamer.ae" },
+      provider: { "@type": "Organization", name: "Pivot Travels & Tourism", url: "https://pivot-travels.com" },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
       serviceType: mapped.title,
       offers: {
         "@type": "AggregateOffer",
         lowPrice: mapped.startingPrice.replace(/[^0-9]/g, "") || "0",
         highPrice: mapped.priceTiers[mapped.priceTiers.length - 1]?.price.replace(/[^0-9]/g, "") || mapped.startingPrice.replace(/[^0-9]/g, "") || "0",
-        priceCurrency: "AED",
+        priceCurrency: "SAR",
         offerCount: mapped.priceTiers.length,
       },
       hasOfferCatalog: {
@@ -118,7 +118,7 @@ export default async function Page({
           name: tier.name,
           description: tier.description,
           price: tier.price.replace(/[^0-9]/g, "") || "0",
-          priceCurrency: "AED",
+          priceCurrency: "SAR",
         })),
       },
     };
@@ -135,10 +135,10 @@ export default async function Page({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://alawamer.ae" },
-        { "@type": "ListItem", position: 2, name: "Services", item: "https://alawamer.ae/services" },
-        { "@type": "ListItem", position: 3, name: parentShortTitle, item: `https://alawamer.ae/services/${slug}` },
-        { "@type": "ListItem", position: 4, name: mapped.title, item: `https://alawamer.ae/services/${slug}/${subSlug}` },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://pivot-travels.com" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://pivot-travels.com/services" },
+        { "@type": "ListItem", position: 3, name: parentShortTitle, item: `https://pivot-travels.com/services/${slug}` },
+        { "@type": "ListItem", position: 4, name: mapped.title, item: `https://pivot-travels.com/services/${slug}/${subSlug}` },
       ],
     };
     howToJsonLd = {
@@ -147,13 +147,13 @@ export default async function Page({
       name: `How to Get ${mapped.title}`,
       description: mapped.description,
       totalTime: mapped.timeline,
-      estimatedCost: { "@type": "MonetaryAmount", currency: "AED", value: mapped.startingPrice.replace(/[^0-9]/g, "") || "0" },
+      estimatedCost: { "@type": "MonetaryAmount", currency: "SAR", value: mapped.startingPrice.replace(/[^0-9]/g, "") || "0" },
       step: mapped.processSteps.map((step, index) => ({
         "@type": "HowToStep",
         position: index + 1,
         name: step.title,
         text: step.description,
-        url: `https://alawamer.ae/services/${slug}/${subSlug}#step-${step.step}`,
+        url: `https://pivot-travels.com/services/${slug}/${subSlug}#step-${step.step}`,
       })),
     };
   } else {
@@ -166,14 +166,14 @@ export default async function Page({
       "@type": "Service",
       name: subService.title,
       description: subService.longDescription,
-      provider: { "@type": "Organization", name: "Al Awamer Al Sareeah", url: "https://alawamer.ae" },
+      provider: { "@type": "Organization", name: "Pivot Travels & Tourism", url: "https://pivot-travels.com" },
       areaServed: { "@type": "Country", name: "United Arab Emirates" },
       serviceType: subService.title,
       offers: {
         "@type": "AggregateOffer",
         lowPrice: subService.startingPrice.replace(/[^0-9]/g, ""),
         highPrice: subService.priceTiers[subService.priceTiers.length - 1]?.price.replace(/[^0-9]/g, "") || subService.startingPrice.replace(/[^0-9]/g, ""),
-        priceCurrency: "AED",
+        priceCurrency: "SAR",
         offerCount: subService.priceTiers.length,
       },
       hasOfferCatalog: {
@@ -185,7 +185,7 @@ export default async function Page({
           name: tier.name,
           description: tier.description,
           price: tier.price.replace(/[^0-9]/g, ""),
-          priceCurrency: "AED",
+          priceCurrency: "SAR",
         })),
       },
     };
@@ -202,10 +202,10 @@ export default async function Page({
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
       itemListElement: [
-        { "@type": "ListItem", position: 1, name: "Home", item: "https://alawamer.ae" },
-        { "@type": "ListItem", position: 2, name: "Services", item: "https://alawamer.ae/services" },
-        { "@type": "ListItem", position: 3, name: parentService?.shortTitle ?? slug, item: `https://alawamer.ae/services/${slug}` },
-        { "@type": "ListItem", position: 4, name: subService.title, item: `https://alawamer.ae/services/${slug}/${subSlug}` },
+        { "@type": "ListItem", position: 1, name: "Home", item: "https://pivot-travels.com" },
+        { "@type": "ListItem", position: 2, name: "Services", item: "https://pivot-travels.com/services" },
+        { "@type": "ListItem", position: 3, name: parentService?.shortTitle ?? slug, item: `https://pivot-travels.com/services/${slug}` },
+        { "@type": "ListItem", position: 4, name: subService.title, item: `https://pivot-travels.com/services/${slug}/${subSlug}` },
       ],
     };
     howToJsonLd = {
@@ -214,13 +214,13 @@ export default async function Page({
       name: `How to Get ${subService.title}`,
       description: subService.description,
       totalTime: subService.timeline,
-      estimatedCost: { "@type": "MonetaryAmount", currency: "AED", value: subService.startingPrice.replace(/[^0-9]/g, "") },
+      estimatedCost: { "@type": "MonetaryAmount", currency: "SAR", value: subService.startingPrice.replace(/[^0-9]/g, "") },
       step: subService.processSteps.map((step, index) => ({
         "@type": "HowToStep",
         position: index + 1,
         name: step.title,
         text: step.description,
-        url: `https://alawamer.ae/services/${slug}/${subSlug}#step-${step.step}`,
+        url: `https://pivot-travels.com/services/${slug}/${subSlug}#step-${step.step}`,
       })),
     };
   }

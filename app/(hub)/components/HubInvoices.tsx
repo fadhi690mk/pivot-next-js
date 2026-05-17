@@ -331,7 +331,7 @@ export default function HubInvoices() {
                     {(["draft", "sent", "paid", "overdue", "cancelled"] as InvoiceStatus[]).map((s) => <option key={s} value={s}>{s}</option>)}
                   </select>
                 </td>
-                <td className="px-4 py-3 text-right font-bold text-slate-900">AED {inv.total.toLocaleString()}</td>
+                <td className="px-4 py-3 text-right font-bold text-slate-900">SAR {inv.total.toLocaleString()}</td>
                 <td className="px-4 py-3 text-xs text-slate-500">{inv.issuedDate}</td>
                 <td className="px-4 py-3">
                   <div className="flex items-center justify-end gap-1">
@@ -396,7 +396,7 @@ export default function HubInvoices() {
                     <div className="flex-1"><input type="text" placeholder="Description" value={item.description} onChange={(e) => updateItem(i, "description", e.target.value)} className="w-full px-2 py-1.5 text-xs border border-slate-200 rounded bg-white text-slate-900" /></div>
                     <div className="w-16"><input type="number" placeholder="Qty" value={item.qty} onChange={(e) => updateItem(i, "qty", Number(e.target.value))} className="w-full px-2 py-1.5 text-xs border border-slate-200 rounded bg-white text-slate-900" /></div>
                     <div className="w-24"><input type="number" placeholder="Price" value={item.unitPrice} onChange={(e) => updateItem(i, "unitPrice", Number(e.target.value))} className="w-full px-2 py-1.5 text-xs border border-slate-200 rounded bg-white text-slate-900" /></div>
-                    <div className="w-24 text-right text-xs font-medium text-slate-900 py-1.5">AED {(item.qty * item.unitPrice).toLocaleString()}</div>
+                    <div className="w-24 text-right text-xs font-medium text-slate-900 py-1.5">SAR {(item.qty * item.unitPrice).toLocaleString()}</div>
                     <button type="button" onClick={() => removeItem(i)} className="p-1 text-red-400 hover:text-red-600"><Trash2 className="h-3.5 w-3.5" /></button>
                   </div>
                 ))}
@@ -405,9 +405,9 @@ export default function HubInvoices() {
             </div>
 
             <div className="bg-slate-50 rounded-lg p-3 text-sm space-y-1 text-right">
-              <p className="text-slate-500">Subtotal: <span className="font-medium text-slate-900">AED {recalcTotals(editModal.items).subtotal.toLocaleString()}</span></p>
-              <p className="text-slate-500">VAT (5%): <span className="font-medium text-slate-900">AED {recalcTotals(editModal.items).vat.toLocaleString()}</span></p>
-              <p className="text-slate-700 font-bold">Total: AED {recalcTotals(editModal.items).total.toLocaleString()}</p>
+              <p className="text-slate-500">Subtotal: <span className="font-medium text-slate-900">SAR {recalcTotals(editModal.items).subtotal.toLocaleString()}</span></p>
+              <p className="text-slate-500">VAT (5%): <span className="font-medium text-slate-900">SAR {recalcTotals(editModal.items).vat.toLocaleString()}</span></p>
+              <p className="text-slate-700 font-bold">Total: SAR {recalcTotals(editModal.items).total.toLocaleString()}</p>
             </div>
 
             <div><label className="block text-xs font-medium text-slate-500 mb-1">Notes</label><textarea value={editModal.notes} onChange={(e) => setEditModal({ ...editModal, notes: e.target.value })} rows={2} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg resize-none bg-white text-slate-900" /></div>
@@ -434,14 +434,14 @@ export default function HubInvoices() {
               <thead><tr className="border-b border-slate-200"><th className="text-left py-2 text-slate-500">Description</th><th className="text-right py-2 text-slate-500">Qty</th><th className="text-right py-2 text-slate-500">Price</th><th className="text-right py-2 text-slate-500">Total</th></tr></thead>
               <tbody className="divide-y divide-slate-100">
                 {previewModal.items.map((item, i) => (
-                  <tr key={i}><td className="py-2 text-slate-900">{item.description}</td><td className="py-2 text-right text-slate-600">{item.qty}</td><td className="py-2 text-right text-slate-600">AED {item.unitPrice.toLocaleString()}</td><td className="py-2 text-right font-medium text-slate-900">AED {(item.qty * item.unitPrice).toLocaleString()}</td></tr>
+                  <tr key={i}><td className="py-2 text-slate-900">{item.description}</td><td className="py-2 text-right text-slate-600">{item.qty}</td><td className="py-2 text-right text-slate-600">SAR {item.unitPrice.toLocaleString()}</td><td className="py-2 text-right font-medium text-slate-900">SAR {(item.qty * item.unitPrice).toLocaleString()}</td></tr>
                 ))}
               </tbody>
             </table>
             <div className="border-t border-slate-200 pt-2 text-sm text-right space-y-1">
-              <p className="text-slate-500">Subtotal: AED {previewModal.subtotal.toLocaleString()}</p>
-              <p className="text-slate-500">VAT (5%): AED {previewModal.vat.toLocaleString()}</p>
-              <p className="text-lg font-bold text-slate-900">Total: AED {previewModal.total.toLocaleString()}</p>
+              <p className="text-slate-500">Subtotal: SAR {previewModal.subtotal.toLocaleString()}</p>
+              <p className="text-slate-500">VAT (5%): SAR {previewModal.vat.toLocaleString()}</p>
+              <p className="text-lg font-bold text-slate-900">Total: SAR {previewModal.total.toLocaleString()}</p>
             </div>
             {previewModal.notes && <p className="text-xs text-slate-500 italic">Notes: {previewModal.notes}</p>}
             <div className="flex gap-2 pt-2">

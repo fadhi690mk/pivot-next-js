@@ -102,7 +102,7 @@ export const mockLeads: Lead[] = [
     createdAt: "2026-02-08T14:15:00Z",
     lastContactedAt: "2026-02-09T10:00:00Z",
     notes: [
-      { id: "n2", text: "Property investor, AED 2M+ in real estate", author: "Mrs. Shaikah", date: "2026-02-09T10:00:00Z" },
+      { id: "n2", text: "Property investor, SAR 2M+ in real estate", author: "Mrs. Shaikah", date: "2026-02-09T10:00:00Z" },
       { id: "n3", text: "Sent Golden Visa eligibility checklist", author: "Mrs. Shaikah", date: "2026-02-09T10:05:00Z" },
     ],
     tags: ["golden-visa", "investor"],

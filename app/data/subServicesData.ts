@@ -124,26 +124,26 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Standard",
-        price: "AED 2,500",
+        price: "SAR 2,500",
         description: "Basic employment visa processing",
         features: ["Entry permit application", "Basic document guidance", "Medical test booking", "Visa stamping", "Email support"]
       },
       {
         name: "Express",
-        price: "AED 4,000",
+        price: "SAR 4,000",
         description: "Fast-track processing",
         features: ["Everything in Standard", "Priority processing", "Emirates ID expedited", "Airport pickup", "WhatsApp support", "Document collection"],
         popular: true
       },
       {
         name: "VIP",
-        price: "AED 6,500",
+        price: "SAR 6,500",
         description: "Complete concierge service",
         features: ["Everything in Express", "Dedicated case manager", "Same-day medical booking", "Door-to-door service", "24/7 support", "Family visa assistance"]
       }
     ],
     
-    startingPrice: "AED 2,500",
+    startingPrice: "SAR 2,500",
     offerBadge: "Express Available",
     
     eligibility: [
@@ -160,7 +160,7 @@ export const visaSubServices: SubServiceData[] = [
       { question: "Can I change employers on an employment visa?", answer: "Yes, you can change employers. The process requires canceling your current visa and obtaining a new one from the new employer. No-objection certificates may be required." },
       { question: "What happens if I lose my job?", answer: "You have a 30-day grace period after visa cancellation to find a new job, change your visa status, or leave the UAE. This can be extended in certain cases." },
       { question: "Can my family join me on an employment visa?", answer: "Yes, once your employment visa is stamped, you can sponsor your spouse, children, and parents (with certain conditions) for family residence visas." },
-      { question: "Is there a minimum salary requirement?", answer: "To sponsor a family, you typically need a minimum salary of AED 4,000 or AED 3,000 + accommodation. For the visa itself, there's no minimum." }
+      { question: "Is there a minimum salary requirement?", answer: "To sponsor a family, you typically need a minimum salary of SAR 4,000 or SAR 3,000 + accommodation. For the visa itself, there's no minimum." }
     ],
     
     metaTitle: "UAE Employment Visa | Work Visa Dubai | Fast Processing",
@@ -217,26 +217,26 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "30-Day Single Entry",
-        price: "AED 500",
+        price: "SAR 500",
         description: "Short stay visa",
         features: ["30 days validity", "Single entry", "Tourist/Business", "48-hour processing"]
       },
       {
         name: "60-Day Multi Entry",
-        price: "AED 1,200",
+        price: "SAR 1,200",
         description: "Extended stay with flexibility",
         features: ["60 days validity", "Multiple entries", "Extendable", "Priority processing"],
         popular: true
       },
       {
         name: "90-Day Multi Entry",
-        price: "AED 1,800",
+        price: "SAR 1,800",
         description: "Long-term visit",
         features: ["90 days validity", "Multiple entries", "Extendable", "VIP processing", "Airport assistance"]
       }
     ],
     
-    startingPrice: "AED 500",
+    startingPrice: "SAR 500",
     offerBadge: "20% Off 60-Day Visa",
     
     faqs: [
@@ -275,7 +275,7 @@ export const visaSubServices: SubServiceData[] = [
     requiredDocuments: [
       "Sponsor's passport and visa copy",
       "Sponsor's Emirates ID",
-      "Salary certificate (min AED 4,000 or AED 3,000 + accommodation)",
+      "Salary certificate (min SAR 4,000 or SAR 3,000 + accommodation)",
       "Tenancy contract (Ejari)",
       "Marriage certificate (attested for spouse)",
       "Birth certificates (attested for children)",
@@ -305,30 +305,30 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Single Member",
-        price: "AED 3,000",
+        price: "SAR 3,000",
         description: "One family member visa",
         features: ["Entry permit", "Medical coordination", "Emirates ID", "Visa stamping", "Email support"]
       },
       {
         name: "Family Package",
-        price: "AED 7,500",
+        price: "SAR 7,500",
         description: "Spouse + 2 children",
         features: ["All in Single Member", "3 family visas", "School enrollment help", "Priority processing", "WhatsApp support"],
         popular: true
       },
       {
         name: "Extended Family",
-        price: "AED 12,000",
+        price: "SAR 12,000",
         description: "Parents + spouse + children",
         features: ["Everything included", "Up to 6 members", "Dedicated manager", "Door-to-door", "24/7 support"]
       }
     ],
     
-    startingPrice: "AED 3,000",
+    startingPrice: "SAR 3,000",
     
     faqs: [
-      { question: "What is the minimum salary to sponsor family?", answer: "You need a minimum salary of AED 4,000 or AED 3,000 plus company-provided accommodation to sponsor spouse and children." },
-      { question: "Can I sponsor my parents?", answer: "Yes, you can sponsor parents if you earn at least AED 20,000/month and have adequate accommodation. Parents get 1-year renewable visas." },
+      { question: "What is the minimum salary to sponsor family?", answer: "You need a minimum salary of SAR 4,000 or SAR 3,000 plus company-provided accommodation to sponsor spouse and children." },
+      { question: "Can I sponsor my parents?", answer: "Yes, you can sponsor parents if you earn at least SAR 20,000/month and have adequate accommodation. Parents get 1-year renewable visas." },
       { question: "Up to what age can children be sponsored?", answer: "Sons can be sponsored until age 18 (25 if studying). Daughters can be sponsored until they get married." },
       { question: "Does my spouse need a medical test?", answer: "Yes, all family members above 18 years need to complete a medical fitness test at an approved health center." }
     ],
@@ -391,30 +391,30 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Standard Investor",
-        price: "AED 5,000",
+        price: "SAR 5,000",
         description: "2-year investor visa",
         features: ["Investor visa processing", "Medical coordination", "Emirates ID", "Basic support"]
       },
       {
         name: "Partner Visa",
-        price: "AED 8,000",
+        price: "SAR 8,000",
         description: "For business partners",
         features: ["Partner visa", "PRO services", "Bank account assistance", "Priority processing"],
         popular: true
       },
       {
         name: "Golden Visa",
-        price: "AED 15,000",
+        price: "SAR 15,000",
         description: "10-year residence",
         features: ["Golden Visa application", "Full document preparation", "Family inclusion", "VIP service", "Dedicated manager"]
       }
     ],
     
-    startingPrice: "AED 5,000",
+    startingPrice: "SAR 5,000",
     offerBadge: "Golden Visa Available",
     
     faqs: [
-      { question: "What investment is needed for an investor visa?", answer: "For a standard 2-year investor visa, you need to own shares in a UAE company. For Golden Visa, you need AED 2 million in property or business investment." },
+      { question: "What investment is needed for an investor visa?", answer: "For a standard 2-year investor visa, you need to own shares in a UAE company. For Golden Visa, you need SAR 2 million in property or business investment." },
       { question: "Can I get investor visa without a physical office?", answer: "This depends on the jurisdiction. Some free zones allow flexi-desk arrangements, while mainland typically requires a physical office." },
       { question: "How long is the investor visa valid?", answer: "Standard investor visas are valid for 2-3 years. Golden Visas are valid for 10 years and renewable." },
       { question: "Can I sponsor my family on an investor visa?", answer: "Yes, investor visa holders can sponsor spouse, children, and in some cases, parents for residence visas." }
@@ -476,20 +476,20 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Standard",
-        price: "AED 4,000",
+        price: "SAR 4,000",
         description: "Basic partner visa",
         features: ["Visa processing", "Medical coordination", "Emirates ID", "Document verification"]
       },
       {
         name: "Multi-Company",
-        price: "AED 6,500",
+        price: "SAR 6,500",
         description: "Partners in multiple companies",
         features: ["All standard features", "Multiple company processing", "Priority handling", "Dedicated support"],
         popular: true
       }
     ],
     
-    startingPrice: "AED 4,000",
+    startingPrice: "SAR 4,000",
     
     faqs: [
       { question: "What's the difference between partner and investor visa?", answer: "Both are for company owners. Investor visa is typically for majority shareholders, while partner visa can be for any shareholder regardless of percentage." },
@@ -525,7 +525,7 @@ export const visaSubServices: SubServiceData[] = [
     requiredDocuments: [
       "Sponsor's passport and visa",
       "Sponsor's Emirates ID",
-      "Salary certificate (min AED 6,000)",
+      "Salary certificate (min SAR 6,000)",
       "Tenancy contract",
       "Worker's passport",
       "Worker's photographs",
@@ -555,23 +555,23 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Standard",
-        price: "AED 3,500",
+        price: "SAR 3,500",
         description: "Basic domestic visa",
         features: ["Visa processing", "Tadbeer registration", "Medical coordination", "Contract preparation"]
       },
       {
         name: "Premium",
-        price: "AED 5,500",
+        price: "SAR 5,500",
         description: "Full-service package",
         features: ["All standard features", "Airport pickup", "Orientation session", "6-month follow-up"],
         popular: true
       }
     ],
     
-    startingPrice: "AED 3,500",
+    startingPrice: "SAR 3,500",
     
     faqs: [
-      { question: "What salary is required to hire a domestic worker?", answer: "Sponsors typically need a minimum household income of AED 6,000/month. Some nationalities may have different requirements." },
+      { question: "What salary is required to hire a domestic worker?", answer: "Sponsors typically need a minimum household income of SAR 6,000/month. Some nationalities may have different requirements." },
       { question: "What is Tadbeer?", answer: "Tadbeer is the UAE government's system for managing domestic workers, ensuring legal employment, fair wages, and worker protection." },
       { question: "Can I hire multiple domestic workers?", answer: "Yes, subject to your income level and accommodation size. Each worker needs a separate visa and contract." }
     ],
@@ -632,20 +632,20 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Standard Renewal",
-        price: "AED 2,000",
+        price: "SAR 2,000",
         description: "Basic renewal service",
         features: ["Application processing", "Medical booking", "Document submission", "Email updates"]
       },
       {
         name: "Express Renewal",
-        price: "AED 3,500",
+        price: "SAR 3,500",
         description: "Fast-track renewal",
         features: ["Priority processing", "Same-day medical", "Emirates ID express", "WhatsApp support"],
         popular: true
       }
     ],
     
-    startingPrice: "AED 2,000",
+    startingPrice: "SAR 2,000",
     
     faqs: [
       { question: "When should I start the renewal process?", answer: "Start 30 days before visa expiry. You can renew up to 6 months early in some cases. Late renewal may incur fines." },
@@ -707,20 +707,20 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Standard",
-        price: "AED 500",
+        price: "SAR 500",
         description: "Basic cancellation",
         features: ["Cancellation processing", "Immigration submission", "Basic documentation"]
       },
       {
         name: "Complete Exit",
-        price: "AED 1,500",
+        price: "SAR 1,500",
         description: "Full exit package",
         features: ["Cancellation", "Bank closure help", "Final settlement check", "Exit coordination"],
         popular: true
       }
     ],
     
-    startingPrice: "AED 500",
+    startingPrice: "SAR 500",
     
     faqs: [
       { question: "How long is the grace period after cancellation?", answer: "You get 30 days to either leave UAE, change visa status, or find a new sponsor. This can be extended in certain circumstances." },
@@ -782,20 +782,20 @@ export const visaSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Basic Change",
-        price: "AED 1,500",
+        price: "SAR 1,500",
         description: "Simple status change",
         features: ["Status assessment", "Application processing", "Basic support"]
       },
       {
         name: "Complete Change",
-        price: "AED 3,000",
+        price: "SAR 3,000",
         description: "Full transition service",
         features: ["All basic features", "Document coordination", "Medical booking", "Priority processing"],
         popular: true
       }
     ],
     
-    startingPrice: "AED 1,500",
+    startingPrice: "SAR 1,500",
     
     faqs: [
       { question: "Can I change from tourist to employment visa inside UAE?", answer: "Yes, in most cases you can change status inside UAE without an exit. Some nationalities may need to do a border run." },
@@ -869,26 +869,26 @@ export const businessSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "LLC Basic",
-        price: "AED 15,000",
+        price: "SAR 15,000",
         description: "Standard mainland LLC",
         features: ["Trade license", "1 activity", "MOA", "Basic PRO support", "Trade name reservation"]
       },
       {
         name: "LLC Professional",
-        price: "AED 25,000",
+        price: "SAR 25,000",
         description: "Complete mainland setup",
         features: ["Trade license", "3 activities", "MOA", "Investor visa", "Flexi-desk", "Bank assistance", "Full PRO"],
         popular: true
       },
       {
         name: "LLC Enterprise",
-        price: "AED 50,000",
+        price: "SAR 50,000",
         description: "Premium mainland package",
         features: ["Unlimited activities", "Physical office", "5 visas", "Corporate bank", "1 year PRO", "Legal support"]
       }
     ],
     
-    startingPrice: "AED 15,000",
+    startingPrice: "SAR 15,000",
     offerBadge: "100% Ownership",
     
     faqs: [
@@ -956,26 +956,26 @@ export const businessSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Freelancer",
-        price: "AED 8,000",
+        price: "SAR 8,000",
         description: "For individual professionals",
         features: ["Freelance permit", "1 visa", "Virtual office", "Basic support"]
       },
       {
         name: "Business",
-        price: "AED 12,000",
+        price: "SAR 12,000",
         description: "For growing companies",
         features: ["Trade license", "3 visas", "Flexi-desk", "PRO support", "Bank assistance"],
         popular: true
       },
       {
         name: "Enterprise",
-        price: "AED 25,000",
+        price: "SAR 25,000",
         description: "For established businesses",
         features: ["Premium license", "6+ visas", "Private office", "Dedicated PRO", "Full support"]
       }
     ],
     
-    startingPrice: "AED 8,000",
+    startingPrice: "SAR 8,000",
     offerBadge: "0% Tax",
     
     faqs: [
@@ -1040,26 +1040,26 @@ export const businessSubServices: SubServiceData[] = [
     priceTiers: [
       {
         name: "Professional",
-        price: "AED 8,000",
+        price: "SAR 8,000",
         description: "For service providers",
         features: ["Professional license", "Up to 3 activities", "Basic support"]
       },
       {
         name: "Commercial",
-        price: "AED 12,000",
+        price: "SAR 12,000",
         description: "For trading companies",
         features: ["Commercial license", "Up to 5 activities", "PRO support"],
         popular: true
       },
       {
         name: "Industrial",
-        price: "AED 20,000",
+        price: "SAR 20,000",
         description: "For manufacturing",
         features: ["Industrial license", "Unlimited activities", "Full compliance support"]
       }
     ],
     
-    startingPrice: "AED 8,000",
+    startingPrice: "SAR 8,000",
     
     faqs: [
       { question: "What's the difference between license types?", answer: "Professional license is for services (consultants, doctors). Commercial is for trading goods. Industrial is for manufacturing." },
@@ -1129,12 +1129,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Single Activity", price: "AED 3,000", description: "One training category", features: ["Single activity approval", "Basic trainer review", "Document preparation", "Submission support"] },
-      { name: "Multiple Activities", price: "AED 6,000", description: "Multiple training categories", features: ["Up to 5 activities", "Trainer certifications", "Facility preparation", "Inspection support"], popular: true },
-      { name: "Institute Setup", price: "AED 12,000", description: "Complete institute licensing", features: ["Unlimited activities", "Full curriculum review", "Staff training", "Ongoing compliance"] }
+      { name: "Single Activity", price: "SAR 3,000", description: "One training category", features: ["Single activity approval", "Basic trainer review", "Document preparation", "Submission support"] },
+      { name: "Multiple Activities", price: "SAR 6,000", description: "Multiple training categories", features: ["Up to 5 activities", "Trainer certifications", "Facility preparation", "Inspection support"], popular: true },
+      { name: "Institute Setup", price: "SAR 12,000", description: "Complete institute licensing", features: ["Unlimited activities", "Full curriculum review", "Staff training", "Ongoing compliance"] }
     ],
     
-    startingPrice: "AED 3,000",
+    startingPrice: "SAR 3,000",
     
     faqs: [
       { question: "What activities require KHDA approval?", answer: "Any training, tutoring, coaching, or educational service in Dubai requires KHDA approval. This includes language courses, professional training, test preparation, and skill development programs." },
@@ -1198,12 +1198,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Drone Permit", price: "AED 2,500", description: "Commercial drone operations", features: ["Drone registration", "Pilot certification", "Operational approval", "Airspace clearance"] },
-      { name: "Business Approval", price: "AED 5,000", description: "Aviation business activities", features: ["Activity approval", "Safety assessment", "Compliance review", "Annual renewal support"], popular: true },
-      { name: "Full Certification", price: "AED 15,000", description: "Comprehensive aviation certification", features: ["Complete certification", "Operations manual review", "Staff training", "Ongoing compliance"] }
+      { name: "Drone Permit", price: "SAR 2,500", description: "Commercial drone operations", features: ["Drone registration", "Pilot certification", "Operational approval", "Airspace clearance"] },
+      { name: "Business Approval", price: "SAR 5,000", description: "Aviation business activities", features: ["Activity approval", "Safety assessment", "Compliance review", "Annual renewal support"], popular: true },
+      { name: "Full Certification", price: "SAR 15,000", description: "Comprehensive aviation certification", features: ["Complete certification", "Operations manual review", "Staff training", "Ongoing compliance"] }
     ],
     
-    startingPrice: "AED 2,500",
+    startingPrice: "SAR 2,500",
     
     faqs: [
       { question: "Do I need DCAA approval for drone photography?", answer: "Yes, all commercial drone operations in Dubai require DCAA approval. This includes photography, videography, surveying, and inspection services." },
@@ -1267,12 +1267,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Basic Permit", price: "AED 2,000", description: "Single approval type", features: ["One permit type", "Document preparation", "Submission", "Basic follow-up"] },
-      { name: "Restaurant Package", price: "AED 5,000", description: "F&B establishment complete", features: ["Food permit", "Health cards", "Signboard", "Inspection prep", "Shisha permit"], popular: true },
-      { name: "Full Compliance", price: "AED 8,000", description: "All municipality requirements", features: ["All permits needed", "Civil defense coord.", "Fit-out approval", "Annual renewals"] }
+      { name: "Basic Permit", price: "SAR 2,000", description: "Single approval type", features: ["One permit type", "Document preparation", "Submission", "Basic follow-up"] },
+      { name: "Restaurant Package", price: "SAR 5,000", description: "F&B establishment complete", features: ["Food permit", "Health cards", "Signboard", "Inspection prep", "Shisha permit"], popular: true },
+      { name: "Full Compliance", price: "SAR 8,000", description: "All municipality requirements", features: ["All permits needed", "Civil defense coord.", "Fit-out approval", "Annual renewals"] }
     ],
     
-    startingPrice: "AED 2,000",
+    startingPrice: "SAR 2,000",
     
     faqs: [
       { question: "How do I get a shisha permit in Dubai?", answer: "Shisha permits require municipality approval, adequate ventilation, designated smoking area, and compliance with health regulations. We handle the complete process including area planning." },
@@ -1336,12 +1336,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Basic Tourism", price: "AED 3,500", description: "Single activity permit", features: ["One tourism activity", "Basic documentation", "Application submission", "Follow-up support"] },
-      { name: "Travel Agency", price: "AED 8,000", description: "Complete agency setup", features: ["Full agency license", "Bank guarantee assist", "IATA guidance", "Staff registration"], popular: true },
-      { name: "Hotel/Property", price: "AED 15,000", description: "Hospitality licensing", features: ["Classification process", "Full compliance", "Staff permits", "Ongoing support"] }
+      { name: "Basic Tourism", price: "SAR 3,500", description: "Single activity permit", features: ["One tourism activity", "Basic documentation", "Application submission", "Follow-up support"] },
+      { name: "Travel Agency", price: "SAR 8,000", description: "Complete agency setup", features: ["Full agency license", "Bank guarantee assist", "IATA guidance", "Staff registration"], popular: true },
+      { name: "Hotel/Property", price: "SAR 15,000", description: "Hospitality licensing", features: ["Classification process", "Full compliance", "Staff permits", "Ongoing support"] }
     ],
     
-    startingPrice: "AED 3,500",
+    startingPrice: "SAR 3,500",
     
     faqs: [
       { question: "What's the difference between inbound and outbound travel license?", answer: "Inbound license allows bringing tourists to UAE, outbound allows sending UAE residents abroad. Many agencies get both, which requires a larger bank guarantee." },
@@ -1405,12 +1405,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Single Vehicle", price: "AED 1,500", description: "One vehicle permit", features: ["Single vehicle approval", "Inspection coordination", "Permit processing", "Basic support"] },
-      { name: "Fleet Package", price: "AED 5,000", description: "Multiple vehicles (up to 10)", features: ["Fleet registration", "All inspections", "Driver processing", "Operational permits"], popular: true },
-      { name: "Full Operation", price: "AED 12,000", description: "Complete transport setup", features: ["Unlimited vehicles", "Route planning", "Staff training", "Ongoing compliance"] }
+      { name: "Single Vehicle", price: "SAR 1,500", description: "One vehicle permit", features: ["Single vehicle approval", "Inspection coordination", "Permit processing", "Basic support"] },
+      { name: "Fleet Package", price: "SAR 5,000", description: "Multiple vehicles (up to 10)", features: ["Fleet registration", "All inspections", "Driver processing", "Operational permits"], popular: true },
+      { name: "Full Operation", price: "SAR 12,000", description: "Complete transport setup", features: ["Unlimited vehicles", "Route planning", "Staff training", "Ongoing compliance"] }
     ],
     
-    startingPrice: "AED 1,500",
+    startingPrice: "SAR 1,500",
     
     faqs: [
       { question: "Do I need RTA approval for delivery services?", answer: "Yes, commercial delivery services require RTA permits. This includes food delivery, courier services, and e-commerce logistics." },
@@ -1470,12 +1470,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Standard", price: "AED 500", description: "Regular processing", features: ["PCC application", "Document handling", "Collection", "5-day processing"] },
-      { name: "Express", price: "AED 1,000", description: "Fast-track processing", features: ["Priority processing", "2-3 day turnaround", "Door-to-door", "WhatsApp updates"], popular: true },
-      { name: "Complete", price: "AED 1,500", description: "With attestation", features: ["Express processing", "MOFA attestation", "Translation", "Embassy support"] }
+      { name: "Standard", price: "SAR 500", description: "Regular processing", features: ["PCC application", "Document handling", "Collection", "5-day processing"] },
+      { name: "Express", price: "SAR 1,000", description: "Fast-track processing", features: ["Priority processing", "2-3 day turnaround", "Door-to-door", "WhatsApp updates"], popular: true },
+      { name: "Complete", price: "SAR 1,500", description: "With attestation", features: ["Express processing", "MOFA attestation", "Translation", "Embassy support"] }
     ],
     
-    startingPrice: "AED 500",
+    startingPrice: "SAR 500",
     
     faqs: [
       { question: "How long is the PCC valid?", answer: "Police Clearance Certificates are typically valid for 3-6 months, depending on the purpose and receiving country requirements." },
@@ -1539,12 +1539,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Broker Card Only", price: "AED 4,000", description: "Individual registration", features: ["Exam preparation", "Application processing", "Card collection", "Basic support"] },
-      { name: "Agent Package", price: "AED 6,000", description: "Complete agent setup", features: ["Exam coaching", "Broker card", "Trakheesi setup", "Training materials", "Renewal reminder"], popular: true },
-      { name: "Agency Setup", price: "AED 15,000", description: "Full brokerage setup", features: ["Agency registration", "Multiple broker cards", "Bank guarantee assist", "Full compliance", "Ongoing support"] }
+      { name: "Broker Card Only", price: "SAR 4,000", description: "Individual registration", features: ["Exam preparation", "Application processing", "Card collection", "Basic support"] },
+      { name: "Agent Package", price: "SAR 6,000", description: "Complete agent setup", features: ["Exam coaching", "Broker card", "Trakheesi setup", "Training materials", "Renewal reminder"], popular: true },
+      { name: "Agency Setup", price: "SAR 15,000", description: "Full brokerage setup", features: ["Agency registration", "Multiple broker cards", "Bank guarantee assist", "Full compliance", "Ongoing support"] }
     ],
     
-    startingPrice: "AED 4,000",
+    startingPrice: "SAR 4,000",
     
     faqs: [
       { question: "Is the RERA exam difficult?", answer: "The RERA exam covers UAE real estate laws, regulations, and ethics. With proper preparation, most candidates pass. We provide comprehensive coaching materials and practice tests." },
@@ -1608,12 +1608,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "New Registration", price: "AED 2,000", description: "First-time registration", features: ["Customs code", "Basic setup", "Portal access", "Email support"] },
-      { name: "Trading Package", price: "AED 4,000", description: "Complete setup", features: ["Registration", "HS classification", "Duty guidance", "Broker introduction", "Ongoing support"], popular: true },
-      { name: "Amendment", price: "AED 1,500", description: "Activity changes", features: ["Activity addition/removal", "Document updates", "Fast processing", "Compliance check"] }
+      { name: "New Registration", price: "SAR 2,000", description: "First-time registration", features: ["Customs code", "Basic setup", "Portal access", "Email support"] },
+      { name: "Trading Package", price: "SAR 4,000", description: "Complete setup", features: ["Registration", "HS classification", "Duty guidance", "Broker introduction", "Ongoing support"], popular: true },
+      { name: "Amendment", price: "SAR 1,500", description: "Activity changes", features: ["Activity addition/removal", "Document updates", "Fast processing", "Compliance check"] }
     ],
     
-    startingPrice: "AED 1,500",
+    startingPrice: "SAR 1,500",
     
     faqs: [
       { question: "Do I need customs registration for services?", answer: "Generally no. Customs registration is required for businesses importing or exporting physical goods. Service companies don't typically need customs registration." },
@@ -1677,12 +1677,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Single Vehicle", price: "AED 1,500", description: "One vehicle registration", features: ["Registration processing", "Inspection coordination", "Plate collection", "Basic support"] },
-      { name: "Fleet Package", price: "AED 6,000", description: "Up to 5 vehicles", features: ["Multiple registrations", "Fleet management", "Route permits", "Priority processing"], popular: true },
-      { name: "Enterprise", price: "AED 15,000", description: "Large fleet management", features: ["Unlimited vehicles", "Dedicated coordinator", "Ongoing compliance", "Renewal management"] }
+      { name: "Single Vehicle", price: "SAR 1,500", description: "One vehicle registration", features: ["Registration processing", "Inspection coordination", "Plate collection", "Basic support"] },
+      { name: "Fleet Package", price: "SAR 6,000", description: "Up to 5 vehicles", features: ["Multiple registrations", "Fleet management", "Route permits", "Priority processing"], popular: true },
+      { name: "Enterprise", price: "SAR 15,000", description: "Large fleet management", features: ["Unlimited vehicles", "Dedicated coordinator", "Ongoing compliance", "Renewal management"] }
     ],
     
-    startingPrice: "AED 1,500",
+    startingPrice: "SAR 1,500",
     
     faqs: [
       { question: "What vehicles need RASID registration?", answer: "Commercial vehicles including trucks, buses, heavy equipment, and vehicles used for business purposes require RASID registration in Dubai." },
@@ -1746,12 +1746,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Personnel Only", price: "AED 1,500", description: "Individual certification", features: ["Background check", "SIRA training", "Certificate issuance", "Basic support"] },
-      { name: "Business Package", price: "AED 5,000", description: "Company + key personnel", features: ["Company registration", "3 personnel certs", "Activity approval", "Compliance guide"], popular: true },
-      { name: "Full Security", price: "AED 12,000", description: "Complete setup", features: ["Full licensing", "All personnel", "Training program", "Ongoing compliance", "Audit support"] }
+      { name: "Personnel Only", price: "SAR 1,500", description: "Individual certification", features: ["Background check", "SIRA training", "Certificate issuance", "Basic support"] },
+      { name: "Business Package", price: "SAR 5,000", description: "Company + key personnel", features: ["Company registration", "3 personnel certs", "Activity approval", "Compliance guide"], popular: true },
+      { name: "Full Security", price: "SAR 12,000", description: "Complete setup", features: ["Full licensing", "All personnel", "Training program", "Ongoing compliance", "Audit support"] }
     ],
     
-    startingPrice: "AED 1,500",
+    startingPrice: "SAR 1,500",
     
     faqs: [
       { question: "Do CCTV installers need SIRA approval?", answer: "Yes, companies installing CCTV, access control, or alarm systems in Dubai must have SIRA approval. Individual technicians also need SIRA certification." },
@@ -1815,12 +1815,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Trainer Only", price: "AED 2,000", description: "Individual registration", features: ["Trainer certification", "DSC registration", "ID card", "Basic support"] },
-      { name: "Fitness Center", price: "AED 6,000", description: "Gym/studio setup", features: ["Facility license", "Up to 5 trainers", "Equipment review", "Inspection prep"], popular: true },
-      { name: "Sports Academy", price: "AED 15,000", description: "Complete academy", features: ["Full licensing", "Program approval", "All trainers", "Event permits", "Ongoing compliance"] }
+      { name: "Trainer Only", price: "SAR 2,000", description: "Individual registration", features: ["Trainer certification", "DSC registration", "ID card", "Basic support"] },
+      { name: "Fitness Center", price: "SAR 6,000", description: "Gym/studio setup", features: ["Facility license", "Up to 5 trainers", "Equipment review", "Inspection prep"], popular: true },
+      { name: "Sports Academy", price: "SAR 15,000", description: "Complete academy", features: ["Full licensing", "Program approval", "All trainers", "Event permits", "Ongoing compliance"] }
     ],
     
-    startingPrice: "AED 2,000",
+    startingPrice: "SAR 2,000",
     
     faqs: [
       { question: "Do personal trainers need DSC approval?", answer: "Yes, personal trainers and fitness instructors operating in Dubai must register with DSC and hold valid trainer certificates." },
@@ -1884,12 +1884,12 @@ export const externalApprovalsSubServices: SubServiceData[] = [
     ],
     
     priceTiers: [
-      { name: "Water Sports", price: "AED 3,000", description: "Basic activities", features: ["Activity permit", "Equipment registration", "Basic safety cert", "Operator cards"] },
-      { name: "Charter Business", price: "AED 8,000", description: "Yacht/boat charter", features: ["Charter license", "Vessel registration", "Crew certs", "Insurance guidance", "Route permits"], popular: true },
-      { name: "Maritime Enterprise", price: "AED 20,000", description: "Full maritime operations", features: ["Complete licensing", "Multiple vessels", "Full crew", "Port operations", "Ongoing compliance"] }
+      { name: "Water Sports", price: "SAR 3,000", description: "Basic activities", features: ["Activity permit", "Equipment registration", "Basic safety cert", "Operator cards"] },
+      { name: "Charter Business", price: "SAR 8,000", description: "Yacht/boat charter", features: ["Charter license", "Vessel registration", "Crew certs", "Insurance guidance", "Route permits"], popular: true },
+      { name: "Maritime Enterprise", price: "SAR 20,000", description: "Full maritime operations", features: ["Complete licensing", "Multiple vessels", "Full crew", "Port operations", "Ongoing compliance"] }
     ],
     
-    startingPrice: "AED 3,000",
+    startingPrice: "SAR 3,000",
     
     faqs: [
       { question: "Do I need DMCA for jet ski rentals?", answer: "Yes, all water sports and watercraft rental activities in Dubai waters require DMCA approval, including jet skis, kayaks, and paddleboards for commercial use." },

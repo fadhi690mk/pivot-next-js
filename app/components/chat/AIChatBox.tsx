@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { ChatLeadForm } from "./ChatLeadForm";
 import { getApiUrl } from "@/lib/api";
+import { AI_CHAT_ENABLED } from "@/lib/siteConfig";
 
 interface Message {
   id: string;
@@ -22,10 +23,10 @@ interface LeadData {
 }
 
 const quickReplies = [
-  "How do I start a business in UAE?",
-  "What's the difference between Freezone and Mainland?",
-  "How much does company formation cost?",
-  "What documents do I need?",
+  "What business class travel services do you offer?",
+  "Do you provide VIP airport transfers in Riyadh?",
+  "How can I get a corporate travel quote?",
+  "What are your office hours and location?",
 ];
 
 const AI_CHAT_SESSION_KEY = "ai_chat_session_id";
@@ -56,7 +57,7 @@ export function AIChatBox() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: "1",
-      content: "Hello! 👋 I'm your AI assistant from Al Awamer Al Sareeah. How can I help you with your business setup in UAE today?",
+      content: "Hello! 👋 I'm your AI assistant from Pivot Travels. How can I help you with premium business class travel, VIP transfers, or corporate travel planning today?",
       role: "assistant",
       timestamp: new Date(),
     },
@@ -266,6 +267,9 @@ export function AIChatBox() {
     });
   };
 
+  // Floating AI chat disabled — set AI_CHAT_ENABLED in siteConfig to re-enable
+  if (!AI_CHAT_ENABLED) return null;
+
   return (
     <>
       {/* Chat Toggle Button */}
@@ -409,7 +413,7 @@ export function AIChatBox() {
                   <div className="flex items-center justify-between mt-2">
                     <span className="text-xs text-muted-foreground">Powered by AI</span>
                     <a
-                      href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20speak%20with%20a%20consultant%20directly."
+                      href="https://wa.me/966550518532?text=Hello%2C%20I%20would%20like%20to%20speak%20with%20a%20consultant%20directly."
                       target="_blank"
                       rel="noopener noreferrer"
                       className="text-xs text-primary hover:underline flex items-center gap-1"

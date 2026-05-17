@@ -101,64 +101,64 @@ const teamLeads: Record<string, TeamLead> = {
     name: "Mrs. Shaikah",
     role: "Golden Visa Specialist",
     image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face",
-    email: "goldenvisa@alawamer.ae",
-    phone: "+971586323869",
+    email: "goldenvisa@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "Visa Services"
   },
   business: {
     name: "Mr. Rajitha Nadishan",
     role: "Business Development Consultant",
     image: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=200&h=200&fit=crop&crop=face",
-    email: "bdc@alawamer.ae",
-    phone: "+971586323869",
+    email: "bdc@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "Business Setup"
   },
   pro: {
     name: "Mr. Abdul Hakeem",
     role: "Public Relations Manager",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
-    email: "pro@alawamer.ae",
-    phone: "+971586323869",
+    email: "pro@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "PRO Services"
   },
   legal: {
     name: "Mr. Nishad Bukhari",
     role: "Licensing & Regulatory Compliance Specialist",
     image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=200&h=200&fit=crop&crop=face",
-    email: "licensing@alawamer.ae",
-    phone: "+971586323869",
+    email: "licensing@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "Legal Services"
   },
   attestation: {
     name: "Mr. Abdul Hakeem",
     role: "Public Relations Manager",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
-    email: "pro@alawamer.ae",
-    phone: "+971586323869",
+    email: "pro@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "Attestation"
   },
   translation: {
     name: "Mr. Abdul Hakeem",
     role: "Public Relations Manager",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
-    email: "pro@alawamer.ae",
-    phone: "+971586323869",
+    email: "pro@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "Translation"
   },
   digital: {
     name: "Mr. Mohammed Fadhil M",
     role: "Web Design & Digital Solutions Specialist",
     image: "https://images.unsplash.com/photo-1507591064344-4c6ce005b128?w=200&h=200&fit=crop&crop=face",
-    email: "digital@alawamer.ae",
-    phone: "+971586323869",
+    email: "digital@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "Digital Solutions"
   },
   approvals: {
     name: "Mr. Abdul Hakeem",
     role: "External Approvals Specialist",
     image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face",
-    email: "approvals@alawamer.ae",
-    phone: "+971586323869",
+    email: "approvals@alpivot-travels.com",
+    phone: "+966550518532",
     specialization: "External Approvals"
   }
 };
@@ -224,45 +224,45 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "employment-visa", title: "Employment Visa", description: "Work visa for employees sponsored by UAE companies", price: "From AED 2,500", timeline: "7-10 days" },
-      { id: "visit-visa", title: "Visit Visa", description: "Short and long-term tourist visas for UAE entry", price: "From AED 500", timeline: "2-3 days" },
-      { id: "family-visa", title: "Family Visa", description: "Residence visa for spouse, children, and parents", price: "From AED 3,000", timeline: "10-14 days" },
-      { id: "investor-visa", title: "Investor Visa", description: "Residence visa for business owners and investors", price: "From AED 5,000", timeline: "14-21 days" },
-      { id: "partner-visa", title: "Partner Visa", description: "Visa for business partners and stakeholders", price: "From AED 4,000", timeline: "10-14 days" },
-      { id: "domestic-visa", title: "Domestic Worker Visa", description: "Visa for housemaids, drivers, and domestic staff", price: "From AED 3,500", timeline: "14-21 days" },
-      { id: "visa-renewal", title: "Visa Renewal", description: "Extend your existing UAE residence visa", price: "From AED 2,000", timeline: "5-7 days" },
-      { id: "visa-cancellation", title: "Visa Cancellation", description: "Proper visa cancellation and exit procedures", price: "From AED 500", timeline: "1-3 days" },
-      { id: "status-change", title: "Status Change", description: "Change visa status inside or outside UAE", price: "From AED 1,500", timeline: "3-5 days" }
+      { id: "employment-visa", title: "Employment Visa", description: "Work visa for employees sponsored by UAE companies", price: "From SAR 2,500", timeline: "7-10 days" },
+      { id: "visit-visa", title: "Visit Visa", description: "Short and long-term tourist visas for UAE entry", price: "From SAR 500", timeline: "2-3 days" },
+      { id: "family-visa", title: "Family Visa", description: "Residence visa for spouse, children, and parents", price: "From SAR 3,000", timeline: "10-14 days" },
+      { id: "investor-visa", title: "Investor Visa", description: "Residence visa for business owners and investors", price: "From SAR 5,000", timeline: "14-21 days" },
+      { id: "partner-visa", title: "Partner Visa", description: "Visa for business partners and stakeholders", price: "From SAR 4,000", timeline: "10-14 days" },
+      { id: "domestic-visa", title: "Domestic Worker Visa", description: "Visa for housemaids, drivers, and domestic staff", price: "From SAR 3,500", timeline: "14-21 days" },
+      { id: "visa-renewal", title: "Visa Renewal", description: "Extend your existing UAE residence visa", price: "From SAR 2,000", timeline: "5-7 days" },
+      { id: "visa-cancellation", title: "Visa Cancellation", description: "Proper visa cancellation and exit procedures", price: "From SAR 500", timeline: "1-3 days" },
+      { id: "status-change", title: "Status Change", description: "Change visa status inside or outside UAE", price: "From SAR 1,500", timeline: "3-5 days" }
     ],
     
     priceTiers: [
       {
         name: "Basic",
-        price: "AED 2,500",
+        price: "SAR 2,500",
         description: "Standard visa processing",
         features: ["Document preparation", "Application submission", "Basic follow-up", "Email support"]
       },
       {
         name: "Professional",
-        price: "AED 4,000",
+        price: "SAR 4,000",
         description: "Priority processing with extras",
         features: ["Everything in Basic", "Priority processing", "Medical coordination", "Emirates ID assistance", "WhatsApp support"],
         popular: true
       },
       {
         name: "Premium",
-        price: "AED 6,500",
+        price: "SAR 6,500",
         description: "VIP end-to-end service",
         features: ["Everything in Professional", "Door-to-door service", "Dedicated account manager", "Express processing", "24/7 support"]
       }
     ],
     
-    startingPrice: "AED 500",
+    startingPrice: "SAR 500",
     offerBadge: "20% Off Visit Visas",
     
     faqs: [
       { question: "How long does visa processing take?", answer: "Processing time varies by visa type. Visit visas take 2-3 days, employment visas 7-10 days, and family visas 10-14 days. We offer express processing for urgent cases." },
-      { question: "What documents are required for a family visa?", answer: "You need a valid passport, sponsor's visa copy, Emirates ID, salary certificate (minimum AED 4,000 for spouse), marriage certificate (attested), and tenancy contract." },
+      { question: "What documents are required for a family visa?", answer: "You need a valid passport, sponsor's visa copy, Emirates ID, salary certificate (minimum SAR 4,000 for spouse), marriage certificate (attested), and tenancy contract." },
       { question: "Can I change my visa status inside UAE?", answer: "Yes, status change is possible for most visa types. You can change from visit to employment or investor visa without leaving the country." },
       { question: "What is the validity period of UAE visas?", answer: "Employment and family visas are typically valid for 2-3 years. Investor visas can be valid for 5-10 years. Visit visas range from 30-90 days." },
       { question: "Do you guarantee visa approval?", answer: "We have a 99% approval rate and guarantee to refund our service fee if the visa is rejected due to our error. However, final approval depends on immigration authorities." }
@@ -336,40 +336,40 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "mainland", title: "Mainland Company Formation", description: "Establish your business in Dubai/UAE mainland with full market access", price: "From AED 15,000", timeline: "7-10 days" },
-      { id: "freezone", title: "Free Zone Company Formation", description: "100% ownership in any UAE free zone", price: "From AED 12,000", timeline: "5-7 days" },
-      { id: "trade-license", title: "Trade License Issuance", description: "Commercial, professional, or industrial licenses", price: "From AED 8,000", timeline: "3-5 days" },
-      { id: "license-renewal", title: "License Renewal", description: "Annual license renewal with full compliance check", price: "From AED 5,000", timeline: "2-3 days" },
-      { id: "activity-selection", title: "Business Activity Selection", description: "Expert guidance on choosing the right activities", price: "From AED 500", timeline: "Same day" },
-      { id: "trade-name", title: "Trade Name Reservation", description: "Reserve your unique company name", price: "From AED 800", timeline: "1-2 days" },
-      { id: "initial-approval", title: "Initial Approval", description: "Get government approval for your business", price: "From AED 1,500", timeline: "2-3 days" },
-      { id: "moa-preparation", title: "MOA Preparation", description: "Draft and notarize company formation documents", price: "From AED 2,000", timeline: "2-3 days" },
-      { id: "office-setup", title: "Office / Flexi Desk Setup", description: "Physical or virtual office arrangements", price: "From AED 6,000/year", timeline: "1-3 days" }
+      { id: "mainland", title: "Mainland Company Formation", description: "Establish your business in Dubai/UAE mainland with full market access", price: "From SAR 15,000", timeline: "7-10 days" },
+      { id: "freezone", title: "Free Zone Company Formation", description: "100% ownership in any UAE free zone", price: "From SAR 12,000", timeline: "5-7 days" },
+      { id: "trade-license", title: "Trade License Issuance", description: "Commercial, professional, or industrial licenses", price: "From SAR 8,000", timeline: "3-5 days" },
+      { id: "license-renewal", title: "License Renewal", description: "Annual license renewal with full compliance check", price: "From SAR 5,000", timeline: "2-3 days" },
+      { id: "activity-selection", title: "Business Activity Selection", description: "Expert guidance on choosing the right activities", price: "From SAR 500", timeline: "Same day" },
+      { id: "trade-name", title: "Trade Name Reservation", description: "Reserve your unique company name", price: "From SAR 800", timeline: "1-2 days" },
+      { id: "initial-approval", title: "Initial Approval", description: "Get government approval for your business", price: "From SAR 1,500", timeline: "2-3 days" },
+      { id: "moa-preparation", title: "MOA Preparation", description: "Draft and notarize company formation documents", price: "From SAR 2,000", timeline: "2-3 days" },
+      { id: "office-setup", title: "Office / Flexi Desk Setup", description: "Physical or virtual office arrangements", price: "From SAR 6,000/year", timeline: "1-3 days" }
     ],
     
     priceTiers: [
       {
         name: "Starter",
-        price: "AED 12,000",
+        price: "SAR 12,000",
         description: "Perfect for freelancers and solopreneurs",
         features: ["Free zone license", "1 visa quota", "Flexi-desk", "Basic PRO support"]
       },
       {
         name: "Business",
-        price: "AED 25,000",
+        price: "SAR 25,000",
         description: "Ideal for small businesses",
         features: ["Mainland or Free Zone", "3 visa quota", "Physical office", "Full PRO support", "Bank account assistance"],
         popular: true
       },
       {
         name: "Enterprise",
-        price: "AED 50,000",
+        price: "SAR 50,000",
         description: "For established companies",
         features: ["Any jurisdiction", "Unlimited visas", "Premium office", "Dedicated PRO", "Corporate services", "Legal support"]
       }
     ],
     
-    startingPrice: "AED 12,000",
+    startingPrice: "SAR 12,000",
     offerBadge: "Free Consultation",
     
     faqs: [
@@ -377,7 +377,7 @@ export const servicesData: ServiceData[] = [
       { question: "Can foreigners own 100% of a mainland company?", answer: "Yes! Since 2021, UAE allows 100% foreign ownership for most mainland business activities. Some regulated activities may still require a local partner." },
       { question: "What is the minimum capital requirement?", answer: "Most free zones have no minimum capital requirement. Mainland companies may need to show capital depending on the activity. We advise based on your specific case." },
       { question: "How many visas can I get with my license?", answer: "Visa quota depends on your office space. Flexi-desks typically get 1-3 visas, while physical offices can get 1 visa per 9 sqm of space." },
-      { question: "Can I open a bank account for my company?", answer: "Yes, we assist with corporate bank account opening. Most banks require a minimum deposit of AED 10,000-50,000 and may need a physical office address." }
+      { question: "Can I open a bank account for my company?", answer: "Yes, we assist with corporate bank account opening. Most banks require a minimum deposit of SAR 10,000-50,000 and may need a physical office address." }
     ],
     
     teamLead: teamLeads.business,
@@ -444,39 +444,39 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "immigration", title: "Immigration Services", description: "Visa processing, renewals, and cancellations", price: "From AED 300/transaction", timeline: "1-7 days" },
-      { id: "labor", title: "Labor Department Services", description: "Work permits, contracts, and labor disputes", price: "From AED 250/transaction", timeline: "1-3 days" },
-      { id: "emirates-id", title: "Emirates ID Processing", description: "New applications, renewals, and replacements", price: "From AED 200", timeline: "3-7 days" },
-      { id: "medical", title: "Medical Test Coordination", description: "Schedule and coordinate medical fitness tests", price: "From AED 150", timeline: "1-2 days" },
-      { id: "establishment-card", title: "Establishment Card Services", description: "New card issuance and renewals", price: "From AED 500", timeline: "3-5 days" },
-      { id: "trademark", title: "Trade Mark Registration", description: "Trademark registration and intellectual property protection", price: "From AED 3,000", timeline: "10-15 days" },
-      { id: "portal", title: "Government Portal Management", description: "Manage all government online portals", price: "From AED 500/month", timeline: "Ongoing" },
-      { id: "document-follow", title: "Document Submission & Follow-up", description: "End-to-end document processing", price: "From AED 200/document", timeline: "Varies" }
+      { id: "immigration", title: "Immigration Services", description: "Visa processing, renewals, and cancellations", price: "From SAR 300/transaction", timeline: "1-7 days" },
+      { id: "labor", title: "Labor Department Services", description: "Work permits, contracts, and labor disputes", price: "From SAR 250/transaction", timeline: "1-3 days" },
+      { id: "emirates-id", title: "Emirates ID Processing", description: "New applications, renewals, and replacements", price: "From SAR 200", timeline: "3-7 days" },
+      { id: "medical", title: "Medical Test Coordination", description: "Schedule and coordinate medical fitness tests", price: "From SAR 150", timeline: "1-2 days" },
+      { id: "establishment-card", title: "Establishment Card Services", description: "New card issuance and renewals", price: "From SAR 500", timeline: "3-5 days" },
+      { id: "trademark", title: "Trade Mark Registration", description: "Trademark registration and intellectual property protection", price: "From SAR 3,000", timeline: "10-15 days" },
+      { id: "portal", title: "Government Portal Management", description: "Manage all government online portals", price: "From SAR 500/month", timeline: "Ongoing" },
+      { id: "document-follow", title: "Document Submission & Follow-up", description: "End-to-end document processing", price: "From SAR 200/document", timeline: "Varies" }
     ],
     
     priceTiers: [
       {
         name: "Pay Per Service",
-        price: "From AED 200",
+        price: "From SAR 200",
         description: "For occasional needs",
         features: ["Per-transaction pricing", "No commitment", "Standard processing", "Email support"]
       },
       {
         name: "Monthly Retainer",
-        price: "AED 2,500/month",
+        price: "SAR 2,500/month",
         description: "For regular PRO needs",
         features: ["Up to 10 transactions", "Priority processing", "Dedicated PRO", "WhatsApp support"],
         popular: true
       },
       {
         name: "Annual Contract",
-        price: "AED 25,000/year",
+        price: "SAR 25,000/year",
         description: "Best value for companies",
         features: ["Unlimited transactions", "Express processing", "Dedicated team", "24/7 support", "Compliance audit"]
       }
     ],
     
-    startingPrice: "AED 200",
+    startingPrice: "SAR 200",
     offerBadge: "First Month 50% Off",
     
     faqs: [
@@ -551,39 +551,39 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "consultation", title: "Legal Consultation", description: "Expert legal advice on any matter", price: "AED 500/hour", timeline: "Same day" },
-      { id: "agreements", title: "Agreement Drafting", description: "Contracts, agreements, and legal documents", price: "From AED 2,000", timeline: "3-5 days" },
-      { id: "poa", title: "Power of Attorney", description: "General and special POA preparation", price: "From AED 1,500", timeline: "2-3 days" },
-      { id: "moa", title: "Memorandum of Association", description: "Company formation legal documents", price: "From AED 2,500", timeline: "3-5 days" },
-      { id: "notices", title: "Legal Notices", description: "Drafting and serving legal notices", price: "From AED 1,000", timeline: "1-2 days" },
-      { id: "court", title: "Court Documentation", description: "Preparation of court filings and documents", price: "From AED 3,000", timeline: "5-7 days" },
-      { id: "compliance", title: "Compliance Advisory", description: "Regulatory compliance guidance", price: "From AED 5,000", timeline: "7-10 days" },
-      { id: "corporate", title: "Corporate Legal Support", description: "Ongoing legal support for businesses", price: "From AED 3,000/month", timeline: "Ongoing" }
+      { id: "consultation", title: "Legal Consultation", description: "Expert legal advice on any matter", price: "SAR 500/hour", timeline: "Same day" },
+      { id: "agreements", title: "Agreement Drafting", description: "Contracts, agreements, and legal documents", price: "From SAR 2,000", timeline: "3-5 days" },
+      { id: "poa", title: "Power of Attorney", description: "General and special POA preparation", price: "From SAR 1,500", timeline: "2-3 days" },
+      { id: "moa", title: "Memorandum of Association", description: "Company formation legal documents", price: "From SAR 2,500", timeline: "3-5 days" },
+      { id: "notices", title: "Legal Notices", description: "Drafting and serving legal notices", price: "From SAR 1,000", timeline: "1-2 days" },
+      { id: "court", title: "Court Documentation", description: "Preparation of court filings and documents", price: "From SAR 3,000", timeline: "5-7 days" },
+      { id: "compliance", title: "Compliance Advisory", description: "Regulatory compliance guidance", price: "From SAR 5,000", timeline: "7-10 days" },
+      { id: "corporate", title: "Corporate Legal Support", description: "Ongoing legal support for businesses", price: "From SAR 3,000/month", timeline: "Ongoing" }
     ],
     
     priceTiers: [
       {
         name: "Basic",
-        price: "AED 2,000",
+        price: "SAR 2,000",
         description: "For simple legal needs",
         features: ["Single document drafting", "Basic review", "Email support", "Standard delivery"]
       },
       {
         name: "Professional",
-        price: "AED 5,000",
+        price: "SAR 5,000",
         description: "For business legal needs",
         features: ["Multiple documents", "2 revision rounds", "Notarization included", "Priority support"],
         popular: true
       },
       {
         name: "Corporate",
-        price: "AED 10,000/month",
+        price: "SAR 10,000/month",
         description: "Ongoing legal partnership",
         features: ["Unlimited consultations", "All document types", "Court representation", "24/7 availability", "Compliance monitoring"]
       }
     ],
     
-    startingPrice: "AED 500",
+    startingPrice: "SAR 500",
     offerBadge: "Free Consultation",
     
     faqs: [
@@ -657,38 +657,38 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "educational", title: "Educational Certificate Attestation", description: "Degrees, diplomas, and academic transcripts", price: "From AED 200", timeline: "5-7 days" },
-      { id: "personal", title: "Personal Document Attestation", description: "Birth, marriage, and other personal documents", price: "From AED 150", timeline: "3-5 days" },
-      { id: "commercial", title: "Commercial Document Attestation", description: "Business documents, invoices, and certificates", price: "From AED 300", timeline: "5-7 days" },
-      { id: "mofa", title: "MOFA Attestation", description: "UAE Ministry of Foreign Affairs attestation", price: "From AED 150", timeline: "1-2 days" },
-      { id: "embassy", title: "Embassy Attestation", description: "Attestation from any embassy in UAE", price: "From AED 500", timeline: "3-7 days" },
-      { id: "notary", title: "Notary Attestation", description: "UAE notary public attestation", price: "From AED 100", timeline: "Same day" },
-      { id: "home-country", title: "Home Country Attestation", description: "Attestation from your home country", price: "From AED 1,000", timeline: "7-14 days" }
+      { id: "educational", title: "Educational Certificate Attestation", description: "Degrees, diplomas, and academic transcripts", price: "From SAR 200", timeline: "5-7 days" },
+      { id: "personal", title: "Personal Document Attestation", description: "Birth, marriage, and other personal documents", price: "From SAR 150", timeline: "3-5 days" },
+      { id: "commercial", title: "Commercial Document Attestation", description: "Business documents, invoices, and certificates", price: "From SAR 300", timeline: "5-7 days" },
+      { id: "mofa", title: "MOFA Attestation", description: "UAE Ministry of Foreign Affairs attestation", price: "From SAR 150", timeline: "1-2 days" },
+      { id: "embassy", title: "Embassy Attestation", description: "Attestation from any embassy in UAE", price: "From SAR 500", timeline: "3-7 days" },
+      { id: "notary", title: "Notary Attestation", description: "UAE notary public attestation", price: "From SAR 100", timeline: "Same day" },
+      { id: "home-country", title: "Home Country Attestation", description: "Attestation from your home country", price: "From SAR 1,000", timeline: "7-14 days" }
     ],
     
     priceTiers: [
       {
         name: "Basic",
-        price: "AED 300",
+        price: "SAR 300",
         description: "Single document attestation",
         features: ["MOFA attestation", "Standard processing", "Email updates", "Self-collection"]
       },
       {
         name: "Complete",
-        price: "AED 800",
+        price: "SAR 800",
         description: "Full attestation chain",
         features: ["Notary + MOFA + Embassy", "Priority processing", "WhatsApp updates", "Free delivery"],
         popular: true
       },
       {
         name: "International",
-        price: "AED 1,500",
+        price: "SAR 1,500",
         description: "Including home country",
         features: ["Complete UAE chain", "Home country attestation", "Express processing", "Door-to-door service", "Document tracking"]
       }
     ],
     
-    startingPrice: "AED 100",
+    startingPrice: "SAR 100",
     offerBadge: "Same Day MOFA",
     
     faqs: [
@@ -759,35 +759,35 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "legal-translation", title: "Legal Translation", description: "Arabic ↔ English certified legal translation", price: "From AED 50/page", timeline: "Same day - 2 days" },
-      { id: "certificate", title: "Certificate Translation", description: "Educational and personal certificates", price: "From AED 75/page", timeline: "Same day" },
-      { id: "business", title: "Business Document Translation", description: "Contracts, reports, and corporate documents", price: "From AED 60/page", timeline: "1-2 days" },
-      { id: "immigration", title: "Immigration Document Translation", description: "Visa, passport, and immigration papers", price: "From AED 50/page", timeline: "Same day" }
+      { id: "legal-translation", title: "Legal Translation", description: "Arabic ↔ English certified legal translation", price: "From SAR 50/page", timeline: "Same day - 2 days" },
+      { id: "certificate", title: "Certificate Translation", description: "Educational and personal certificates", price: "From SAR 75/page", timeline: "Same day" },
+      { id: "business", title: "Business Document Translation", description: "Contracts, reports, and corporate documents", price: "From SAR 60/page", timeline: "1-2 days" },
+      { id: "immigration", title: "Immigration Document Translation", description: "Visa, passport, and immigration papers", price: "From SAR 50/page", timeline: "Same day" }
     ],
     
     priceTiers: [
       {
         name: "Standard",
-        price: "AED 50/page",
+        price: "SAR 50/page",
         description: "Regular legal translation",
         features: ["Certified translation", "48-hour delivery", "Single language pair", "Email delivery"]
       },
       {
         name: "Express",
-        price: "AED 100/page",
+        price: "SAR 100/page",
         description: "Same-day translation",
         features: ["Same-day delivery", "Priority handling", "Physical & digital copies", "WhatsApp updates"],
         popular: true
       },
       {
         name: "Bulk",
-        price: "AED 40/page",
+        price: "SAR 40/page",
         description: "For large volumes (20+ pages)",
         features: ["Discounted rate", "Dedicated translator", "Quality assurance", "Project manager", "Volume discount"]
       }
     ],
     
-    startingPrice: "AED 50",
+    startingPrice: "SAR 50",
     offerBadge: "Same Day Service",
     
     faqs: [
@@ -863,46 +863,46 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "website", title: "Business Website Development", description: "Professional websites for businesses", price: "From AED 5,000", timeline: "2-3 weeks" },
-      { id: "corporate", title: "Corporate Websites", description: "Large-scale corporate web solutions", price: "From AED 15,000", timeline: "4-6 weeks" },
-      { id: "landing", title: "Landing Pages", description: "High-converting marketing pages", price: "From AED 2,000", timeline: "1 week" },
-      { id: "ecommerce", title: "E-commerce Websites", description: "Online stores with payment integration", price: "From AED 10,000", timeline: "3-4 weeks" },
-      { id: "pwa", title: "Progressive Web Apps (PWA)", description: "App-like web experiences", price: "From AED 12,000", timeline: "4-6 weeks" },
-      { id: "android", title: "Android App Development", description: "Native Android applications", price: "From AED 20,000", timeline: "6-8 weeks" },
-      { id: "ios", title: "iOS App Development", description: "Native iPhone & iPad apps", price: "From AED 25,000", timeline: "6-8 weeks" },
-      { id: "cross-platform", title: "Cross-Platform Apps", description: "Single codebase for all platforms", price: "From AED 30,000", timeline: "6-8 weeks" },
-      { id: "crm", title: "CRM / ERP Systems", description: "Custom business management software", price: "From AED 25,000", timeline: "8-12 weeks" },
-      { id: "hosting", title: "Cloud Hosting Setup", description: "Secure cloud hosting and deployment", price: "From AED 500/month", timeline: "1-2 days" }
+      { id: "website", title: "Business Website Development", description: "Professional websites for businesses", price: "From SAR 5,000", timeline: "2-3 weeks" },
+      { id: "corporate", title: "Corporate Websites", description: "Large-scale corporate web solutions", price: "From SAR 15,000", timeline: "4-6 weeks" },
+      { id: "landing", title: "Landing Pages", description: "High-converting marketing pages", price: "From SAR 2,000", timeline: "1 week" },
+      { id: "ecommerce", title: "E-commerce Websites", description: "Online stores with payment integration", price: "From SAR 10,000", timeline: "3-4 weeks" },
+      { id: "pwa", title: "Progressive Web Apps (PWA)", description: "App-like web experiences", price: "From SAR 12,000", timeline: "4-6 weeks" },
+      { id: "android", title: "Android App Development", description: "Native Android applications", price: "From SAR 20,000", timeline: "6-8 weeks" },
+      { id: "ios", title: "iOS App Development", description: "Native iPhone & iPad apps", price: "From SAR 25,000", timeline: "6-8 weeks" },
+      { id: "cross-platform", title: "Cross-Platform Apps", description: "Single codebase for all platforms", price: "From SAR 30,000", timeline: "6-8 weeks" },
+      { id: "crm", title: "CRM / ERP Systems", description: "Custom business management software", price: "From SAR 25,000", timeline: "8-12 weeks" },
+      { id: "hosting", title: "Cloud Hosting Setup", description: "Secure cloud hosting and deployment", price: "From SAR 500/month", timeline: "1-2 days" }
     ],
     
     priceTiers: [
       {
         name: "Starter",
-        price: "AED 5,000",
+        price: "SAR 5,000",
         description: "For small businesses",
         features: ["5-page website", "Responsive design", "Basic SEO", "Contact form", "1 year hosting"]
       },
       {
         name: "Professional",
-        price: "AED 15,000",
+        price: "SAR 15,000",
         description: "For growing businesses",
         features: ["15+ pages", "Custom design", "Advanced SEO", "CMS included", "E-commerce ready", "2 year hosting"],
         popular: true
       },
       {
         name: "Enterprise",
-        price: "AED 50,000+",
+        price: "SAR 50,000+",
         description: "For large organizations",
         features: ["Unlimited pages", "Custom features", "API integrations", "Mobile app", "Dedicated support", "SLA guarantee"]
       }
     ],
     
-    startingPrice: "AED 2,000",
+    startingPrice: "SAR 2,000",
     offerBadge: "Free Hosting 1 Year",
     
     faqs: [
       { question: "How long does it take to build a website?", answer: "A basic business website takes 2-3 weeks. E-commerce sites take 3-4 weeks. Complex web applications can take 6-12 weeks depending on features." },
-      { question: "Do you provide ongoing maintenance?", answer: "Yes, we offer maintenance packages starting from AED 500/month. This includes updates, security patches, backups, and minor changes." },
+      { question: "Do you provide ongoing maintenance?", answer: "Yes, we offer maintenance packages starting from SAR 500/month. This includes updates, security patches, backups, and minor changes." },
       { question: "Will I own the source code?", answer: "Yes, upon full payment you receive complete ownership of all source code and designs. We provide handover documentation." },
       { question: "Can you redesign my existing website?", answer: "Absolutely! We offer website redesign services. We'll keep your existing content and migrate to a modern, faster design." },
       { question: "Do you build mobile apps?", answer: "Yes, we develop native Android and iOS apps, as well as cross-platform apps using React Native or Flutter for cost-effective solutions." }
@@ -973,43 +973,43 @@ export const servicesData: ServiceData[] = [
     ],
     
     subServices: [
-      { id: "khda", title: "KHDA Approvals", description: "Training institutes & educational activities licensing", price: "From AED 3,000", timeline: "14-21 days" },
-      { id: "civil-aviation", title: "Dubai Civil Aviation Approvals", description: "Aviation-related business permits and clearances", price: "From AED 5,000", timeline: "21-30 days" },
-      { id: "municipality", title: "Dubai Municipality Approvals", description: "Including Shisha Permit & Smoking Area NOC", price: "From AED 2,000", timeline: "7-14 days" },
-      { id: "dtcm", title: "DTCM / DET Tourism Approvals", description: "Tourism and hospitality business permits", price: "From AED 3,500", timeline: "14-21 days" },
-      { id: "rta", title: "RTA Activity Approval & NOC", description: "Transport-related activity approvals", price: "From AED 2,500", timeline: "7-14 days" },
-      { id: "police-clearance", title: "Police Clearance Certificate", description: "Good conduct certificates for individuals", price: "From AED 500", timeline: "3-5 days" },
-      { id: "rera", title: "RERA Approvals", description: "Broker Card, Certificate & Exam Support", price: "From AED 4,000", timeline: "14-21 days" },
-      { id: "customs", title: "Dubai Customs Registration", description: "Customs registration & amendments", price: "From AED 2,000", timeline: "5-7 days" },
-      { id: "rasid", title: "RASID Vehicle Registration", description: "Commercial vehicle registration services", price: "From AED 1,500", timeline: "3-5 days" },
-      { id: "sira", title: "SIRA Security Approval", description: "Security industry approval & certification", price: "From AED 3,000", timeline: "14-21 days" },
-      { id: "sports-council", title: "Dubai Sports Council Licensing", description: "Sports facility and activity permits", price: "From AED 4,000", timeline: "14-21 days" },
-      { id: "dmca", title: "DMCA Approvals", description: "Dubai Maritime City Authority permits", price: "From AED 5,000", timeline: "21-30 days" }
+      { id: "khda", title: "KHDA Approvals", description: "Training institutes & educational activities licensing", price: "From SAR 3,000", timeline: "14-21 days" },
+      { id: "civil-aviation", title: "Dubai Civil Aviation Approvals", description: "Aviation-related business permits and clearances", price: "From SAR 5,000", timeline: "21-30 days" },
+      { id: "municipality", title: "Dubai Municipality Approvals", description: "Including Shisha Permit & Smoking Area NOC", price: "From SAR 2,000", timeline: "7-14 days" },
+      { id: "dtcm", title: "DTCM / DET Tourism Approvals", description: "Tourism and hospitality business permits", price: "From SAR 3,500", timeline: "14-21 days" },
+      { id: "rta", title: "RTA Activity Approval & NOC", description: "Transport-related activity approvals", price: "From SAR 2,500", timeline: "7-14 days" },
+      { id: "police-clearance", title: "Police Clearance Certificate", description: "Good conduct certificates for individuals", price: "From SAR 500", timeline: "3-5 days" },
+      { id: "rera", title: "RERA Approvals", description: "Broker Card, Certificate & Exam Support", price: "From SAR 4,000", timeline: "14-21 days" },
+      { id: "customs", title: "Dubai Customs Registration", description: "Customs registration & amendments", price: "From SAR 2,000", timeline: "5-7 days" },
+      { id: "rasid", title: "RASID Vehicle Registration", description: "Commercial vehicle registration services", price: "From SAR 1,500", timeline: "3-5 days" },
+      { id: "sira", title: "SIRA Security Approval", description: "Security industry approval & certification", price: "From SAR 3,000", timeline: "14-21 days" },
+      { id: "sports-council", title: "Dubai Sports Council Licensing", description: "Sports facility and activity permits", price: "From SAR 4,000", timeline: "14-21 days" },
+      { id: "dmca", title: "DMCA Approvals", description: "Dubai Maritime City Authority permits", price: "From SAR 5,000", timeline: "21-30 days" }
     ],
     
     priceTiers: [
       {
         name: "Single Approval",
-        price: "From AED 1,500",
+        price: "From SAR 1,500",
         description: "One authority approval",
         features: ["Single authority processing", "Document preparation", "Application submission", "Follow-up", "Email support"]
       },
       {
         name: "Business Package",
-        price: "From AED 5,000",
+        price: "From SAR 5,000",
         description: "Multiple approvals bundle",
         features: ["Up to 3 authorities", "Priority processing", "Dedicated coordinator", "Inspection coordination", "WhatsApp support"],
         popular: true
       },
       {
         name: "Complete Setup",
-        price: "From AED 12,000",
+        price: "From SAR 12,000",
         description: "All required approvals",
         features: ["Unlimited authorities", "VIP processing", "Dedicated manager", "All inspections handled", "24/7 support", "Compliance monitoring"]
       }
     ],
     
-    startingPrice: "From AED 500",
+    startingPrice: "From SAR 500",
     offerBadge: "Free Consultation",
     
     faqs: [

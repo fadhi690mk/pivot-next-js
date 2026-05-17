@@ -1,5 +1,6 @@
 "use client";
 
+import { CONTACT, SITE_NAME, SOCIAL, whatsappLink } from "@/lib/siteConfig";
 import { useRef, useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import Link from "next/link";
@@ -17,11 +18,11 @@ const quickLinks = [
 ];
 
 const serviceLinks = [
-  { name: "Business Setup", href: "/services/business-setup" },
-  { name: "Visa Services", href: "/services/visa" },
-  { name: "PRO Services", href: "/services/pro" },
-  { name: "Legal Services", href: "/services/legal" },
-  { name: "Attestation", href: "/services/attestation" },
+  { name: "Business Class Travel", href: "/services" },
+  { name: "Corporate Travel Management", href: "/services" },
+  { name: "VIP Airport Transfers", href: "/services" },
+  { name: "Luxury Hotel Bookings", href: "/services" },
+  { name: "Holiday & Leisure Packages", href: "/services" },
 ];
 
 
@@ -54,20 +55,20 @@ export function Footer() {
           <div className="flex flex-col md:flex-row items-center justify-between gap-6">
             <div>
               <h3 className="text-2xl md:text-3xl font-display font-bold text-white mb-2">
-                Ready to Start Your Business in UAE?
+                Ready to Experience Premium Travel?
               </h3>
               <p className="text-white/70">
-                Get a free consultation from our experts today.
+                Contact {SITE_NAME} today for personalized travel solutions tailored to your needs.
               </p>
             </div>
             <div className="flex flex-wrap gap-4">
-              <a href="tel:+971586323869">
+              <a href={`tel:${CONTACT.phonePrimaryTel}`}>
                 <button className="btn-gold rounded-xl flex items-center gap-2">
                   <Phone className="h-5 w-5" />
                   Call Now
                 </button>
               </a>
-              <a href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20business%20services." target="_blank" rel="noopener noreferrer">
+              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer">
                 <button className="flex items-center gap-2 px-6 py-4 bg-[#25D366] text-white font-semibold rounded-xl hover:bg-[#22c55e] transition-colors">
                   <MessageCircle className="h-5 w-5" />
                   WhatsApp
@@ -83,10 +84,18 @@ export function Footer() {
           {/* Company Info */}
           <div>
             <Link href="/" className="inline-block mb-6">
-              <Image src={logo} alt="Al Awamer Al Sareeah" width={200} height={80} className="h-20 w-auto rounded-sm" />
+              <Image
+                src={logo}
+                alt="Pivot Travels & Tourism"
+                width={200}
+                height={80}
+                className="h-20 w-auto rounded-sm"
+                style={{ width: "auto" }}
+              />
             </Link>
             <p className="text-muted-foreground max-w-sm">
-              Your trusted partner for business setup in UAE. We provide comprehensive solutions for mainland, freezone, and offshore company formation.
+              {SITE_NAME} is Riyadh&apos;s premier travel agency specializing in business class travel services and
+              luxury transportation. We provide exceptional travel experiences across Saudi Arabia and worldwide.
             </p>
           </div>
 
@@ -128,25 +137,21 @@ export function Footer() {
           <div>
             <h4 className="font-bold text-lg mb-6 text-foreground">Contact Us</h4>
             <div className="space-y-3">
-              <a href="tel:+971586323869" className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
+              <a href={`tel:${CONTACT.phonePrimaryTel}`} className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
                 <Phone className="h-4 w-4 text-primary flex-shrink-0" />
-                +971 58 632 3869
+                {CONTACT.phonePrimary}
               </a>
-              <a href="tel:+971586616139" className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
+              <a href={`tel:${CONTACT.phoneOfficeTel}`} className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
                 <Phone className="h-4 w-4 text-primary flex-shrink-0" />
-                +971 58 661 6139
+                {CONTACT.phoneOffice}
               </a>
-              <a href="tel:+971564610828" className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
-                <Phone className="h-4 w-4 text-primary flex-shrink-0" />
-                +971 56 461 0828
-              </a>
-              <a href="mailto:info@alawamer.com" className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
+              <a href={`mailto:${CONTACT.email}`} className="flex items-center gap-3 text-muted-foreground hover:text-primary transition-colors">
                 <Mail className="h-4 w-4 text-primary flex-shrink-0" />
-                info@alawamer.com
+                {CONTACT.email}
               </a>
               <div className="flex items-start gap-3 text-muted-foreground">
                 <MapPin className="h-4 w-4 text-primary flex-shrink-0 mt-1" />
-                <span>Dubai, United Arab Emirates</span>
+                <span>{CONTACT.addressFormatted}</span>
               </div>
             </div>
           </div>
@@ -155,14 +160,14 @@ export function Footer() {
         {/* Google Map */}
         <div className="mt-12 rounded-xl overflow-hidden border border-border/30">
           <iframe
-            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.7!2d55.3828862!3d25.2656205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDE1JzU2LjIiTiA1NcKwMjInNTguNCJF!5e0!3m2!1sen!2sae!4v1600000000000!5m2!1sen!2sae"
+            src={CONTACT.mapEmbedUrl}
             width="100%"
             height="300"
             style={{ border: 0 }}
             allowFullScreen
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
-            title="Al Awamer Al Sareeah Location"
+            title={CONTACT.mapTitle}
           />
         </div>
 
@@ -176,18 +181,21 @@ export function Footer() {
                   : "fixed bottom-0.5 left-1/2 -translate-x-1/2 bg-background/90 backdrop-blur-md px-6 py-3 rounded-full shadow-lg border border-border/30"
                 }`}
             >
-              <a href="https://www.facebook.com/profile.php?id=61558143537932" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href={SOCIAL.facebook} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Facebook">
                 <Facebook className="h-6 w-6" />
               </a>
-              <a href="https://www.instagram.com/al_aw_amer/" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href={SOCIAL.instagram} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="Instagram">
                 <Instagram className="h-6 w-6" />
               </a>
-              <a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit" target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+              <a href={SOCIAL.linkedin} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="LinkedIn">
                 <Linkedin className="h-6 w-6" />
+              </a>
+              <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors" aria-label="WhatsApp">
+                <MessageCircle className="h-6 w-6" />
               </a>
             </div>
             <p className="text-muted-foreground text-sm">
-              © {new Date().getFullYear()} Al Awamer Al Sareeah. All rights reserved.
+              © {new Date().getFullYear()} Pivot Travels & Tourism. All rights reserved. | Premium Travel Services in Riyadh, Saudi Arabia
             </p>
           </div>
         </div>

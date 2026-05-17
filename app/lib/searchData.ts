@@ -19,7 +19,7 @@ export const pages: SearchItem[] = [
   {
     id: "home",
     title: "Home",
-    description: "Al Awamer Al Sareeah - Your Gateway to Business Success in UAE",
+    description: "Pivot Travels & Tourism - Your Gateway to Business Success in UAE",
     type: "page",
     href: "/",
     keywords: ["home", "main", "start", "business", "uae"],
@@ -84,7 +84,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/business-setup",
     keywords: ["business", "setup", "company", "formation", "license"],
     category: "All",
-    price: "From AED 12,000",
+    price: "From SAR 12,000",
   },
   {
     id: "visa-services",
@@ -94,7 +94,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/visa",
     keywords: ["visa", "employment", "investor", "golden", "residency"],
     category: "All",
-    price: "From AED 3,500",
+    price: "From SAR 3,500",
   },
   {
     id: "pro-services",
@@ -104,7 +104,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/pro",
     keywords: ["pro", "government", "liaison", "documents", "clearing"],
     category: "All",
-    price: "From AED 5,000",
+    price: "From SAR 5,000",
   },
   {
     id: "legal-services",
@@ -114,7 +114,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/legal",
     keywords: ["legal", "contracts", "compliance", "advisory", "law"],
     category: "All",
-    price: "From AED 2,000",
+    price: "From SAR 2,000",
   },
   {
     id: "attestation",
@@ -124,7 +124,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/attestation",
     keywords: ["attestation", "embassy", "mofa", "certificate", "legalization"],
     category: "All",
-    price: "From AED 500",
+    price: "From SAR 500",
   },
   {
     id: "translation",
@@ -134,7 +134,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/translation",
     keywords: ["translation", "arabic", "english", "legal", "certified"],
     category: "All",
-    price: "From AED 150/page",
+    price: "From SAR 150/page",
   },
   {
     id: "external-approvals",
@@ -144,7 +144,7 @@ export const serviceCategories: SearchItem[] = [
     href: "/services/external-approvals",
     keywords: ["approvals", "noc", "permit", "khda", "municipality", "rta", "rera", "sira", "customs"],
     category: "All",
-    price: "From AED 500",
+    price: "From SAR 500",
   },
 ];
 
@@ -159,7 +159,7 @@ export const subServices: SearchItem[] = [
     href: "/services/business-setup/mainland-license",
     keywords: ["mainland", "trade", "license", "ded", "dubai"],
     category: "Mainland",
-    price: "From AED 15,000",
+    price: "From SAR 15,000",
   },
   {
     id: "freezone-license",
@@ -169,7 +169,7 @@ export const subServices: SearchItem[] = [
     href: "/services/business-setup/freezone-license",
     keywords: ["freezone", "license", "ownership", "tax", "free"],
     category: "Freezone",
-    price: "From AED 12,000",
+    price: "From SAR 12,000",
   },
   {
     id: "offshore-company",
@@ -179,7 +179,7 @@ export const subServices: SearchItem[] = [
     href: "/services/business-setup/offshore-company",
     keywords: ["offshore", "international", "asset", "protection"],
     category: "Offshore",
-    price: "From AED 8,000",
+    price: "From SAR 8,000",
   },
   {
     id: "commercial-license",
@@ -189,7 +189,7 @@ export const subServices: SearchItem[] = [
     href: "/services/business-setup/commercial-license",
     keywords: ["commercial", "trading", "import", "export"],
     category: "Mainland",
-    price: "From AED 18,000",
+    price: "From SAR 18,000",
   },
   {
     id: "professional-license",
@@ -199,7 +199,7 @@ export const subServices: SearchItem[] = [
     href: "/services/business-setup/professional-license",
     keywords: ["professional", "consultancy", "services"],
     category: "Mainland",
-    price: "From AED 12,000",
+    price: "From SAR 12,000",
   },
   // Visa Sub-services
   {
@@ -210,7 +210,7 @@ export const subServices: SearchItem[] = [
     href: "/services/visa/employment",
     keywords: ["employment", "work", "permit", "employee"],
     category: "All",
-    price: "From AED 3,500",
+    price: "From SAR 3,500",
   },
   {
     id: "investor-visa",
@@ -220,7 +220,7 @@ export const subServices: SearchItem[] = [
     href: "/services/visa/investor",
     keywords: ["investor", "owner", "partner", "residency"],
     category: "All",
-    price: "From AED 5,000",
+    price: "From SAR 5,000",
   },
   {
     id: "golden-visa",
@@ -230,7 +230,7 @@ export const subServices: SearchItem[] = [
     href: "/services/visa/golden",
     keywords: ["golden", "10 year", "long term", "premium"],
     category: "All",
-    price: "From AED 15,000",
+    price: "From SAR 15,000",
   },
   {
     id: "family-visa",
@@ -240,7 +240,7 @@ export const subServices: SearchItem[] = [
     href: "/services/visa/family",
     keywords: ["family", "spouse", "children", "dependents"],
     category: "All",
-    price: "From AED 2,500",
+    price: "From SAR 2,500",
   },
 ];
 

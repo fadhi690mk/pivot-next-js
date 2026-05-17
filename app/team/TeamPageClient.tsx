@@ -8,6 +8,7 @@ import { FloatingButtons } from "@/components/layout/FloatingButtons";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { MessageCircle, Phone, Mail, Crown, Users } from "lucide-react";
 import { serviceNameMap, type TeamMember } from "@/data/teamData";
+import { whatsappLink } from "@/lib/siteConfig";
 
 function TeamMemberCard({ member }: { member: TeamMember }) {
   const isManagement = member.department === "management";
@@ -70,7 +71,7 @@ function TeamMemberCard({ member }: { member: TeamMember }) {
 
         <div className="flex gap-3 mt-6">
           <a
-            href={`https://wa.me/${member.phone ? member.phone.replace(/\D/g, "").replace(/^0/, "971") : "971586323869"}?text=Hi ${encodeURIComponent(member.name.split(" ")[0])}, I'd like to consult about your services.`}
+            href={whatsappLink(`Hi, I'd like to speak with ${member.name.split(" ")[0]} about premium travel services.`)}
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center gap-2 px-4 py-2 bg-[#25D366] text-white rounded-lg text-sm font-medium hover:bg-[#22c55e] transition-colors focus-ring"
@@ -138,8 +139,8 @@ export default function TeamPageClient({
                 Meet Our <span className="text-gradient-gold">Expert Team</span>
               </h1>
               <p className="text-lg text-white/70 leading-relaxed">
-                Our dedicated professionals bring years of experience and deep expertise
-                to help you navigate UAE&apos;s business landscape with confidence.
+                Our team of experienced travel professionals understands the unique needs of Saudi Arabian
+                business travelers—with extensive knowledge of business class services and premium travel worldwide.
               </p>
             </motion.div>
           </div>
@@ -161,7 +162,7 @@ export default function TeamPageClient({
                 Management Team
               </h2>
               <p className="text-dark-blue/70 mt-3 max-w-xl mx-auto">
-                Strategic leaders driving our vision and ensuring exceptional client service.
+                Strategic leaders ensuring exceptional corporate travel and VIP services for our valued clients.
               </p>
             </motion.div>
 
@@ -194,7 +195,7 @@ export default function TeamPageClient({
                 Our Team
               </h2>
               <p className="text-white/70 mt-3 max-w-xl mx-auto">
-                Skilled professionals ready to assist with your specific needs.
+                Certified travel professionals with specialized training in luxury travel and 24/7 concierge support.
               </p>
             </motion.div>
 
@@ -214,14 +215,14 @@ export default function TeamPageClient({
               viewport={{ once: true }}
             >
               <h2 className="text-3xl md:text-4xl font-display font-bold mb-4 text-dark-blue">
-                Ready to Get Started?
+                Ready to Experience Premium Travel?
               </h2>
               <p className="text-dark-blue/70 max-w-xl mx-auto mb-8">
-                Connect with our experts today for a free consultation about your business needs.
+                Connect with our travel consultants today for a personalized quote on business class flights, VIP transfers, and more.
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <a
-                  href="https://wa.me/971586323869"
+                  href={whatsappLink()}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-gold px-8 py-4 text-lg inline-flex items-center"

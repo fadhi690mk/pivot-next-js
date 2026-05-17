@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       images: news.image ? [news.image] : undefined,
       type: "article",
     },
-    alternates: { canonical: `https://alawamer.com/news/${news.slug}` },
+    alternates: { canonical: `https://pivot-travels.com/news/${news.slug}` },
   };
 }
 

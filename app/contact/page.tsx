@@ -6,13 +6,14 @@ import { Footer } from "@/components/layout/Footer";
 import { FloatingButtons } from "@/components/layout/FloatingButtons";
 import { AIChatBox } from "@/components/chat/AIChatBox";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
-import { Phone, Mail, MapPin, Clock, MessageCircle, Send, Facebook, Instagram, Linkedin } from "lucide-react";
+import { Phone, Mail, MapPin, Clock, MessageCircle, Send } from "lucide-react";
 import { useState, useMemo } from "react";
 import { Button } from "@/components/ui/button";
 import { Label } from "@/components/ui/label";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { servicesData } from "@/data/servicesData";
 import { publicFetch } from "@/lib/api";
+import { CONTACT, SITE_NAME, whatsappLink } from "@/lib/siteConfig";
 
 export default function ContactPage() {
     const [submitting, setSubmitting] = useState(false);
@@ -86,7 +87,7 @@ export default function ContactPage() {
                                 Get in <span className="text-gradient-gold">Touch</span>
                             </h1>
                             <p className="text-white/70 text-lg">
-                                Ready to start your business in UAE? Our team is here to help you every step of the way.
+                                Get in touch with Riyadh&apos;s premier business class travel agency for personalized luxury travel solutions.
                             </p>
                         </motion.div>
 
@@ -105,14 +106,11 @@ export default function ContactPage() {
                                         </div>
                                         <div>
                                             <h3 className="font-bold mb-1 text-white">Phone</h3>
-                                            <a href="tel:+971586323869" className="text-white/70 hover:text-gold transition-colors block">
-                                                +971 58 632 3869
+                                            <a href={`tel:${CONTACT.phonePrimaryTel}`} className="text-white/70 hover:text-gold transition-colors block">
+                                                {CONTACT.phonePrimary}
                                             </a>
-                                            <a href="tel:+971586616139" className="text-white/70 hover:text-gold transition-colors block">
-                                                +971 58 661 6139
-                                            </a>
-                                            <a href="tel:+971564610828" className="text-white/70 hover:text-gold transition-colors block">
-                                                +971 56 461 0828
+                                            <a href={`tel:${CONTACT.phoneOfficeTel}`} className="text-white/70 hover:text-gold transition-colors block">
+                                                {CONTACT.phoneOffice}
                                             </a>
                                         </div>
                                     </div>
@@ -126,12 +124,12 @@ export default function ContactPage() {
                                         <div>
                                             <h3 className="font-bold mb-1 text-white">WhatsApp</h3>
                                             <a
-                                                href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20get%20in%20touch%20regarding%20your%20business%20services."
+                                                href={whatsappLink()}
                                                 target="_blank"
                                                 rel="noopener noreferrer"
                                                 className="text-white/70 hover:text-gold transition-colors"
                                             >
-                                                Chat with us
+                                                Chat with us — {CONTACT.phonePrimary}
                                             </a>
                                         </div>
                                     </div>
@@ -144,8 +142,8 @@ export default function ContactPage() {
                                         </div>
                                         <div>
                                             <h3 className="font-bold mb-1 text-white">Email</h3>
-                                            <a href="mailto:info@alawamer.com" className="text-white/70 hover:text-gold transition-colors">
-                                                info@alawamer.com
+                                            <a href={`mailto:${CONTACT.email}`} className="text-white/70 hover:text-gold transition-colors">
+                                                {CONTACT.email}
                                             </a>
                                         </div>
                                     </div>
@@ -159,7 +157,12 @@ export default function ContactPage() {
                                         <div>
                                             <h3 className="font-bold mb-1 text-white">Address</h3>
                                             <p className="text-white/70">
-                                                Dubai, United Arab Emirates
+                                                {CONTACT.addressLines.map((line, i) => (
+                                                    <span key={line}>
+                                                        {line}
+                                                        {i < CONTACT.addressLines.length - 1 && <br />}
+                                                    </span>
+                                                ))}
                                             </p>
                                         </div>
                                     </div>
@@ -173,9 +176,8 @@ export default function ContactPage() {
                                         <div>
                                             <h3 className="font-bold mb-1 text-white">Working Hours</h3>
                                             <p className="text-white/70 text-sm">
-                                                Mon - Fri: 9:00 AM - 6:00 PM<br />
-                                                Sat: 9:00 AM - 1:00 PM<br />
-                                                Sun: Closed
+                                                {CONTACT.hoursWeekdays}<br />
+                                                {CONTACT.hoursEmergency}
                                             </p>
                                         </div>
                                     </div>
@@ -184,26 +186,20 @@ export default function ContactPage() {
                                 <div className="card-premium p-6">
                                     <div className="flex items-start gap-4">
                                         <div className="w-12 h-12 rounded-xl bg-gold/20 flex items-center justify-center flex-shrink-0">
-                                            <Instagram className="h-6 w-6 text-gold" />
+                                            <MessageCircle className="h-6 w-6 text-gold" />
                                         </div>
                                         <div>
-                                            <h3 className="font-bold mb-1 text-white">Follow Us</h3>
-                                            <div className="flex items-center gap-3 mt-2">
-                                                <a href="https://www.facebook.com/profile.php?id=61558143537932" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-white/70 hover:text-gold hover:bg-gold/10 transition-colors">
-                                                    <Facebook className="h-5 w-5" />
-                                                </a>
-                                                <a href="https://www.instagram.com/al_aw_amer/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-white/70 hover:text-gold hover:bg-gold/10 transition-colors">
-                                                    <Instagram className="h-5 w-5" />
-                                                </a>
-                                                <a href="https://www.linkedin.com/feed/?trk=guest_homepage-basic_google-one-tap-submit" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-white/70 hover:text-gold hover:bg-gold/10 transition-colors">
-                                                    <Linkedin className="h-5 w-5" />
-                                                </a>
-                                            </div>
+                                            <h3 className="font-bold mb-1 text-white">Need Immediate Assistance?</h3>
+                                            <p className="text-white/70 text-sm mb-2">
+                                                Our expert travel consultants are ready to help plan your premium travel experience.
+                                            </p>
+                                            <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="text-gold hover:underline">
+                                                WhatsApp Chat
+                                            </a>
                                         </div>
                                     </div>
                                 </div>
                             </motion.div>
-
                             {/* Contact Form */}
                             <motion.div
                                 initial={{ opacity: 0, x: 30 }}
@@ -246,7 +242,7 @@ export default function ContactPage() {
                                                 <Label className="text-sm font-medium mb-2 block text-white">Phone Number</Label>
                                                 <input
                                                     type="tel"
-                                                    placeholder="+971 XX XXX XXXX"
+                                                    placeholder="+966 XX XXX XXXX"
                                                     value={formData.phone}
                                                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                                                     className="flex h-10 w-full bg-white/10 px-3 py-2 text-white placeholder:text-white/50 focus:outline-none focus:ring-2 focus:ring-white/30 md:text-sm"
@@ -303,7 +299,7 @@ export default function ContactPage() {
                                         <div>
                                             <Label className="text-sm font-medium mb-2 block text-white">Message *</Label>
                                             <textarea
-                                                placeholder="Tell us about your requirements..."
+                                                placeholder="Tell us about your travel requirements..."
                                                 value={formData.message}
                                                 onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                                                 className="w-full p-4 bg-white/10 text-white placeholder:text-white/50 min-h-[150px] resize-none focus:outline-none focus:ring-2 focus:ring-white/30 text-sm"
@@ -329,14 +325,14 @@ export default function ContactPage() {
                             className="mt-12 rounded-2xl overflow-hidden border border-white/10"
                         >
                             <iframe
-                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3609.7!2d55.3828862!3d25.2656205!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDE1JzU2LjIiTiA1NcKwMjInNTguNCJF!5e0!3m2!1sen!2sae!4v1600000000000!5m2!1sen!2sae"
+                                src={CONTACT.mapEmbedUrl}
                                 width="100%"
                                 height="400"
                                 style={{ border: 0 }}
                                 allowFullScreen
                                 loading="lazy"
                                 referrerPolicy="no-referrer-when-downgrade"
-                                title="Al Awamer Al Sareeah Location"
+                                title={CONTACT.mapTitle}
                             />
                         </motion.div>
                     </div>

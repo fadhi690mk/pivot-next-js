@@ -14,7 +14,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     return { title: "Post Not Found" };
   }
   return {
-    title: post.meta_title || `${post.title} | Al Awamer Al Sareeah Blog`,
+    title: post.meta_title || `${post.title} | Pivot Travels & Tourism Blog`,
     description: post.meta_description || post.excerpt,
     keywords: post.tags?.length ? post.tags.join(", ") : undefined,
     openGraph: {
@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       images: post.image ? [post.image] : undefined,
       type: "article",
     },
-    alternates: { canonical: `https://alawamer.com/blog/${post.slug}` },
+    alternates: { canonical: `https://pivot-travels.com/blog/${post.slug}` },
   };
 }
 

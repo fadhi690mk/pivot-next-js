@@ -56,7 +56,7 @@ export function LeadCapturePopup() {
     router.push("/contact");
   };
 
-  const whatsappUrl = "https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20speak%20with%20an%20expert.";
+  const whatsappUrl = "https://wa.me/966550518532?text=Hello%2C%20I%20would%20like%20to%20speak%20with%20an%20expert.";
 
   return (
     <AnimatePresence>

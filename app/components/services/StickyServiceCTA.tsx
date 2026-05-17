@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { Phone, MessageCircle, Calendar, X } from "lucide-react";
 
 /** Default contact number when no expert is assigned (UAE). */
-export const DEFAULT_PHONE = "+971586323869";
+export const DEFAULT_PHONE = "+966550518532";
 export const DEFAULT_PHONE_WA = "971586323869";
 
 /** Normalize phone to digits with UAE country code for wa.me */

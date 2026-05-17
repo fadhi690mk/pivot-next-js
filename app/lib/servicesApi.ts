@@ -273,16 +273,16 @@ export function mapApiServiceToServiceDetail(api: ApiServiceDetail): MappedServi
           name: team.name ?? "",
           role: team.job_title ?? "Specialist",
           image: getMediaUrl(team.image) || "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face",
-          email: team.email ?? "info@alawamer.ae",
-          phone: team.phone ?? "+971586323869",
+          email: team.email ?? "info@pivot-travels.com",
+          phone: team.phone ?? "+966550518532",
           specialization: api.title,
         }
       : {
-          name: "Al Awamer Team",
+          name: "Pivot Travels Team",
           role: "Specialist",
           image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face",
-          email: "info@alawamer.ae",
-          phone: "+971586323869",
+          email: "info@pivot-travels.com",
+          phone: "+966550518532",
           specialization: api.title,
         },
     targetUsers: api.target_users ?? [],
@@ -293,11 +293,11 @@ export function mapApiServiceToServiceDetail(api: ApiServiceDetail): MappedServi
 }
 
 const DEFAULT_TEAM_LEAD = {
-  name: "Al Awamer Team",
+  name: "Pivot Travels Team",
   role: "Specialist",
   image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face",
-  email: "info@alawamer.ae",
-  phone: "+971586323869",
+  email: "info@pivot-travels.com",
+  phone: "+966550518532",
   specialization: "",
 };
 

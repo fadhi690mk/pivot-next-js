@@ -247,7 +247,7 @@ export function PricingEditor({ tiers, onChange }: PricingEditorProps) {
             </div>
             <div className="grid grid-cols-2 gap-2">
               <input type="text" value={tier.name} onChange={(e) => update(idx, "name", e.target.value)} placeholder="Package name" className="px-2.5 py-1.5 text-sm border border-slate-200 rounded-lg bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500" />
-              <input type="text" value={tier.price} onChange={(e) => update(idx, "price", e.target.value)} placeholder="AED 0,000" className="px-2.5 py-1.5 text-sm border border-slate-200 rounded-lg bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500" />
+              <input type="text" value={tier.price} onChange={(e) => update(idx, "price", e.target.value)} placeholder="SAR 0,000" className="px-2.5 py-1.5 text-sm border border-slate-200 rounded-lg bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500" />
             </div>
             <input type="text" value={tier.description} onChange={(e) => update(idx, "description", e.target.value)} placeholder="Package description" className="w-full px-2.5 py-1.5 text-sm border border-slate-200 rounded-lg bg-white text-slate-900 focus:outline-none focus:ring-2 focus:ring-blue-500" />
             <div className="space-y-1">

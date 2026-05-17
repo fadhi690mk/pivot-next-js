@@ -1,18 +1,18 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Our Team | Al Awamer Al Sareeah - Meet Our Expert Professionals",
+  title: "Our Team | Pivot Travels & Tourism - Meet Our Expert Professionals",
   description:
-    "Meet the expert team at Al Awamer Al Sareeah. Our experienced professionals provide visa services, business setup, PRO services, and digital solutions in UAE.",
-  keywords: ["team", "experts", "UAE", "business setup", "visa", "PRO services", "Al Awamer"],
+    "Meet the expert travel consultants at Pivot Travels. Our experienced team provides premium business class travel, corporate travel management, and VIP services in Riyadh, Saudi Arabia.",
+  keywords: ["team", "experts", "Riyadh", "premium travel", "corporate travel", "Pivot Travels"],
   openGraph: {
-    title: "Our Team | Al Awamer Al Sareeah - Expert Professionals in UAE",
+    title: "Our Team | Pivot Travels - Expert Travel Consultants",
     description:
-      "Meet the expert team at Al Awamer Al Sareeah. Visa, business setup, PRO services, and digital solutions.",
+      "Meet the expert travel consultants at Pivot Travels. Premium business class travel and corporate travel specialists in Saudi Arabia.",
     type: "website",
-    url: "https://alawamer.ae/team",
+    url: "https://pivot-travels.com/team",
   },
-  alternates: { canonical: "https://alawamer.ae/team" },
+  alternates: { canonical: "https://pivot-travels.com/team" },
 };
 
 export default function TeamLayout({

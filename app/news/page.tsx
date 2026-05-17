@@ -3,16 +3,16 @@ import { fetchNewsList } from "@/lib/newsApi";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "UAE Business News",
+  title: "Travel News & Updates",
   description:
-    "Stay informed with the latest UAE business news, government regulations, and industry updates affecting companies in Dubai and the Emirates.",
-  keywords: "UAE business news, Dubai news, UAE regulations, business updates, company formation news",
+    "Stay informed with the latest travel news, aviation updates, and industry insights from Pivot Travels in Saudi Arabia.",
+  keywords: "travel news Saudi Arabia, aviation news, corporate travel updates, Pivot Travels news",
   openGraph: {
-    title: "UAE Business News | Al Awamer Al Sareeah",
+    title: "Travel News | Pivot Travels",
     description:
-      "Stay updated with the latest UAE business news, government regulations, and industry developments.",
+      "Latest travel news and industry updates from Pivot Travels, Riyadh's premier business class travel agency.",
   },
-  alternates: { canonical: "https://alawamer.com/news" },
+  alternates: { canonical: "https://pivot-travels.com/news" },
 };
 
 export default async function NewsPage() {

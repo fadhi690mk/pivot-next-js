@@ -9,14 +9,42 @@ import {
 type FaqItem = { id: string; question: string; answer: string };
 
 const defaultFaqs: FaqItem[] = [
-  { id: "1", question: "How long does it take to set up a company in UAE?", answer: "Company formation in UAE typically takes 3-7 business days for Freezone companies and 7-14 business days for Mainland companies. With our express services, we can expedite the process significantly. Offshore companies can be set up in as little as 2-3 days." },
-  { id: "2", question: "What are the costs involved in starting a business in UAE?", answer: "Costs vary depending on the type of company, location, and activities. Freezone setup starts from AED 15,000, while Mainland companies start from AED 20,000. Use our Cost Calculator for a detailed breakdown based on your specific requirements." },
-  { id: "3", question: "Do I need to be physically present in UAE to start a company?", answer: "For most Freezone and Offshore companies, physical presence is not required. We can handle the entire process remotely. However, Mainland companies may require your presence for certain document signings, which can often be done at UAE embassies abroad." },
-  { id: "4", question: "What is the difference between Mainland and Freezone companies?", answer: "Mainland companies can trade freely within UAE and take government contracts, while Freezone companies offer 100% foreign ownership and tax benefits but are limited to operating within their zone or internationally. Offshore companies are ideal for international invoicing and asset protection." },
-  { id: "5", question: "Can foreigners own 100% of a UAE company?", answer: "Yes! Recent changes in UAE law allow 100% foreign ownership in both Freezone and most Mainland companies. Previously, Mainland companies required a local sponsor, but this requirement has been removed for most business activities." },
-  { id: "6", question: "What types of visas can I get through my company?", answer: "Through your company, you can obtain investor/partner visas, employee visas, and family sponsorship visas. The number of visas depends on your office space and company type. We also assist with Golden Visa applications for investors and professionals." },
-  { id: "7", question: "Do you help with bank account opening?", answer: "Absolutely! We assist with corporate bank account opening at all major UAE banks including Emirates NBD, ADCB, Mashreq, and RAK Bank. We prepare all documentation and accompany you to bank meetings to ensure a smooth process." },
-  { id: "8", question: "What ongoing compliance requirements are there?", answer: "UAE companies require annual license renewal, visa renewals, and financial audits (for certain company types). We offer comprehensive PRO services to handle all government liaison work, ensuring your business remains fully compliant." },
+  {
+    id: "1",
+    question: "What travel services does Pivot Travels offer?",
+    answer:
+      "We specialize in premium business class travel, corporate travel management, VIP airport transfers, luxury hotel bookings, executive protection services, and personalized concierge support. We also offer standard travel services including economy flights, holiday packages, group travel, visa assistance, and travel insurance.",
+  },
+  {
+    id: "2",
+    question: "Do you provide VIP airport transfers in Riyadh?",
+    answer:
+      "Yes. Our luxury fleet includes Mercedes-Benz and BMW vehicles with professional chauffeurs. We offer meet-and-greet services, flight monitoring, luggage assistance, and transfers to King Khalid International Airport and other regional airports.",
+  },
+  {
+    id: "3",
+    question: "Can you manage corporate travel for our company?",
+    answer:
+      "Absolutely. We provide dedicated account management, corporate rate negotiations, travel policy compliance, expense reporting integration, and 24/7 emergency travel support for businesses across Saudi Arabia.",
+  },
+  {
+    id: "4",
+    question: "What are your business hours?",
+    answer:
+      "Our office is open Sunday through Thursday, 9:00 AM to 6:00 PM. Emergency travel support is available 24/7 for our corporate clients.",
+  },
+  {
+    id: "5",
+    question: "Where is your office located?",
+    answer:
+      "Pivot Travels is located at Suite 20, 2nd Floor, Mobco Building, Ibn Al Anbari Street, Al Amal, Riyadh, Kingdom of Saudi Arabia.",
+  },
+  {
+    id: "6",
+    question: "How do I get a quote for business class travel?",
+    answer:
+      "Contact us by phone at +966 55 051 8532, email info@pivot-travels.com, or WhatsApp. Our travel consultants will discuss your requirements and provide a personalized quote.",
+  },
 ];
 
 interface FAQSectionProps {
@@ -42,7 +70,7 @@ export function FAQSection({ apiFaqs = null }: FAQSectionProps) {
             Frequently Asked <span className="text-gradient-gold">Questions</span>
           </h2>
           <p className="text-dark-blue/70 text-lg">
-            Find answers to common questions about starting and running a business in UAE.
+            Find answers to common questions about our premium travel services in Riyadh and across Saudi Arabia.
           </p>
         </motion.div>
 
@@ -90,7 +118,7 @@ export function FAQSection({ apiFaqs = null }: FAQSectionProps) {
             Still have questions? We're here to help!
           </p>
           <a 
-            href="https://wa.me/971586323869?text=Hello%2C%20I%20have%20a%20question%20about%20your%20business%20services." 
+            href="https://wa.me/966550518532?text=Hello%2C%20I%20have%20a%20question%20about%20your%20business%20services." 
             target="_blank" 
             rel="noopener noreferrer"
             className="btn-dark-blue rounded-xl text-gold inline-flex items-center"

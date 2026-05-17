@@ -307,7 +307,7 @@ export default function HubLeads() {
                   <td className="px-4 py-3"><span className="text-xs text-slate-600">{SOURCE_LABELS[lead.source]}</span></td>
                   <td className="px-4 py-3"><span className={`inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold ${STATUS_COLORS[lead.status]}`}>{STATUS_LABELS[lead.status]}</span></td>
                   <td className="px-4 py-3"><span className={`inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold capitalize ${(PRIORITY_COLORS as Record<string, string>)[lead.priority] ?? "bg-slate-100 text-slate-600"}`}>{lead.priority}</span></td>
-                  <td className="px-4 py-3 text-right font-medium text-slate-900">AED {lead.estimatedValue.toLocaleString()}</td>
+                  <td className="px-4 py-3 text-right font-medium text-slate-900">SAR {lead.estimatedValue.toLocaleString()}</td>
                   <td className="px-4 py-3 text-xs text-slate-500 max-w-[120px] truncate">{lead.assignedTo}</td>
                   <td className="px-4 py-3 text-xs text-slate-500 whitespace-nowrap">{new Date(lead.createdAt).toLocaleDateString("en-GB", { day: "2-digit", month: "short" })}</td>
                 </tr>
@@ -382,7 +382,7 @@ export default function HubLeads() {
             <div><label className="block text-xs font-medium text-slate-500 mb-1">Source</label><select value={addLeadForm.source} onChange={(e) => setAddLeadForm({ ...addLeadForm, source: e.target.value as LeadSource })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900">{Object.entries(SOURCE_LABELS).map(([k, v]) => (<option key={k} value={k}>{v}</option>))}</select></div>
             <div><label className="block text-xs font-medium text-slate-500 mb-1">Priority</label><select value={addLeadForm.priority} onChange={(e) => setAddLeadForm({ ...addLeadForm, priority: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900"><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option><option value="urgent">Urgent</option></select></div>
           </div>
-          <div><label className="block text-xs font-medium text-slate-500 mb-1">Estimated value (AED)</label><input type="number" value={addLeadForm.estimatedValue || ""} onChange={(e) => setAddLeadForm({ ...addLeadForm, estimatedValue: Number(e.target.value) || 0 })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900" min={0} /></div>
+          <div><label className="block text-xs font-medium text-slate-500 mb-1">Estimated value (SAR)</label><input type="number" value={addLeadForm.estimatedValue || ""} onChange={(e) => setAddLeadForm({ ...addLeadForm, estimatedValue: Number(e.target.value) || 0 })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900" min={0} /></div>
         </div>
       </CmsModal>
 

@@ -54,14 +54,13 @@ const SLUG_COLOR_MAP: Record<string, string> = {
 
 /** Fallback when API returns no services; uses same icon names as backend. */
 const defaultServices: ServiceCard[] = [
-  { icon: "Building2", title: "Business Setup", description: "Complete company formation solutions for mainland, freezone, and offshore businesses in UAE.", href: "/services/business-setup", color: "from-primary/20 to-primary/5", subServices: ["Trade License", "Commercial License", "Industrial License", "Professional License"] },
-  { icon: "Award", title: "Golden Visa", description: "Long-term UAE residence visa for investors, entrepreneurs, and specialized talents. 5-10 year validity.", href: "/services/golden-visa", color: "from-amber-500/20 to-amber-500/5", featured: true, subServices: ["Investor Golden Visa", "Entrepreneur Golden Visa", "Executive Golden Visa", "Specialist Golden Visa"] },
-  { icon: "Plane", title: "Visa Services", description: "All types of UAE visas including employment, investor, family, and visit visa assistance.", href: "/services/visa", color: "from-blue-500/20 to-blue-500/5", subServices: ["Employment Visa", "Investor Visa", "Family Visa", "Visit Visa"] },
-  { icon: "FileText", title: "PRO Services", description: "Government liaison, document processing, and administrative support for your business.", href: "/services/pro", color: "from-emerald-500/20 to-emerald-500/5", subServices: ["Document Clearing", "Government Liaison", "License Renewal", "Trade Mark Registration"] },
-  { icon: "Scale", title: "Legal Services", description: "Legal documentation, contracts, agreements, and compliance advisory services.", href: "/services/legal", color: "from-purple-500/20 to-purple-500/5", subServices: ["Contract Drafting", "Legal Consultation", "Dispute Resolution", "Compliance Advisory"] },
-  { icon: "Stamp", title: "Attestation", description: "Document attestation from embassies, ministries, and authorized authorities.", href: "/services/attestation", color: "from-orange-500/20 to-orange-500/5", subServices: ["Embassy Attestation", "MOFA Attestation", "Certificate Attestation", "Document Legalization"] },
-  { icon: "Languages", title: "Translation", description: "Certified legal translation services in Arabic, English, and other languages.", href: "/services/translation", color: "from-pink-500/20 to-pink-500/5", subServices: ["Legal Translation", "Technical Translation", "Certified Translation", "Document Translation"] },
-  { icon: "ClipboardCheck", title: "External Approvals", description: "Government approvals from KHDA, Municipality, RTA, RERA, SIRA, Customs & more.", href: "/services/external-approvals", color: "from-cyan-500/20 to-cyan-500/5", subServices: ["KHDA Approvals", "Municipality Approvals", "RTA NOC", "RERA Registration"] },
+  { icon: "Plane", title: "Premium Business Class Flights", description: "Exclusive access to business class seats with priority booking, lounge access, and premium in-flight service.", href: "/services", color: "from-primary/20 to-primary/5", featured: true, subServices: ["Priority check-in", "Executive lounges", "Lie-flat seats", "Dedicated cabin crew"] },
+  { icon: "Building2", title: "Corporate Travel Management", description: "Comprehensive travel solutions for businesses with dedicated account management and corporate rates.", href: "/services", color: "from-blue-500/20 to-blue-500/5", subServices: ["Account management", "Corporate rates", "Policy compliance", "Emergency support"] },
+  { icon: "Award", title: "VIP Airport Transfers", description: "Luxury Mercedes-Benz and BMW fleet with professional chauffeurs for airport and corporate transfers.", href: "/services", color: "from-amber-500/20 to-amber-500/5", subServices: ["Airport transfers", "Meet and greet", "Flight tracking", "Event transport"] },
+  { icon: "FileText", title: "Luxury Hotel Bookings", description: "Premium accommodations at world-class hotels with exclusive rates and concierge services.", href: "/services", color: "from-emerald-500/20 to-emerald-500/5", subServices: ["5-star partnerships", "Suite upgrades", "Late check-out", "Concierge"] },
+  { icon: "Scale", title: "Personalized Concierge", description: "Dedicated travel consultants for special requests, events, and custom itinerary planning.", href: "/services", color: "from-purple-500/20 to-purple-500/5", subServices: ["Event planning", "Restaurant bookings", "Entertainment", "Custom itineraries"] },
+  { icon: "Stamp", title: "Holiday & Leisure Packages", description: "Carefully crafted vacation packages for families and individuals across global destinations.", href: "/services", color: "from-orange-500/20 to-orange-500/5", subServices: ["All-inclusive packages", "Family travel", "Group arrangements", "Seasonal deals"] },
+  { icon: "Languages", title: "Visa Processing Assistance", description: "Complete visa application support and document processing for international destinations.", href: "/services", color: "from-pink-500/20 to-pink-500/5", subServices: ["Visa applications", "Document support", "Travel insurance", "Group visas"] },
 ];
 
 function buildCardsFromApi(apiServices: { slug: string; title: string; description: string; href: string; icon?: string; subServices?: string[] }[]): ServiceCard[] {
@@ -124,10 +123,10 @@ export function ServicesSection({ apiServices }: ServicesSectionProps = {}) {
             Our Services
           </motion.span>
           <h2 id="services-heading" className="text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-6 text-dark-blue">
-            Complete <span className="text-gradient-gold">Business Solutions</span>
+            Our Premium <span className="text-gradient-gold">Travel Services</span>
           </h2>
           <p className="text-dark-blue/70 text-lg">
-            From company formation to visa processing, we provide comprehensive support for your business journey in the UAE.
+            From business class flights to luxury ground transportation, we handle every detail of your travel experience in Saudi Arabia and beyond.
           </p>
         </motion.div>
 

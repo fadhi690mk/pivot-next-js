@@ -5,13 +5,13 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Blog & Insights",
   description:
-    "Stay updated with the latest news, guides, and tips for business setup in the UAE. Company formation, visas, PRO services.",
+    "Travel insights, guides, and tips from Pivot Travels—Riyadh's premier business class travel agency.",
   openGraph: {
-    title: "Blog & Insights | Al Awamer Al Sareeah",
+    title: "Blog & Insights | Pivot Travels",
     description:
-      "Latest insights on UAE business setup, company formation, visa services, and regulatory updates.",
+      "Latest insights on premium travel, corporate travel management, and luxury travel in Saudi Arabia.",
   },
-  alternates: { canonical: "https://alawamer.com/blog" },
+  alternates: { canonical: "https://pivot-travels.com/blog" },
 };
 
 export default async function BlogPage() {

@@ -2,11 +2,7 @@ import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Building, Landmark, Award } from "lucide-react";
 import { cn } from "@/lib/utils";
-
-// Client images from public/assets (add files to public/assets/clients/)
-const damacLogo = "/assets/clients/damac.png";
-const emaarLogo = "/assets/clients/emaar.png";
-const dubaiHoldingsLogo = "/assets/clients/dubai-holdings.png";
+import { isLegacyClientData } from "@/lib/travelContent";
 
 interface ClientItem {
   id: string;
@@ -16,21 +12,21 @@ interface ClientItem {
 }
 
 const defaultClients: ClientItem[] = [
-  { id: "c1", title: "DAMAC Properties", icon: Building, image: damacLogo },
-  { id: "c2", title: "Emaar Properties", icon: Landmark, image: emaarLogo },
-  { id: "c3", title: "Dubai Holdings", icon: Building, image: dubaiHoldingsLogo },
-  { id: "c4", title: "Nakheel", icon: Landmark },
-  { id: "c5", title: "Majid Al Futtaim", icon: Building },
-  { id: "c6", title: "Al Futtaim Group", icon: Award },
-  { id: "c7", title: "Meraas", icon: Building },
-  { id: "c8", title: "Dubai Properties", icon: Landmark },
+  { id: "c1", title: "Al-Rashid Holdings", icon: Building },
+  { id: "c2", title: "Faisal & Associates", icon: Landmark },
+  { id: "c3", title: "Saudi Corporate Group", icon: Building },
+  { id: "c4", title: "Gulf Business Ventures", icon: Award },
+  { id: "c5", title: "Riyadh Trading Co.", icon: Building },
+  { id: "c6", title: "Eastern Province Holdings", icon: Landmark },
+  { id: "c7", title: "Jeddah International Corp.", icon: Building },
+  { id: "c8", title: "Kingdom Enterprise Group", icon: Award },
 ];
 
 const stats = [
-  { value: "500+", label: "Companies Served" },
-  { value: "1000+", label: "Visas Processed" },
-  { value: "10+", label: "Years Experience" },
-  { value: "98%", label: "Client Satisfaction" },
+  { value: "500+", label: "Corporate Clients" },
+  { value: "5000+", label: "Business Class Bookings" },
+  { value: "50+", label: "Destinations Worldwide" },
+  { value: "24/7", label: "Premium Support" },
 ];
 
 function MarqueeCard({ item }: { item: ClientItem }) {
@@ -130,8 +126,8 @@ export function ClientsMarqueeSection({ apiClients = null }: ClientsMarqueeSecti
   const prefersReducedMotion = useReducedMotion();
 
   const clients: ClientItem[] =
-    apiClients && apiClients.length > 0
-      ? apiClients.map((c) => ({ id: c.id, title: c.title, image: c.image }))
+    apiClients && apiClients.length > 0 && !isLegacyClientData(apiClients)
+      ? apiClients.map((c) => ({ id: c.id, title: c.title, image: c.image, icon: Building }))
       : defaultClients;
 
   const midPoint = Math.ceil(clients.length / 2);
@@ -150,7 +146,7 @@ export function ClientsMarqueeSection({ apiClients = null }: ClientsMarqueeSecti
           className="text-center max-w-3xl mx-auto mb-10 md:mb-14"
         >
           <span className="inline-block px-4 py-2 rounded-full bg-dark-blue text-gold text-sm font-medium mb-4">
-            Trusted By Leading Businesses
+            Trusted Across Saudi Arabia
           </span>
           <h2 
             id="clients-heading"
@@ -160,7 +156,7 @@ export function ClientsMarqueeSection({ apiClients = null }: ClientsMarqueeSecti
             <span className="text-gradient-gold">Clients</span>
           </h2>
           <p className="text-base md:text-lg text-dark-blue/70">
-            We are proud to partner with some of the most prestigious companies and individuals in the UAE.
+            Trusted by leading corporations and discerning travelers across Riyadh, Jeddah, Dammam, and throughout the Kingdom.
           </p>
         </motion.div>
 

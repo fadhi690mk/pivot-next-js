@@ -11,6 +11,7 @@ const logo = "/assets/logo.webp";
 import { Button } from "@/components/ui/button";
 import { GlobalSearch, SearchTrigger } from "@/components/search/GlobalSearch";
 import { useGlobalSearch } from "@/hooks/useGlobalSearch";
+import { CONTACT, whatsappLink } from "@/lib/siteConfig";
 
 interface NavItem {
   name: string;
@@ -28,15 +29,15 @@ const navLinks: NavItem[] = [
     ]
   },
   { name: "Services", href: "/services" },
-  { name: "Formation", href: "/company-formation" },
-  { name: "Calculator", href: "/calculator" },
-  {
-    name: "Articles",
-    children: [
-      { name: "Blog", href: "/blog" },
-      { name: "News", href: "/news" },
-    ]
-  },
+  // { name: "Formation", href: "/company-formation" },
+  // { name: "Calculator", href: "/calculator" },
+  // {
+  //   name: "Articles",
+  //   children: [
+  //     { name: "Blog", href: "/blog" },
+  //     { name: "News", href: "/news" },
+  //   ]
+  // },
   { name: "Contact", href: "/contact" },
 ];
 
@@ -133,14 +134,15 @@ export function Header() {
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between">
             {/* Logo */}
-            <Link href="/" className="flex items-center gap-3" aria-label="Al Awamer Al Sareeah - Home">
+            <Link href="/" className="flex items-center gap-3" aria-label="Pivot Travels & Tourism - Home">
               <Image
                 src={logo}
-                alt="Al Awamer Al Sareeah"
+                alt="Pivot Travels & Tourism"
                 width={200}
                 height={64}
                 className={`transition-all duration-300 rounded-sm ${isScrolled ? "h-12 w-auto" : "h-16 w-auto"
                   }`}
+                style={{ width: "auto" }}
                 priority
               />
             </Link>
@@ -170,7 +172,7 @@ export function Header() {
               {/* Search Trigger */}
               <SearchTrigger onClick={openSearch} />
 
-              <a href="tel:+971586323869">
+              <a href={`tel:${CONTACT.phonePrimaryTel}`}>
                 <Button
                   size="sm"
                   className="rounded-xl bg-[hsl(220_60%_15%)] text-white hover:bg-[hsl(220_60%_20%)] focus-ring text-xs px-3"
@@ -182,7 +184,7 @@ export function Header() {
               </a>
 
               <a
-                href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20business%20services."
+                href={whatsappLink()}
                 target="_blank"
                 rel="noopener noreferrer"
               >
@@ -287,13 +289,13 @@ export function Header() {
                 transition={{ delay: 0.5 }}
                 className="flex flex-col gap-3 mt-6"
               >
-                <a href="tel:+971586323869" className="w-full">
+                <a href={`tel:${CONTACT.phonePrimaryTel}`} className="w-full">
                   <Button variant="outline" className="w-full rounded-xl border-primary text-primary focus-ring">
                     <Phone className="h-4 w-4 mr-2" aria-hidden="true" />
                     Call Now
                   </Button>
                 </a>
-                <a href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20business%20services." target="_blank" rel="noopener noreferrer" className="w-full">
+                <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="w-full">
                   <Button className="btn-gold rounded-xl w-full focus-ring">
                     <MessageCircle className="h-4 w-4 mr-2" aria-hidden="true" />
                     WhatsApp

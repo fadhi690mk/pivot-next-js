@@ -179,7 +179,7 @@ export default function HubCalculatorConfig() {
           {jurisdictions.map((jur) => (
             <div key={jur.id} className="bg-white border border-slate-200 rounded-lg p-4 flex items-center gap-4">
               <div className="flex-1"><p className="text-sm font-medium text-slate-900">{jur.label}</p><p className="text-xs text-slate-500">{jur.description}</p></div>
-              <div className="text-right shrink-0"><p className="text-sm font-bold text-slate-900">AED {(jur.basePrice ?? jur.base_price).toLocaleString()}</p><span className={`inline-flex px-1.5 py-0.5 rounded-full text-[9px] font-semibold capitalize ${STATUS_BADGE[jur.status]}`}>{jur.status}</span></div>
+              <div className="text-right shrink-0"><p className="text-sm font-bold text-slate-900">SAR {(jur.basePrice ?? jur.base_price).toLocaleString()}</p><span className={`inline-flex px-1.5 py-0.5 rounded-full text-[9px] font-semibold capitalize ${STATUS_BADGE[jur.status]}`}>{jur.status}</span></div>
               <div className="flex gap-0.5">
                 <button type="button" onClick={() => { setEditJurisdiction(jur); setIsNewJurisdiction(false); }} className="p-1.5 rounded hover:bg-slate-100 text-slate-400"><Edit className="h-3.5 w-3.5" /></button>
                 <button type="button" onClick={() => setDeleteTarget({ type: "jurisdiction", id: jur.id })} className="p-1.5 rounded hover:bg-red-50 text-slate-400 hover:text-red-600"><Trash2 className="h-3.5 w-3.5" /></button>
@@ -207,7 +207,7 @@ export default function HubCalculatorConfig() {
             <StatusToggle status={editJurisdiction.status} onChange={(s) => setEditJurisdiction({ ...editJurisdiction, status: s })} />
             <div><label className="block text-xs font-medium text-slate-500 mb-1">Label</label><input type="text" value={editJurisdiction.label} onChange={(e) => setEditJurisdiction({ ...editJurisdiction, label: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900" /></div>
             <div><label className="block text-xs font-medium text-slate-500 mb-1">Description</label><input type="text" value={editJurisdiction.description} onChange={(e) => setEditJurisdiction({ ...editJurisdiction, description: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900" /></div>
-            <div><label className="block text-xs font-medium text-slate-500 mb-1">Base Price (AED)</label><input type="number" value={editJurisdiction.basePrice ?? editJurisdiction.base_price} onChange={(e) => setEditJurisdiction({ ...editJurisdiction, basePrice: Number(e.target.value), base_price: Number(e.target.value) })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900" /></div>
+            <div><label className="block text-xs font-medium text-slate-500 mb-1">Base Price (SAR)</label><input type="number" value={editJurisdiction.basePrice ?? editJurisdiction.base_price} onChange={(e) => setEditJurisdiction({ ...editJurisdiction, basePrice: Number(e.target.value), base_price: Number(e.target.value) })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-white text-slate-900" /></div>
             {!isNewJurisdiction && <div><label className="block text-xs font-medium text-slate-500 mb-1">ID</label><input type="text" value={editJurisdiction.id} readOnly className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg bg-slate-50 text-slate-500" /></div>}
           </div>
         )}

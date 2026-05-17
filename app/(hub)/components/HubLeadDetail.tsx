@@ -255,7 +255,7 @@ export default function HubLeadDetail() {
           </div>
           <div className="text-right">
             <p className="text-xs text-slate-500">Estimated Value</p>
-            <p className="text-2xl font-bold text-slate-900">AED {estimatedValue.toLocaleString()}</p>
+            <p className="text-2xl font-bold text-slate-900">SAR {estimatedValue.toLocaleString()}</p>
           </div>
         </div>
         <div className="flex flex-wrap gap-2 mt-4 pt-4 border-t border-slate-100">
@@ -407,7 +407,7 @@ export default function HubLeadDetail() {
           </div>
           <div><label className="block text-xs font-medium text-slate-500 mb-1">Email</label><input type="email" value={editData.email} onChange={(e) => setEditData({ ...editData, email: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg" /></div>
           <div><label className="block text-xs font-medium text-slate-500 mb-1">Phone</label><input type="tel" value={editData.phone} onChange={(e) => setEditData({ ...editData, phone: e.target.value })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg" /></div>
-          <div><label className="block text-xs font-medium text-slate-500 mb-1">Estimated Value (AED)</label><input type="number" value={editData.estimatedValue} onChange={(e) => setEditData({ ...editData, estimatedValue: Number(e.target.value) })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg" /></div>
+          <div><label className="block text-xs font-medium text-slate-500 mb-1">Estimated Value (SAR)</label><input type="number" value={editData.estimatedValue} onChange={(e) => setEditData({ ...editData, estimatedValue: Number(e.target.value) })} className="w-full px-3 py-2 text-sm border border-slate-200 rounded-lg" /></div>
           {savingEdit && <p className="text-xs text-slate-500">Saving…</p>}
         </div>
       </CmsModal>

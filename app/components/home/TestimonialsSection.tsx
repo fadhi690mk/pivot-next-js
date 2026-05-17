@@ -7,10 +7,33 @@ import { Button } from "@/components/ui/button";
 type TestimonialItem = { name: string; role: string; company: string; content: string; rating: number; image: string };
 
 const defaultTestimonials: TestimonialItem[] = [
-  { name: "Ahmed Al Rashid", role: "CEO, Tech Startup", image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop", content: "Al Awamer Al Sareeah made our company formation process incredibly smooth. Their team handled everything from licensing to visa processing with exceptional professionalism.", rating: 5, company: "Freezone Company" },
-  { name: "Sarah Mitchell", role: "Founder, Consulting Firm", image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop", content: "Outstanding service! They guided us through every step of setting up our mainland business. The cost calculator helped us budget effectively.", rating: 5, company: "Mainland Company" },
-  { name: "Mohammed Hassan", role: "Director, Trading Company", image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop", content: "Professional, efficient, and reliable. They helped us with offshore company formation and bank account opening. Highly recommended for international business.", rating: 5, company: "Offshore Company" },
-  { name: "Elena Rodriguez", role: "Managing Partner", image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop", content: "Their PRO services saved us countless hours. The team is knowledgeable about all government procedures and keeps everything running smoothly.", rating: 5, company: "Legal Firm" },
+  {
+    name: "Ahmed Al-Rashid",
+    role: "CEO, Al-Rashid Holdings",
+    image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
+    content:
+      "Pivot Travels has transformed our corporate travel experience. Their business class booking service is exceptional, and the attention to detail is unmatched. Our executives always arrive refreshed and ready for important meetings.",
+    rating: 5,
+    company: "Riyadh, Saudi Arabia",
+  },
+  {
+    name: "Sarah Al-Mahmoud",
+    role: "International Business Director",
+    image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop",
+    content:
+      "The premium service and personalized attention from Pivot Travels is outstanding. They handle all our international business travel with professionalism and efficiency. Highly recommended for luxury travel needs.",
+    rating: 5,
+    company: "Jeddah, Saudi Arabia",
+  },
+  {
+    name: "Mohammed Al-Faisal",
+    role: "Managing Partner, Faisal & Associates",
+    image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
+    content:
+      "Excellent service from booking to arrival. Their VIP airport transfer service and business class arrangements are perfect for our high-profile clients. Pivot Travels understands the needs of Saudi business travelers.",
+    rating: 5,
+    company: "Dammam, Saudi Arabia",
+  },
 ];
 
 const GOOGLE_REVIEW_URL = "https://share.google/Dnis6qv95RAtiCyZ6";

@@ -143,7 +143,7 @@ export function ServiceDetailPage({service_type, service, relatedServices: relat
                     Get Free Quote
                   </a>
                   <Link
-                    href={`/calculator?service=${service.slug}`}
+                    href="/contact"
                     className="px-6 py-4 border-2 border-primary text-primary rounded-lg font-semibold hover:bg-primary/10 transition-colors flex items-center gap-2 focus-ring"
                   >
                     Calculate Cost
@@ -491,7 +491,7 @@ export function ServiceDetailPage({service_type, service, relatedServices: relat
             >
               <p className="text-muted-foreground">
                 Need a custom quote?{' '}
-                <Link href="/calculator" className="text-primary hover:underline focus-ring">
+                <Link href="/contact" className="text-primary hover:underline focus-ring">
                   Use our cost calculator
                 </Link>
                 {' '}or{' '}

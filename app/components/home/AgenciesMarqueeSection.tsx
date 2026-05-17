@@ -2,11 +2,7 @@ import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { Building, Landmark, FileCheck, Users, Shield, Plane, Scale, Award } from "lucide-react";
 import { cn } from "@/lib/utils";
-
-// Agency images from public/assets (add files to public/assets/agencies/)
-const dubaiEconomyLogo = "/assets/agencies/dubai-economy.png";
-const gdrfaLogo = "/assets/agencies/gdrfa.png";
-const mohrLogo = "/assets/agencies/mohr.png";
+import { isLegacyAgencyData } from "@/lib/travelContent";
 
 interface AgencyItem {
   id: string;
@@ -17,23 +13,23 @@ interface AgencyItem {
 }
 
 const defaultAgencies: AgencyItem[] = [
-  { id: "a1", title: "Dubai Economy & Tourism", subtitle: "Trade License & Business Registration", icon: Building, image: dubaiEconomyLogo },
-  { id: "a2", title: "GDRFA Dubai", subtitle: "Immigration & Visa Services", icon: Users, image: gdrfaLogo },
-  { id: "a3", title: "Ministry of Human Resources", subtitle: "Labor & Employment Services", icon: FileCheck, image: mohrLogo },
-  { id: "a4", title: "Abu Dhabi DED", subtitle: "Business Licensing", icon: Landmark },
-  { id: "a5", title: "Federal Authority for Identity", subtitle: "Emirates ID & Citizenship", icon: Shield },
-  { id: "a6", title: "Ministry of Foreign Affairs", subtitle: "Document Attestation", icon: Plane },
-  { id: "a7", title: "Dubai Courts", subtitle: "Legal Documentation", icon: Scale },
-  { id: "a8", title: "DMCC", subtitle: "Free Zone Authority", icon: Award },
-  { id: "a9", title: "JAFZA", subtitle: "Jebel Ali Free Zone", icon: Building },
-  { id: "a10", title: "RAK FTZ", subtitle: "Ras Al Khaimah Free Zone", icon: Landmark },
+  { id: "a1", title: "Saudia Airlines", subtitle: "Premium Business Class Partner", icon: Plane },
+  { id: "a2", title: "Emirates", subtitle: "Business & First Class Bookings", icon: Plane },
+  { id: "a3", title: "Qatar Airways", subtitle: "Five-Star Business Class", icon: Plane },
+  { id: "a4", title: "Etihad Airways", subtitle: "Corporate Travel Programs", icon: Plane },
+  { id: "a5", title: "Turkish Airlines", subtitle: "Regional & Global Routes", icon: Plane },
+  { id: "a6", title: "Luxury Hotel Partners", subtitle: "5-Star Global Accommodations", icon: Building },
+  { id: "a7", title: "Mercedes-Benz Fleet", subtitle: "VIP Chauffeur Services", icon: Shield },
+  { id: "a8", title: "BMW Premium Transport", subtitle: "Executive Ground Transfer", icon: Award },
+  { id: "a9", title: "King Khalid International", subtitle: "Airport Transfer Services", icon: Landmark },
+  { id: "a10", title: "Global Travel Network", subtitle: "Worldwide Connections", icon: Users },
 ];
 
 const badges = [
-  "Authorized Service Provider",
-  "Licensed & Registered",
-  "Fast-Track Processing",
-  "Expert Government Liaisons",
+  "IATA-Aligned Bookings",
+  "Premium Airline Access",
+  "Luxury Ground Fleet",
+  "24/7 Travel Support",
 ];
 
 function MarqueeCard({ item }: { item: AgencyItem }) {
@@ -140,8 +136,8 @@ export function AgenciesMarqueeSection({ apiAgencies = null }: AgenciesMarqueeSe
   const prefersReducedMotion = useReducedMotion();
 
   const agencies: AgencyItem[] =
-    apiAgencies && apiAgencies.length > 0
-      ? apiAgencies.map((a) => ({ id: a.id, title: a.title, subtitle: a.subtitle, image: a.image }))
+    apiAgencies && apiAgencies.length > 0 && !isLegacyAgencyData(apiAgencies)
+      ? apiAgencies.map((a) => ({ id: a.id, title: a.title, subtitle: a.subtitle, image: a.image, icon: Plane }))
       : defaultAgencies;
 
   const midPoint = Math.ceil(agencies.length / 2);
@@ -160,17 +156,17 @@ export function AgenciesMarqueeSection({ apiAgencies = null }: AgenciesMarqueeSe
           className="text-center max-w-3xl mx-auto mb-10 md:mb-14"
         >
           <span className="inline-block px-4 py-2 rounded-full bg-gold/10 border border-gold/30 text-gold text-sm font-medium mb-4">
-            Government Approved
+            Premium Partners
           </span>
           <h2 
             id="agencies-heading"
             className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-display font-bold mb-4 text-white leading-tight"
           >
-            Government{" "}
-            <span className="text-gradient-gold">Agencies</span>
+            Travel & Airline{" "}
+            <span className="text-gradient-gold">Partners</span>
           </h2>
           <p className="text-base md:text-lg text-white/70">
-            Our strong relationships with UAE government authorities ensure smooth and efficient processing.
+            Our partnerships with leading airlines, hotels, and luxury transport providers ensure seamless premium travel worldwide.
           </p>
         </motion.div>
 

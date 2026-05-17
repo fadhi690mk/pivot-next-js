@@ -125,8 +125,8 @@ export default function HubDashboard() {
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
         <StatCard label="Total Leads" value={stats.total} icon={Users} />
         <StatCard label="New (Uncontacted)" value={stats.newLeads} icon={Clock} sub="Require attention" />
-        <StatCard label="Pipeline Value" value={`AED ${stats.pipeline.toLocaleString()}`} icon={Target} />
-        <StatCard label="Revenue Won" value={`AED ${stats.totalValue.toLocaleString()}`} icon={Trophy} sub={`${stats.won} deal(s) closed`} />
+        <StatCard label="Pipeline Value" value={`SAR ${stats.pipeline.toLocaleString()}`} icon={Target} />
+        <StatCard label="Revenue Won" value={`SAR ${stats.totalValue.toLocaleString()}`} icon={Trophy} sub={`${stats.won} deal(s) closed`} />
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
@@ -145,7 +145,7 @@ export default function HubDashboard() {
                 </div>
                 <div className="flex items-center gap-3 shrink-0 ml-4">
                   <span className={`inline-flex px-2 py-0.5 rounded-full text-[10px] font-semibold ${STATUS_CLASS[lead.status]}`}>{STATUS_LABELS[lead.status]}</span>
-                  <span className="text-xs text-slate-500 font-medium">AED {lead.estimatedValue.toLocaleString()}</span>
+                  <span className="text-xs text-slate-500 font-medium">SAR {lead.estimatedValue.toLocaleString()}</span>
                 </div>
               </Link>
             ))}
@@ -184,7 +184,7 @@ export default function HubDashboard() {
                     <p className="font-medium text-slate-900">{s.name}</p>
                     <p className="text-[10px] text-slate-400">{s.total} leads • {s.won} won</p>
                   </div>
-                  <span className="text-xs font-bold text-slate-900">AED {s.value.toLocaleString()}</span>
+                  <span className="text-xs font-bold text-slate-900">SAR {s.value.toLocaleString()}</span>
                 </div>
               ))}
             </div>

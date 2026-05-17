@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { Phone, MessageCircle } from "lucide-react";
+import { CONTACT, whatsappLink } from "@/lib/siteConfig";
 
 /**
  * Floating Action Buttons
@@ -14,7 +15,7 @@ export function FloatingButtons() {
     <>
       {/* WhatsApp Button */}
       <motion.a
-        href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20to%20inquire%20about%20your%20business%20services."
+        href={whatsappLink()}
         target="_blank"
         rel="noopener noreferrer"
         className="fab-whatsapp focus-ring"
@@ -31,7 +32,7 @@ export function FloatingButtons() {
 
       {/* Call Button */}
       <motion.a
-        href="tel:+971586323869"
+        href={`tel:${CONTACT.phonePrimaryTel}`}
         className="fab-call focus-ring"
         initial={{ scale: 0, opacity: 0 }}
         animate={{ scale: 1, opacity: 1 }}

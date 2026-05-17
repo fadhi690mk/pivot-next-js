@@ -194,7 +194,7 @@ export function CompanyFormationSection({ apiFormations }: CompanyFormationSecti
           className="text-center mt-12"
         >
           <p className="text-muted-foreground mb-4">Not sure which one is right for you?</p>
-          <Link href="/calculator">
+          <Link href="/contact">
             <button className="btn-gold rounded-xl inline-flex items-center">
               Compare & Calculate Cost
               <ArrowRight className="h-5 w-5 ml-2" />

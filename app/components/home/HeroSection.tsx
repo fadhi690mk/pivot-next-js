@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { ArrowRight, Calculator, MessageCircle, CheckCircle, Shield, Clock, Award, ChevronLeft, ChevronRight } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
+import { CONTACT, whatsappLink } from "@/lib/siteConfig";
 
 // Hero images from public/assets (add files to public/assets/hero/) – fallback when API has no slides
 const heroImage1 = "/assets/hero/1.png";
@@ -23,96 +24,80 @@ export type HeroSlideData = {
 
 const defaultHeroSlides: HeroSlideData[] = [
   {
-    badge: "Complete Business Solutions",
-    title: "We Handle the Process While You",
-    highlight: "Focus on Your Business",
+    badge: "Premium Business Class",
+    title: "Experience Business Class,",
+    highlight: "Redefined",
     subtitle: "",
-    description: "From approvals to inspections, we take care of every step so you can concentrate on what matters most – growing your business.",
-    image: businessProfessionals,
+    description:
+      "Pivot Travels delivers seamless, luxurious journeys for corporate and elite travelers in Riyadh and beyond. Discover the next level of premium travel.",
+    image: "/assets/hero/hero-bg.webp",
     keyServices: [
-      "New Business Setup Approvals",
-      "Commercial & Signboard Approvals",
-      "Office & Warehouse Fit-Out Approvals",
-      "Food Establishment & Health NOC",
-      "Drawing Submissions & Site Inspections",
+      "Premium business class flight bookings",
+      "Corporate travel management",
+      "Executive lounge access",
+      "VIP airport transfers",
+      "Luxury hotel accommodations",
     ],
     stats: [
-      { value: "500+", label: "Projects Completed" },
-      { value: "98%", label: "Success Rate" },
+      { value: "500+", label: "Corporate Clients" },
+      { value: "5000+", label: "Bookings" },
       { value: "24/7", label: "Support" },
     ],
   },
   {
-    badge: "Government Approved",
-    title: "Your Gateway to",
-    highlight: "Business Success",
-    subtitle: "in UAE",
-    description: "One stop for all business solutions. Mainland, Freezone & Offshore company formation with expert guidance and fast approvals.",
+    badge: "Corporate Travel",
+    title: "Your Trusted Partner for",
+    highlight: "Executive Travel",
+    subtitle: "in Saudi Arabia",
+    description:
+      "White-glove service tailored for high-value clients and corporate travelers. We specialize in premium business class travel across the Kingdom and worldwide.",
+    image: businessProfessionals,
+    stats: [
+      { value: "50+", label: "Destinations" },
+      { value: "500+", label: "Satisfied Clients" },
+      { value: "24/7", label: "Concierge" },
+    ],
+  },
+  {
+    badge: "VIP Transportation",
+    title: "Luxury Fleet &",
+    highlight: "VIP Transfers",
+    subtitle: "",
+    description:
+      "Premium Mercedes-Benz and BMW fleet with professional chauffeurs for airport transfers, corporate events, and special occasions throughout Saudi Arabia.",
+    image: heroImage1,
+    keyServices: [
+      "King Khalid International Airport transfers",
+      "Meet and greet service",
+      "Corporate transportation",
+      "Special event convoy service",
+    ],
+    stats: [
+      { value: "24/7", label: "Availability" },
+      { value: "Premium", label: "Vehicle Fleet" },
+      { value: "100%", label: "Professional" },
+    ],
+  },
+  {
+    badge: "Holiday & Leisure",
+    title: "Memorable",
+    highlight: "Travel Experiences",
+    subtitle: "Worldwide",
+    description:
+      "From holiday packages to group travel arrangements, visa processing, and travel insurance—we handle every detail of your journey.",
     image: dubaiSkyline,
     stats: [
-      { value: "500+", label: "Companies Formed" },
-      { value: "1000+", label: "Visas Processed" },
-      { value: "98%", label: "Success Rate" },
-    ],
-  },
-  {
-    badge: "10-Year Residency",
-    title: "Unlock Your",
-    highlight: "Golden Visa",
-    subtitle: "in UAE",
-    description: "Secure long-term residency for you and your family. Investors, entrepreneurs, and skilled professionals can enjoy 10-year renewable visas with exclusive benefits.",
-    image: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800&h=600&fit=crop",
-    stats: [
-      { value: "10yrs", label: "Visa Duration" },
-      { value: "100%", label: "Approval Rate" },
-      { value: "Family", label: "Sponsorship" },
-    ],
-  },
-  {
-    badge: "100% Ownership",
-    title: "Start Your",
-    highlight: "Freezone Company",
-    subtitle: "Today",
-    description: "Enjoy 100% foreign ownership, zero taxes, and full profit repatriation. Get your license in as fast as 3 days.",
-    image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=600&fit=crop",
-    stats: [
-      { value: "50+", label: "Freezones" },
-      { value: "0%", label: "Corporate Tax" },
-      { value: "3 Days", label: "Fast Setup" },
-    ],
-  },
-  {
-    badge: "Fast Processing",
-    title: "Complete",
-    highlight: "Visa Solutions",
-    subtitle: "for Everyone",
-    description: "Employment visas, investor visas, family visas, and Golden Visa assistance. We handle all your visa requirements.",
-    image: heroImage1,
-    stats: [
-      { value: "24hrs", label: "Express Visa" },
-      { value: "10yrs", label: "Golden Visa" },
-      { value: "100%", label: "Approval Rate" },
-    ],
-  },
-  {
-    badge: "Expert Support",
-    title: "PRO & Legal",
-    highlight: "Services",
-    subtitle: "You Can Trust",
-    description: "From document attestation to government liaison, our PRO services ensure smooth operations for your business.",
-    image: heroImage2,
-    stats: [
-      { value: "10+", label: "Years Experience" },
-      { value: "24/7", label: "Support" },
-      { value: "5★", label: "Google Rating" },
+      { value: "Global", label: "Destinations" },
+      { value: "Custom", label: "Itineraries" },
+      { value: "Expert", label: "Consultants" },
     ],
   },
 ];
 
 const trustBadges = [
-  { icon: Shield, text: "Government Approved" },
-  { icon: Clock, text: "Fast Processing" },
-  { icon: Award, text: "10+ Years Experience" },
+  { icon: Shield, text: "Business Class Expertise" },
+  { icon: Clock, text: "Premium Service" },
+  { icon: Award, text: "Local Saudi Expertise" },
 ];
 
 interface HeroSectionProps {
@@ -241,10 +226,10 @@ export function HeroSection({ slides: apiSlides }: HeroSectionProps = {}) {
                     ))
                   ) : (
                     [
-                      "100% Foreign Ownership",
-                      "Fast License Approval",
-                      "Visa Processing",
-                      "Bank Account Support",
+                      "Priority check-in and boarding",
+                      "Executive lounge access",
+                      "VIP airport transfers",
+                      "Personalized concierge service",
                     ].map((benefit) => (
                       <div key={benefit} className="flex items-center gap-2">
                         <CheckCircle className="h-5 w-5 text-primary flex-shrink-0" />
@@ -256,14 +241,14 @@ export function HeroSection({ slides: apiSlides }: HeroSectionProps = {}) {
 
                 {/* CTA Buttons */}
                 <div className="flex flex-wrap gap-4">
-                  <Link href="/calculator">
+                  <Link href="/contact">
                     <Button className="btn-gold text-base">
                       <Calculator className="h-5 w-5 mr-2" />
-                      Calculate Your Cost
+                      Get a Free Quote
                       <ArrowRight className="h-5 w-5 ml-2" />
                     </Button>
                   </Link>
-                  <a href="https://wa.me/971586323869?text=Hello%2C%20I%20would%20like%20a%20free%20consultation%20for%20business%20setup%20in%20UAE." target="_blank" rel="noopener noreferrer">
+                  <a href={whatsappLink("Hello, I would like a free consultation for premium travel services.")} target="_blank" rel="noopener noreferrer">
                     <Button variant="outline" className="rounded-xl border-primary/50 text-primary hover:bg-primary/10 px-6 py-4">
                       <MessageCircle className="h-5 w-5 mr-2" />
                       Free Consultation

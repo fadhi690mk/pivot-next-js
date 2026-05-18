@@ -2,13 +2,13 @@ import type { Metadata, Viewport } from "next";
 import HubLayoutClient from "./HubLayoutClient";
 
 export const metadata: Metadata = {
-  title: "Awamer Hub",
-  description: "Al Awamer management hub",
+  title: "Pivot Travels Hub",
+  description: "Al Pivot Travels management hub",
   manifest: "/hub-manifest.webmanifest",
   appleWebApp: {
     capable: true,
     statusBarStyle: "default",
-    title: "Awamer Hub",
+    title: "Pivot Travels Hub",
   },
 };
 

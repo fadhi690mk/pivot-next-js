@@ -17,7 +17,7 @@ const DEPLOY_COOLDOWN_SEC = 300;
 
 function getDeployTarget(): string {
   const base = "https://api.vercel.com";
-  const path = "/v1/integrations/deploy/prj_i70vpgoeAJZa9pwbwEDYqkwNkZ8c/o1MC916ins";
+  const path = "/v1/integrations/deploy/prj_Yc0SzuRihCGAlRBLIGdBVAacHzcR/gkS3GRo3Al";
   return base + path;
 }
 
